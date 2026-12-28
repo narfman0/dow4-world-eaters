@@ -1,0 +1,9 @@
+out/
+src/
+*.glb
+*.tyrm
+*.ogg
+*.png
+!docs/*.png
+__pycache__/
+pack/art.tsv

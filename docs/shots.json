@@ -1,0 +1,177 @@
+{
+ "pack": "wea",
+ "run": "sf5-wea",
+ "base": {
+  "run": "bs4-wea",
+  "shot": "base_02",
+  "crop": [
+   330,
+   60,
+   1365,
+   780
+  ]
+ },
+ "match": {
+  "run": "bs4-wea",
+  "shot": "base_19",
+  "crop": [
+   330,
+   60,
+   1365,
+   780
+  ],
+  "staged": true
+ },
+ "units": [
+  [
+   "angron",
+   "Angron"
+  ],
+  [
+   "lord",
+   "Lord of Khorne"
+  ],
+  [
+   "prince",
+   "Daemon Prince of Khorne"
+  ],
+  [
+   "apostle",
+   "Blood Apostle"
+  ],
+  [
+   "executioner",
+   "Skull Hunter"
+  ],
+  [
+   "jakhal",
+   "Jakhals"
+  ],
+  [
+   "legionary",
+   "World Eaters Legionaries"
+  ],
+  [
+   "burner",
+   "World Eaters Legionaries"
+  ],
+  [
+   "berzerker",
+   "Khorne Berzerkers"
+  ],
+  [
+   "berzerker_champion",
+   "Berzerker champion"
+  ],
+  [
+   "raptor",
+   "Raptors"
+  ],
+  [
+   "raptor_champion",
+   "Raptor champion"
+  ],
+  [
+   "possessed",
+   "Possessed"
+  ],
+  [
+   "havoc",
+   "Havocs"
+  ],
+  [
+   "autocannon",
+   "Autocannon Havocs"
+  ],
+  [
+   "juggernaut",
+   "Bloodcrushers"
+  ],
+  [
+   "slaughterer",
+   "Blood Slaughterer"
+  ],
+  [
+   "terminator",
+   "Red Butchers"
+  ],
+  [
+   "dreadnought",
+   "Khorne Dreadnought"
+  ],
+  [
+   "predator",
+   "Chaos Predator"
+  ],
+  [
+   "vindicator",
+   "Chaos Vindicator"
+  ],
+  [
+   "land_raider",
+   "Chaos Land Raider"
+  ]
+ ],
+ "buildings": [
+  [
+   "bld_hq",
+   "Desecrated Stronghold"
+  ],
+  [
+   "bld_temple",
+   "Chaos Temple"
+  ],
+  [
+   "bld_machine_pit",
+   "Machine Pit"
+  ],
+  [
+   "bld_daemon_pit",
+   "Daemon Pit"
+  ],
+  [
+   "bld_circle",
+   "Sacrificial Circle"
+  ],
+  [
+   "bld_warpgate",
+   "Warp Gate"
+  ],
+  [
+   "bld_listening_post",
+   "Listening Post"
+  ],
+  [
+   "bld_listening_post_2",
+   "Listening Post"
+  ],
+  [
+   "bld_listening_post_3",
+   "Listening Post"
+  ],
+  [
+   "bld_generator",
+   "Plasma Generator"
+  ],
+  [
+   "bld_power_node",
+   "Power Node"
+  ],
+  [
+   "bld_turret",
+   "Heavy Bolter Turret"
+  ],
+  [
+   "bld_turret_missile",
+   "Heavy Bolter Turret"
+  ],
+  [
+   "bld_tower",
+   "Hellfire Tower"
+  ],
+  [
+   "bld_dreadclaw",
+   "Dreadclaw"
+  ]
+ ]
+}

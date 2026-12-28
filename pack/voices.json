@@ -1,0 +1,87 @@
+{
+ "ids": {
+  "_infiltrat": [
+   "renegades"
+  ],
+  "_intercessor": [
+   "berzerker"
+  ],
+  "_eradic": [
+   "aspiring"
+  ],
+  "_infernus": [
+   "berzerker"
+  ],
+  "_asintercessor": [
+   "berzerker"
+  ],
+  "_asintjumppack": [
+   "raptor"
+  ],
+  "_bladeguard": [
+   "possessed_alternative"
+  ],
+  "_eliminator": [
+   "noise_marines"
+  ],
+  "_terminator": [
+   "terminators"
+  ],
+  "_outrider": [
+   "daemons/blood_crusher"
+  ],
+  "_dreadnoughtrdm": [
+   "dreadnought"
+  ],
+  "_invictor": [
+   "daemons/blood_slaughterer"
+  ],
+  "_gladiator": [
+   "chaos_landraider"
+  ],
+  "_repulsorexec": [
+   "chaos_landraider"
+  ],
+  "_primarch": [
+   "daemons/Primarch_Angron"
+  ],
+  "_termcptuniq": [
+   "lord_terminator"
+  ],
+  "_chflibruniq": [
+   "sorcerer_lord",
+   "sorceror_lord"
+  ],
+  "_chaplainuniq": [
+   "aspiring_sorcerer"
+  ],
+  "_phoboscptuniq": [
+   "lord_khorne"
+  ],
+  "_asint_jumppack": [
+   "raptor"
+  ],
+  "unit_wea_angron": [
+   "daemons/Primarch_Angron"
+  ],
+  "unit_wea_lord": [
+   "lord_khorne"
+  ],
+  "unit_wea_prince": [
+   "daemons/daemon_prince"
+  ],
+  "unit_wea_apostle": [
+   "aspiring"
+  ],
+  "unit_wea_executioner": [
+   "berzerker"
+  ]
+ },
+ "default": [
+  "aspiring"
+ ],
+ "buildings": {
+  "voice": "buildings",
+  "events": []
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "id": "wea",
+ "name": "World Eaters",
+ "value": 16,
+ "donor": "SpaceMarine",
+ "hud": {
+  "sprites": [
+   "SM_HUD_",
+   "SPM_",
+   "SM_UnitBar",
+   "SPM_UnitBar"
+  ],
+  "from": [
+   25,
+   65
+  ],
+  "to": 0,
+  "sat": 1.3,
+  "val": 0.8,
+  "minSat": 0.12,
+  "wash": {
+   "to": 0,
+   "sat": 0.5,
+   "val": 0.72
+  }
+ },
+ "heroes": [
+  {
+   "id": "unit_wea_angron",
+   "donor": "unit_spm_primarch_lion",
+   "name": "Angron",
+   "card": "angron",
+   "blurb": "The Red Angel, Daemon Primarch of Khorne (Primarch rules)."
+  },
+  {
+   "id": "unit_wea_lord",
+   "donor": "unit_spm_termcptuniq_default",
+   "name": "Lord of Khorne",
+   "card": "lord",
+   "blurb": "Axe and fury at the head of the warband (Terminator Captain rules)."
+  },
+  {
+   "id": "unit_wea_prince",
+   "donor": "unit_spm_chflibruniq_default",
+   "name": "Daemon Prince of Khorne",
+   "card": "prince",
+   "blurb": "Raised by slaughter (Chief Librarian rules)."
+  },
+  {
+   "id": "unit_wea_apostle",
+   "donor": "unit_spm_chaplainuniq_default",
+   "name": "Blood Apostle",
+   "card": "apostle",
+   "blurb": "Preaches the red creed (Chaplain rules)."
+  },
+  {
+   "id": "unit_wea_executioner",
+   "donor": "unit_spm_phoboscptuniq_default",
+   "name": "Skull Hunter",
+   "card": "executioner",
+   "blurb": "Takes the heads that matter (Phobos Captain rules)."
+  }
+ ],
+ "resource": {
+  "name": "Blood Tithe",
+  "blurb": "Khorne cares not from whence the blood flows: every death counts, their own as well.",
+  "donorIncome": false,
+  "income": {
+   "kill": {
+    "model": 0.03,
+    "vehicle": 0.2,
+    "structure": 0.1,
+    "manable": 0.05,
+    "hero": 0.5
+   },
+   "loss": {
+    "model": 0.02,
+    "vehicle": 0.1,
+    "hero": 0.3
+   }
+  }
+ }
+}

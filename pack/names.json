@@ -1,0 +1,327 @@
+{
+ "names": {
+  "unit_wea_angron_name": "Angron",
+  "unit_wea_lord_name": "Lord of Khorne",
+  "unit_wea_prince_name": "Daemon Prince of Khorne",
+  "unit_wea_apostle_name": "Blood Apostle",
+  "unit_wea_executioner_name": "Skull Hunter"
+ },
+ "prefixes": {
+  "unit_wea_infiltrat": "Jakhals",
+  "unit_wea_intercessor": "World Eaters Legionaries",
+  "unit_wea_infernus": "Burners",
+  "unit_wea_asintercessor": "Khorne Berzerkers",
+  "unit_wea_asintjumppack": "Raptors",
+  "unit_wea_bladeguard": "Possessed",
+  "unit_wea_eliminator": "Autocannon Havocs",
+  "unit_wea_eradic": "Havocs",
+  "unit_wea_terminator": "Red Butchers",
+  "unit_wea_outrider": "Bloodcrushers",
+  "unit_wea_dreadnoughtrdm": "Khorne Dreadnought",
+  "unit_wea_invictor": "Blood Slaughterer",
+  "unit_wea_gladiator_reaper": "Chaos Predator",
+  "unit_wea_gladiator_valiant": "Chaos Vindicator",
+  "unit_wea_repulsorexec": "Chaos Land Raider",
+  "unit_wea_primarch": "Angron",
+  "unit_wea_termcptuniq": "Lord of Khorne",
+  "unit_wea_chflibruniq": "Daemon Prince of Khorne",
+  "unit_wea_chaplainuniq": "Blood Apostle",
+  "unit_wea_phoboscptuniq": "Skull Hunter",
+  "bdg_wea_hq": "Desecrated Stronghold",
+  "bdg_wea_production1": "Chaos Temple",
+  "bdg_wea_production2": "Machine Pit",
+  "bdg_wea_production3": "Daemon Pit",
+  "bdg_wea_researchcenter": "Sacrificial Circle",
+  "bdg_wea_redeployment": "Warp Gate",
+  "bdg_wea_droppod": "Dreadclaw",
+  "bdg_wea_listeningpost": "Listening Post",
+  "bdg_wea_powergenerator": "Plasma Generator",
+  "bdg_wea_powernode": "Power Node",
+  "bdg_wea_turretsmall": "Heavy Bolter Turret",
+  "bdg_wea_turretlarge": "Hellfire Tower",
+  "strat_wea_attack_bombingrun": "Heldrake Strike",
+  "strat_wea_attack_orbitalbeam": "Warp Storm",
+  "strat_wea_buff_veterancy": "Dark Favour",
+  "strat_wea_debuff_globalcombat": "Curse of Chaos",
+  "strat_wea_util_globalreveal": "Warp Sight",
+  "abi_wea_chflibruniq_smite": "Doombolt",
+  "abi_wea_chflibruniq_nullzone": "Warp Rift",
+  "abi_wea_chflibruniq_shield": "Warp Shield",
+  "abi_wea_chflibruniq_aoe_attack": "Chains of Torment",
+  "abi_wea_chflibruniq_rapid": "Warptime",
+  "abi_wea_chaplainuniq_charge": "Dark Zeal",
+  "abi_wea_chaplainuniq_boost_melee": "Litany of Slaughter",
+  "abi_wea_chaplainuniq_boost_defense": "Litany of Despair",
+  "abi_wea_chaplainuniq_boost_offence": "Dark Sermon",
+  "abi_wea_phoboscptuniq_snipershot": "Killing Shot",
+  "abi_wea_phoboscptuniq_bomb_plant": "Blight Charge",
+  "abi_wea_phoboscptuniq_vision": "Dark Omen",
+  "abi_wea_termcptuniq_battlecry": "Dark Glory",
+  "abi_wea_termcptuniq_active_defence": "Mark of Chaos",
+  "abi_wea_lion_battlecry": "Daemonic Roar",
+  "abi_wea_lion_charge": "Daemonic Charge",
+  "strat_wea_reinforce_eliminator": "Autocannon Havocs Reinforcements",
+  "strat_wea_reinforce_outrider": "Bloodcrushers Reinforcements",
+  "strat_wea_reinforce_terminator": "Red Butchers Reinforcements",
+  "upg_wea_sergeants": "Aspiring Champions",
+  "upg_wea_intercessorsgt_hmrplasma": "Champion: Power Maul and Plasma Pistol",
+  "upg_wea_intercessorsgt_pwrflame": "Champion: Power Sword and Hand Flamer",
+  "upg_wea_intercessorsgt_plasma_supercharge": "Champion: Overcharged Plasma",
+  "upg_wea_asintercessorsgt_chainswdplasma": "Skull Champion: Chainsword and Plasma Pistol",
+  "upg_wea_asintercessorsgt_hmrbolt": "Skull Champion: Power Maul and Bolt Pistol",
+  "upg_wea_asintercessorsgt_hmrplasma": "Skull Champion: Power Maul and Plasma Pistol",
+  "upg_wea_asintercessorsgt_pwrbolt": "Skull Champion: Power Sword and Bolt Pistol",
+  "upg_wea_asintercessorsgt_pwrflame": "Skull Champion: Power Sword and Hand Flamer",
+  "upg_wea_asintercessorsgt_plasma_supercharge": "Skull Champion: Overcharged Plasma",
+  "upg_wea_asintjumppacksgt_chainswdplasma": "Raptor Champion: Chainsword and Plasma Pistol",
+  "upg_wea_asintjumppacksgt_hmrbolt": "Raptor Champion: Power Maul and Bolt Pistol",
+  "upg_wea_asintjumppacksgt_hmrplasma": "Raptor Champion: Power Maul and Plasma Pistol",
+  "upg_wea_asintjumppacksgt_pwrbolt": "Raptor Champion: Power Sword and Bolt Pistol",
+  "upg_wea_asintjumppacksgt_pwrflame": "Raptor Champion: Power Sword and Hand Flamer",
+  "upg_wea_asintjumppacksgt_pwrplasma": "Raptor Champion: Power Sword and Plasma Pistol",
+  "upg_wea_eliminatorsgt_instigatorcarbine": "Noise Champion: Sonic Carbine",
+  "upg_wea_intercessor_autoboltrifle": "Rapid-Fire Bolters",
+  "upg_wea_intercessor_stalkerboltrifle": "Marksman Bolters",
+  "upg_wea_intercessor_auxgrenade": "Grenade Launchers",
+  "upg_wea_intercessor_grenade_ability": "Frag Grenades",
+  "upg_wea_intercessor_pyreblaster": "Flamers",
+  "upg_wea_asintjumppack_chainswd": "Raptor Chainswords",
+  "upg_wea_jumppack_ability": "Jump Pack Assault",
+  "upg_wea_eliminator_lasfusil": "Blastmasters",
+  "upg_wea_eradic_heavymeltarifle": "Multi-meltas",
+  "upg_wea_infiltrat_heal": "Dark Chirurgery",
+  "upg_wea_terminator_assaultcannon": "Reaper Autocannon",
+  "upg_wea_terminator_hvyflamer": "Heavy Flamer",
+  "upg_wea_dreadnoughtrdm_onsgatling": "Reaper Autocannon",
+  "upg_wea_dreadnoughtrdm_plasmainci": "Plasma Cannon",
+  "upg_wea_dreadnoughtrdm_fragstormgrenadelauncher": "Frag Launcher",
+  "upg_wea_dreadnoughtrdm_icarusrocketpod": "Havoc Launcher",
+  "upg_wea_invictor_incendium": "Twin Heavy Flamer",
+  "upg_wea_invictor_twinautocannon": "Reaper Autocannon",
+  "upg_wea_invictor_fragstormgrenadelauncher": "Frag Launcher",
+  "upg_wea_gladiator_reaper": "Autocannon Turret",
+  "upg_wea_gladiator_valiant": "Demolisher Cannon",
+  "upg_wea_gladiator_icarus": "Havoc Launcher",
+  "upg_wea_repulsorexec_lasdestroyer": "Twin Lascannon",
+  "upg_wea_repulsorexec_plasmainci": "Plasma Destroyer",
+  "upg_wea_repulsorexec_plasmainci_overcharge": "Plasma Destroyer Overcharge",
+  "upg_wea_repulsorexec_fragstormgrenadelauncher": "Frag Launcher",
+  "upg_wea_repulsorexec_icarusrocketpod": "Havoc Launcher",
+  "upg_wea_production1_upgrade1": "Expand Chaos Temple",
+  "upg_wea_production2_upgrade1": "Expand Machine Pit",
+  "upg_wea_production3_upgrade1": "Expand Daemon Pit",
+  "upg_wea_powergenerator": "Plasma Generator",
+  "upg_wea_listeningpost_upgrade1": "Fortify Listening Post",
+  "upg_wea_listeningpost_upgrade2": "Fortify Listening Post II",
+  "upg_wea_turretlarge_heavyflamer": "Hellfire Flamers",
+  "upg_wea_turretsmall_twinlastalon": "Twin Lascannon",
+  "upg_wea_chflibruniq_smite_ability": "Doombolt",
+  "upg_wea_chflibruniq_smite_lightning": "Doombolt: Warp Lightning",
+  "upg_wea_chflibruniq_smite_stun": "Doombolt: Daze",
+  "upg_wea_chflibruniq_nullzone": "Warp Rift",
+  "upg_wea_chflibruniq_shield": "Warp Shield",
+  "upg_wea_chflibruniq_aoe_attack": "Chains of Torment",
+  "upg_wea_chflibruniq_rapid": "Warptime",
+  "upg_wea_chflibruniq_weapon_forcestaff": "Force Staff",
+  "upg_wea_chflibruniq_attach_buff": "Sorcerer's Coven",
+  "upg_wea_chflibruniq_attach_buff_boost": "Coven: Warp Fury",
+  "upg_wea_chflibruniq_attach_buff_defensive": "Coven: Warp Wards",
+  "upg_wea_chaplainuniq_charge": "Dark Zeal",
+  "upg_wea_chaplainuniq_boost_melee": "Litany of Slaughter",
+  "upg_wea_chaplainuniq_boost_defense": "Litany of Despair",
+  "upg_wea_chaplainuniq_boost_offence": "Dark Sermon",
+  "upg_wea_chaplainuniq_boost_charge": "Litany of Wrath",
+  "upg_wea_chaplainuniq_boost_delaydeath": "Litany of Defiance",
+  "upg_wea_chaplainuniq_lowhpbonus": "Bloodied Fervour",
+  "upg_wea_chaplainuniq_weapon_default": "Accursed Crozius",
+  "upg_wea_chaplainuniq_attach_buff": "Bearer's Congregation",
+  "upg_wea_chaplainuniq_attackers_debuff": "Aura of Dread",
+  "upg_wea_phoboscptuniq_snipershot_ability": "Killing Shot",
+  "upg_wea_phoboscptuniq_bettersniper": "Killing Shot: Honed",
+  "upg_wea_phoboscptuniq_bomb_plant_ability": "Blight Charge",
+  "upg_wea_phoboscptuniq_vision": "Dark Omen",
+  "upg_wea_phoboscptuniq_stealth": "Shroud of Shadow",
+  "upg_wea_phoboscptuniq_attach_buff": "Champion's Warband",
+  "upg_wea_phoboscptuniq_attach_buff_stealth": "Warband: Shrouded",
+  "upg_wea_phoboscptuniq_target_debuff": "Mark for Death",
+  "upg_wea_phoboscptuniq_weapon_plasma": "Combi-plasma",
+  "upg_wea_phoboscptuniq_weapon_default": "Champion's Bolter",
+  "upg_wea_termcptuniq_battlecry_buff": "Dark Glory",
+  "upg_wea_termcptuniq_active_defence": "Mark of Chaos",
+  "upg_wea_termcptuniq_weapon_assaultcannon": "Reaper Autocannon",
+  "upg_wea_termcptuniq_weapon_hammer": "Daemon Maul",
+  "upg_wea_termcptuniq_weapon_default": "Daemon Blade",
+  "upg_wea_termcptuniq_attach_buff": "Lord's Retinue",
+  "upg_wea_termcptuniq_attach_buff_toughness": "Retinue: Hardened",
+  "upg_wea_termcptuniq_passive_defence": "Warp-Forged Plate",
+  "upg_wea_termcptuniq_melee_passive": "Blade Mastery",
+  "upg_wea_lion_battlecry": "Daemonic Roar",
+  "upg_wea_lion_charge": "Daemonic Charge",
+  "res_wea_advancedprod_damage_1": "Daemonforged Weapons I",
+  "res_wea_advancedprod_damage_2": "Daemonforged Weapons II",
+  "res_wea_advancedprod_damage_3": "Daemonforged Weapons III",
+  "res_wea_basebuildings_health_1": "Hardened Structures",
+  "res_wea_basicinfantry_health_1": "Unholy Vigour I",
+  "res_wea_basicinfantry_health_2": "Unholy Vigour II",
+  "res_wea_basicinfantry_health_3": "Unholy Vigour III",
+  "res_wea_conquerspeed_1": "Swift Conquest I",
+  "res_wea_conquerspeed_2": "Swift Conquest II",
+  "res_wea_droppod_strength_1": "Dreadclaw Plating",
+  "res_wea_droppod_weapons_1": "Dreadclaw Weapons",
+  "res_wea_fortifications_health_1": "Reinforced Turrets I",
+  "res_wea_fortifications_health_2": "Reinforced Turrets II",
+  "res_wea_gladiator_armor_1": "Tank Armour I",
+  "res_wea_gladiator_armor_2": "Tank Armour II",
+  "res_wea_listeningposts_health_1": "Listening Post Plating I",
+  "res_wea_listeningposts_health_2": "Listening Post Plating II",
+  "res_wea_listeningposts_health_3": "Listening Post Plating III",
+  "res_wea_outrider_meleedamage_1": "Biker Chainblades",
+  "res_wea_power_income_1": "Plasma Siphon I",
+  "res_wea_power_income_2": "Plasma Siphon II",
+  "res_wea_power_income_3": "Plasma Siphon III",
+  "res_wea_production2_productionspeed_terminator": "Terminator Muster",
+  "res_wea_production3_xp_buff_1": "Long War Veterans",
+  "res_wea_productionspeed_prod1": "Temple Muster",
+  "res_wea_redeployment_slots_1": "Warp Gate Capacity",
+  "res_wea_repulsor": "Chaos Land Raider",
+  "res_wea_reserve_slots_1": "Reserve Capacity",
+  "res_wea_reservespeed_1": "Swift Reserves",
+  "res_wea_resistance_meleedamage_1": "Warp-Hardened Armour",
+  "res_wea_runandgun_buff_1": "Relentless Advance",
+  "res_wea_startingunits_armor_1": "Scavenged Armour",
+  "res_wea_stealth_strength_1": "Shrouding Rites",
+  "res_wea_tank_invulsave_1": "Daemonic Wards",
+  "res_wea_veterancy_common_1": "Blooded Warband",
+  "res_wea_veterancy_production2_1": "Blooded Engines",
+  "res_wea_walker_toughness_1": "Dreadnought Hide",
+  "res_wea_walkers_health_1": "Dreadnought Frame I",
+  "res_wea_walkers_health_2": "Dreadnought Frame II",
+  "res_wea_weaponbuff_flamethrowers_1": "Warpflame"
+ },
+ "words": [
+  [
+   "Invictor Tactical Warsuit Squad",
+   "Blood Slaughterer"
+  ],
+  [
+   "Redemptor Dreadnought Squad",
+   "Khorne Dreadnought"
+  ],
+  [
+   "Assault Intercessor Squad",
+   "Khorne Berzerkers"
+  ],
+  [
+   "Invictor Tactical Warsuit",
+   "Blood Slaughterer"
+  ],
+  [
+   "Bladeguard Veteran Squad",
+   "Possessed"
+  ],
+  [
+   "Redemptor Dreadnought",
+   "Khorne Dreadnought"
+  ],
+  [
+   "Assault Intercessor",
+   "Khorne Berzerkers"
+  ],
+  [
+   "Bladeguard Veteran",
+   "Possessed"
+  ],
+  [
+   "Infiltrator Squad",
+   "Jakhals"
+  ],
+  [
+   "Intercessor Squad",
+   "World Eaters Legionaries"
+  ],
+  [
+   "Thunderhawk Relay",
+   "Warp Gate"
+  ],
+  [
+   "Hammerfall Bunker",
+   "Hellfire Tower"
+  ],
+  [
+   "Eliminator Squad",
+   "Autocannon Havocs"
+  ],
+  [
+   "Eradicator Squad",
+   "Havocs"
+  ],
+  [
+   "Terminator Squad",
+   "Red Butchers"
+  ],
+  [
+   "Tarantula Turret",
+   "Heavy Bolter Turret"
+  ],
+  [
+   "Chapel Barracks",
+   "Chaos Temple"
+  ],
+  [
+   "Space Marines",
+   "World Eaters"
+  ],
+  [
+   "Auspex Shrine",
+   "Listening Post"
+  ],
+  [
+   "Space Marine",
+   "World Eater"
+  ],
+  [
+   "Chapter Keep",
+   "Desecrated Stronghold"
+  ],
+  [
+   "Infiltrator",
+   "Jakhals"
+  ],
+  [
+   "Intercessor",
+   "World Eaters Legionaries"
+  ],
+  [
+   "Eliminator",
+   "Autocannon Havocs"
+  ],
+  [
+   "Eradicator",
+   "Havocs"
+  ],
+  [
+   "Terminator",
+   "Red Butchers"
+  ],
+  [
+   "Strategium",
+   "Sacrificial Circle"
+  ],
+  [
+   "Drop Pod",
+   "Dreadclaw"
+  ],
+  [
+   "Chapter",
+   "Warband"
+  ],
+  [
+   "Armoury",
+   "Machine Pit"
+  ],
+  [
+   "Sanctum",
+   "Daemon Pit"
+  ]
+ ]
+}

@@ -26,112 +26,112 @@
   [
    "angron",
    "Angron",
-   "rt5-wea"
+   "un5-wea"
   ],
   [
    "lord",
    "Lord of Khorne",
-   "rt5-wea"
+   "un5-wea"
   ],
   [
    "prince",
    "Daemon Prince of Khorne",
-   "rt5-wea"
+   "rt6-wea"
   ],
   [
    "apostle",
    "Blood Apostle",
-   "rt5-wea"
+   "un5-wea"
   ],
   [
    "executioner",
    "Skull Hunter",
-   "rt5-wea"
+   "un5-wea"
   ],
   [
    "jakhal",
    "Jakhals",
-   "rt5-wea"
+   "un5-wea"
   ],
   [
    "legionary",
    "World Eaters Legionaries",
-   "rt5-wea"
+   "un5-wea"
   ],
   [
    "burner",
    "Burners",
-   "rt5-wea"
+   "un5-wea"
   ],
   [
    "berzerker",
    "Khorne Berzerkers",
-   "rt5-wea"
+   "un5-wea"
   ],
   [
    "berzerker_champion",
    "Berzerker champion",
-   "rt5-wea"
+   "un5-wea"
   ],
   [
    "raptor",
    "Raptors",
-   "rt5-wea"
+   "un5-wea"
   ],
   [
    "raptor_champion",
    "Raptor champion",
-   "sf5-wea"
+   "un5-wea"
   ],
   [
    "possessed",
    "Possessed",
-   "sf5-wea"
+   "un5-wea"
   ],
   [
    "havoc",
    "Havocs",
-   "rt5-wea"
+   "un5-wea"
   ],
   [
    "autocannon",
    "Autocannon Havocs",
-   "rt5-wea"
+   "un5-wea"
   ],
   [
    "juggernaut",
    "Bloodcrushers",
-   "rt5-wea"
+   "un5-wea"
   ],
   [
    "slaughterer",
    "Blood Slaughterer",
-   "sf5-wea"
+   "un5-wea"
   ],
   [
    "terminator",
    "Red Butchers",
-   "sf5-wea"
+   "rt6-wea"
   ],
   [
    "dreadnought",
    "Khorne Dreadnought",
-   "rt5-wea"
+   "un5-wea"
   ],
   [
    "predator",
    "Chaos Predator",
-   "rt5-wea"
+   "un5-wea"
   ],
   [
    "vindicator",
    "Chaos Vindicator",
-   "sf5-wea"
+   "un5-wea"
   ],
   [
    "land_raider",
    "Chaos Land Raider",
-   "rt5-wea"
+   "un5-wea"
   ]
  ],
  "buildings": [

@@ -25,153 +25,190 @@
  "units": [
   [
    "angron",
-   "Angron"
+   "Angron",
+   "rt5-wea"
   ],
   [
    "lord",
-   "Lord of Khorne"
+   "Lord of Khorne",
+   "rt5-wea"
   ],
   [
    "prince",
-   "Daemon Prince of Khorne"
+   "Daemon Prince of Khorne",
+   "rt5-wea"
   ],
   [
    "apostle",
-   "Blood Apostle"
+   "Blood Apostle",
+   "rt5-wea"
   ],
   [
    "executioner",
-   "Skull Hunter"
+   "Skull Hunter",
+   "rt5-wea"
   ],
   [
    "jakhal",
-   "Jakhals"
+   "Jakhals",
+   "rt5-wea"
   ],
   [
    "legionary",
-   "World Eaters Legionaries"
+   "World Eaters Legionaries",
+   "rt5-wea"
   ],
   [
    "burner",
-   "World Eaters Legionaries"
+   "Burners",
+   "rt5-wea"
   ],
   [
    "berzerker",
-   "Khorne Berzerkers"
+   "Khorne Berzerkers",
+   "rt5-wea"
   ],
   [
    "berzerker_champion",
-   "Berzerker champion"
+   "Berzerker champion",
+   "rt5-wea"
   ],
   [
    "raptor",
-   "Raptors"
+   "Raptors",
+   "rt5-wea"
   ],
   [
    "raptor_champion",
-   "Raptor champion"
+   "Raptor champion",
+   "sf5-wea"
   ],
   [
    "possessed",
-   "Possessed"
+   "Possessed",
+   "sf5-wea"
   ],
   [
    "havoc",
-   "Havocs"
+   "Havocs",
+   "rt5-wea"
   ],
   [
    "autocannon",
-   "Autocannon Havocs"
+   "Autocannon Havocs",
+   "rt5-wea"
   ],
   [
    "juggernaut",
-   "Bloodcrushers"
+   "Bloodcrushers",
+   "rt5-wea"
   ],
   [
    "slaughterer",
-   "Blood Slaughterer"
+   "Blood Slaughterer",
+   "sf5-wea"
   ],
   [
    "terminator",
-   "Red Butchers"
+   "Red Butchers",
+   "sf5-wea"
   ],
   [
    "dreadnought",
-   "Khorne Dreadnought"
+   "Khorne Dreadnought",
+   "rt5-wea"
   ],
   [
    "predator",
-   "Chaos Predator"
+   "Chaos Predator",
+   "rt5-wea"
   ],
   [
    "vindicator",
-   "Chaos Vindicator"
+   "Chaos Vindicator",
+   "sf5-wea"
   ],
   [
    "land_raider",
-   "Chaos Land Raider"
+   "Chaos Land Raider",
+   "rt5-wea"
   ]
  ],
  "buildings": [
   [
    "bld_hq",
-   "Desecrated Stronghold"
+   "Desecrated Stronghold",
+   "bl5-wea"
   ],
   [
    "bld_temple",
-   "Chaos Temple"
+   "Chaos Temple",
+   "bl5-wea"
   ],
   [
    "bld_machine_pit",
-   "Machine Pit"
+   "Machine Pit",
+   "bl5-wea"
   ],
   [
    "bld_daemon_pit",
-   "Daemon Pit"
+   "Daemon Pit",
+   "bl5-wea"
   ],
   [
    "bld_circle",
-   "Sacrificial Circle"
+   "Sacrificial Circle",
+   "bl5-wea"
   ],
   [
    "bld_warpgate",
-   "Warp Gate"
+   "Warp Gate",
+   "bl5-wea"
   ],
   [
    "bld_listening_post",
-   "Listening Post"
+   "Listening Post",
+   "bl5-wea"
   ],
   [
    "bld_listening_post_2",
-   "Listening Post"
+   "Listening Post (upgraded)",
+   "bl5-wea"
   ],
   [
    "bld_listening_post_3",
-   "Listening Post"
+   "Listening Post (fully upgraded)",
+   "bl5-wea"
   ],
   [
    "bld_generator",
-   "Plasma Generator"
+   "Plasma Generator",
+   "bl5-wea"
   ],
   [
    "bld_power_node",
-   "Power Node"
+   "Power Node",
+   "bl5-wea"
   ],
   [
    "bld_turret",
-   "Heavy Bolter Turret"
+   "Heavy Bolter Turret",
+   "bl5-wea"
   ],
   [
    "bld_turret_missile",
-   "Heavy Bolter Turret"
+   "Missile Turret",
+   "bl5-wea"
   ],
   [
    "bld_tower",
-   "Hellfire Tower"
+   "Hellfire Tower",
+   "bl5-wea"
   ],
   [
    "bld_dreadclaw",
-   "Dreadclaw"
+   "Dreadclaw",
+   "bl5-wea"
   ]
  ]
 }

@@ -73,6 +73,20 @@ The download brings the faction's models, unit pictures and voices. They are con
 carries and Dawn of War: Soulstorm, and are not ours: see
 [dow4-factions, Credits](https://github.com/narfman0/dow4-factions/blob/main/CREDITS.md).
 
+## Optional: another Angron
+
+![The optional Angron in the game](docs/angron-optional.jpg)
+
+`DoW4WorldEaters-Angron-optional.zip` on the Releases page gives Angron a second model, with axe, sword and animations of its own. Only his
+look changes, not his rules; his unit card still shows the other model.
+
+- **Install:** first the World Eaters zip (0.4.0 or newer), then unpack this one into the game folder as well.
+- **Remove:** delete `angron.tyrm` and `angron.json` from `BepInEx/plugins/DoW4Factions/packs/wea/models/override/`. The faction's own Angron
+  comes back.
+- **Credit:** the sculpt is a 3D-print kit, "Angron (Forge)", whose maker we do not know. It is not ours and not under the MIT licence.
+  Colours, skeleton and animations are by this project. If it is yours and you want it credited or taken out, open an
+  [issue](https://github.com/narfman0/dow4-factions/issues) and it will be done.
+
 ## Better models, if you own Space Marine 2 or Battlesector
 
 `python better_models.py` makes better models from your own copy of:

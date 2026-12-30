@@ -54,6 +54,35 @@ This comes with the first release after plugin 0.4.7. In the downloads up to the
 | Blood Apostle | `unit_spm_chaplainuniq*` |
 | Skull Hunter | `unit_spm_phoboscptuniq*` |
 
+## Abilities
+
+*Built, not tested in a match yet and not in a release; it needs a shared plugin newer than 0.4.7.* Khorne hates sorcery, hiding and running away, so
+the abilities that did just that are gone. The new ones are built from abilities of the stock game (all factions) with own numbers, names and texts;
+their effects and sounds are stock. **New** ones are in bold.
+
+| Who | Ability |
+|---|---|
+| Jakhals | **Howling Rush**: 40 % faster and +15 % damage for 8 s. They are no longer invisible from a distance; equipment: Praise the Blood God (more Blood Tithe) or Blood Stimms (lost members come back) |
+| World Eaters Legionaries | Frag Grenades; **Blood Price**: +30 % damage and more armour penetration for 8 s, but 15 % more damage taken |
+| Khorne Berzerkers | **Blood Rage**: +25 % damage and 25 % faster for 8 s |
+| Raptors | Jump Pack Assault |
+| Possessed | **Warp-Knit Flesh** (always on): badly hurt, the squad heals |
+| Autocannon Havocs | **Suppressing Fire**: enemies within 45 m are slower and deal less damage for 8 s. They are no longer invisible from a distance |
+| Havocs | **Braced Fire**: 35 % faster fire and more armour penetration for 10 s, but much slower on their feet |
+| Red Butchers | **Blind Rage**: +50 % damage for 30 s; for the first 12 s they fight on their own and take no orders |
+| Bloodcrushers | **Run Them Down** (always on): +50 % damage to retreating enemies |
+| Khorne Dreadnought | Frag Launcher or Plasma Cannon: Overcharge; **Fire Frenzy**: 50 % faster attacks for 8 s, but 20 % more damage taken |
+| Blood Slaughterer | **Claw Rush**: a charge of up to 35 m that knocks enemies down |
+| Chaos Predator, Chaos Vindicator | **Smoke Launchers**: 35 % less damage taken for 8 s |
+| Chaos Land Raider | Frag Launcher, Plasma Destroyer Overcharge |
+| Angron | Daemonic Roar, Daemonic Charge; **Red Angel's Rage** (always on): World Eaters near him deal 20 % more damage |
+| Lord of Khorne | Call to Slaughter; equipment: **Headlong Charge**, Stench of Slaughter |
+| Daemon Prince of Khorne | **Claim the Skull**: kills one of a squad and heals him; equipment: **Reaping Blow**, **Descent of Wrath** (dives onto the enemy), **Boiling Blood** (enemies take more damage), Endless Slaughter |
+| Blood Apostle | The Red Creed (always on); equipment: Dark Zeal (a charge), Dark Sermon, Litany of Endurance |
+| Skull Hunter | Killing Shot, Shroud of Shadow; equipment: Skull Mine |
+
+Upgrades, research, stratagems and abilities have pictures of the pack's own; none of the Space Marines' is left.
+
 ## Buildings
 
 | World Eaters | Space Marines building it is a twin of |

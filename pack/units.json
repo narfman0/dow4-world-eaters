@@ -23,7 +23,7 @@
     "abi_spm_chflibruniq_smite": { "like": "abi_ork_bbosssquiguniq_squigbite", "cooldown": 45, "auto": "ranged_damage_model_count_prio" },
     "abi_spm_chflibruniq_smite_lightning": { "like": "abi_ork_bbossuniq_heavy_melee_attack", "damage": 2.0, "cooldown": 25, "auto": "ranged_damage_model_count_prio" },
     "abi_spm_chflibruniq_shield": { "like": "abi_ork_stormboy_rocketjump", "range": 40, "cooldown": 35, "damage": 15 },
-    "abi_spm_chflibruniq_aoe_attack": { "like": "abi_spm_termcptuniq_offense_debuff", "radius": 30, "duration": 10, "cooldown": 50, "buff": {"AllDamage": 0}, "with": [["buff_spm_chflibruniq_nullzone", "IncomingDamageMultiplier", 0.2]], "auto": "gorkanaut_selfDmgBuff" },
+    "abi_spm_chflibruniq_aoe_attack": { "like": "abi_spm_termcptuniq_offense_debuff", "radius": 30, "duration": 10, "cooldown": 50, "stack": false, "buff": {"AllDamage": 0}, "with": [["buff_spm_chflibruniq_nullzone", "IncomingDamageMultiplier", 0.2]], "auto": "gorkanaut_selfDmgBuff" },
     "abi_spm_chaplainuniq_charge": { "auto": "general_charge" },
     "abi_spm_chaplainuniq_boost_offence": { "auto": "combat_aoe_buff" }
   },

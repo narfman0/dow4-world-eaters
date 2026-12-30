@@ -13,10 +13,10 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
 | Commander | Rules of | |
 |---|---|---|
-| Lord of Khorne | `unit_spm_termcptuniq_default` | Axe and fury at the head of the warband (Terminator Captain rules). |
-| Daemon Prince of Khorne | `unit_spm_chflibruniq_default` | Raised by slaughter (Chief Librarian rules). |
-| Blood Apostle | `unit_spm_chaplainuniq_default` | Preaches the red creed (Chaplain rules). |
-| Skull Hunter | `unit_spm_phoboscptuniq_default` | Takes the heads that matter (Phobos Captain rules). |
+| Lord of Khorne | `unit_spm_termcptuniq_default` | Axe and fury at the head of the warband. |
+| Daemon Prince of Khorne | `unit_spm_chflibruniq_default` | Raised by slaughter. |
+| Blood Apostle | `unit_spm_chaplainuniq_default` | Preaches the red creed. |
+| Skull Hunter | `unit_spm_phoboscptuniq_default` | Takes the heads that matter. |
 
 ### Angron: bought during the match
 

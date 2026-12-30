@@ -31,35 +31,35 @@
    "name": "Angron",
    "card": "angron",
    "primarch": true,
-   "blurb": "The Red Angel, Daemon Primarch of Khorne (Primarch rules)."
+   "blurb": "The Red Angel, Daemon Primarch of Khorne."
   },
   {
    "id": "unit_wea_lord",
    "donor": "unit_spm_termcptuniq_default",
    "name": "Lord of Khorne",
    "card": "lord",
-   "blurb": "Axe and fury at the head of the warband (Terminator Captain rules)."
+   "blurb": "Axe and fury at the head of the warband."
   },
   {
    "id": "unit_wea_prince",
    "donor": "unit_spm_chflibruniq_default",
    "name": "Daemon Prince of Khorne",
    "card": "prince",
-   "blurb": "Raised by slaughter (Chief Librarian rules)."
+   "blurb": "Raised by slaughter."
   },
   {
    "id": "unit_wea_apostle",
    "donor": "unit_spm_chaplainuniq_default",
    "name": "Blood Apostle",
    "card": "apostle",
-   "blurb": "Preaches the red creed (Chaplain rules)."
+   "blurb": "Preaches the red creed."
   },
   {
    "id": "unit_wea_executioner",
    "donor": "unit_spm_phoboscptuniq_default",
    "name": "Skull Hunter",
    "card": "executioner",
-   "blurb": "Takes the heads that matter (Phobos Captain rules)."
+   "blurb": "Takes the heads that matter."
   }
  ],
  "resource": {

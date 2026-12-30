@@ -4,7 +4,11 @@
   "unit_wea_lord_name": "Lord of Khorne",
   "unit_wea_prince_name": "Daemon Prince of Khorne",
   "unit_wea_apostle_name": "Blood Apostle",
-  "unit_wea_executioner_name": "Skull Hunter"
+  "unit_wea_executioner_name": "Skull Hunter",
+  "upg_wea_intercessor_grenade_ability_title": "Frag Grenades",
+  "context_menu_tooltip_buff_wea_phoboscptuniq_ranged_damage_taken_title": "Mark for Death",
+  "context_menu_tooltip_buff_spm_phoboscptuniq_ranged_damage_taken_title": "Mark for Death",
+  "context_menu_tooltip_reservepreparationtimebuffcomponentdata_label": "Redeployment Time"
  },
  "prefixes": {
   "unit_wea_infiltrat": "Jakhals",
@@ -196,132 +200,146 @@
   "res_wea_walker_toughness_1": "Dreadnought Hide",
   "res_wea_walkers_health_1": "Dreadnought Frame I",
   "res_wea_walkers_health_2": "Dreadnought Frame II",
-  "res_wea_weaponbuff_flamethrowers_1": "Warpflame"
+  "res_wea_weaponbuff_flamethrowers_1": "Warpflame",
+  "abi_wea_asintercessor_rocketjump": "Jump Pack Assault",
+  "res_wea_vanguard_armor_1": "Scarred Hides",
+  "abi_wea_general_grenade_throw": "Frag Grenades",
+  "upg_wea_phoboscptuniq_strategist": "Skull Tally",
+  "abi_wea_dreadnought_fragstorm_attack": "Frag Launcher",
+  "unit_wea_chflibribase_default": "Daemon Prince of Khorne",
+  "abi_wea_dreadnought_rocketlauncher_attack": "Havoc Launcher",
+  "abi_wea_phoboscptuniq_solo_sniper_buff": "Killing Shot: Honed",
+  "abi_wea_phoboscptuniq_global_offense_cp_buff": "Skull Tally",
+  "abi_wea_invictor_fragstorm_attack": "Frag Launcher",
+  "unit_wea_droppod_stormbolter": "Dreadclaw",
+  "abi_wea_repulsorexec_fragstorm_attack": "Frag Launcher",
+  "abi_wea_repulsorexec_rocketlauncher_attack": "Havoc Launcher",
+  "abi_wea_termcptuniq_attach_buff": "Lord's Retinue",
+  "abi_wea_termcptuniq_attach_character_buff": "Lord's Retinue",
+  "abi_wea_phoboscptuniq_attach_character_buff": "Champion's Warband",
+  "abi_wea_phoboscptuniq_attach_character": "Champion's Warband",
+  "abi_wea_termcptuniq_attach_character": "Lord's Retinue",
+  "abi_wea_chflibruniq_attach_buff": "Sorcerer's Coven",
+  "abi_wea_phoboscptuniq_attach_buff": "Champion's Warband",
+  "upg_wea_phoboscptuniq_weapon_debuff": "Headhunter Bolt Pistol",
+  "abi_wea_chflibruniq_attach_character": "Sorcerer's Coven",
+  "abi_wea_phoboscptuniq_attach_buff_stealth": "Warband: Shrouded",
+  "abi_wea_phoboscptuniq_shot_plasma": "Combi-plasma: Overcharge",
+  "abi_wea_termcptuniq_offense_debuff": "Stench of Slaughter",
+  "abi_wea_termcptuniq_emergencyreserve": "Warp Withdrawal",
+  "abi_wea_dreadnoughtrdm_macroplasma_overcharge": "Plasma Destroyer Overcharge",
+  "abi_wea_repulsorexec_plasmainci_overcharge": "Plasma Destroyer Overcharge",
+  "abi_wea_phoboscptuniq_shot_plasma_test": "Combi-plasma: Overcharge",
+  "abi_wea_infiltrat_restore_model_buff": "Blood Stimms",
+  "abi_wea_infiltrator_restore_model": "Blood Stimms",
+  "abi_wea_chflibruniq_attach_buff_boost": "Coven: Warp Fury",
+  "abi_wea_chaplainuniq_attach_character": "Bearer's Congregation",
+  "upg_wea_termcptuniq_debuff_damage": "Stench of Slaughter",
+  "upg_wea_termcptuniq_emergencyreserve": "Warp Withdrawal",
+  "upg_wea_termcptuniq_aoc": "Skin of Brass",
+  "abi_wea_termcptuniq_attach_buff_toughness": "Retinue: Hardened",
+  "upg_wea_termcptuniq_boost_defense": "Collar of Brass",
+  "upg_wea_termcptuniq_boost_offense": "Berserk Fury",
+  "abi_wea_gladiator_rocketlauncher_attack": "Havoc Launcher",
+  "abi_wea_chaplainuniq_attach_buff": "Bearer's Congregation",
+  "abi_wea_chaplainuniq_attackers_debuff": "Aura of Dread",
+  "abi_wea_chaplainuniq_aura_aoc": "The Red Creed",
+  "abi_wea_chaplainuniq_boost_charge": "Litany of Wrath",
+  "abi_wea_chaplainuniq_boost_delaydeath": "Litany of Defiance",
+  "abi_wea_chaplainuniq_lowhpbonus": "Bloodied Fervour",
+  "abi_wea_termcptuniq_aoc_onhit_new": "Skin of Brass",
+  "upg_wea_chaplainuniq_aura_aoc": "The Red Creed",
+  "upg_wea_infiltrat_restore_model": "Blood Stimms",
+  "abi_wea_termcptuniq_boost_defense": "Collar of Brass",
+  "abi_wea_termcptuniq_boost_offense": "Berserk Fury",
+  "abi_wea_lion_passive": "Red Angel's Rage",
+  "abi_wea_asintercessorsgt_plasma_supercharge": "Champion: Overcharged Plasma",
+  "abi_wea_asintercessorsgt_plasma_overcharge": "Champion: Overcharged Plasma",
+  "abi_wea_intercessorsgt_plasma_overcharge": "Champion: Overcharged Plasma"
+ },
+ "keep": [
+  "Burning Hatred",
+  "Fire Overwatch",
+  "Lightning Deployment",
+  "Reinforced Bulwarks",
+  "War-Tempered Artifice",
+  "Primarch"
+ ],
+ "weapons": {
+  "listeningpost2": "Heavy Bolter",
+  "listeningpost3": "Reaper Autocannon",
+  "stormbolter": "Combi-bolter"
  },
  "words": [
-  [
-   "Invictor Tactical Warsuit Squad",
-   "Blood Slaughterer"
-  ],
-  [
-   "Redemptor Dreadnought Squad",
-   "Khorne Dreadnought"
-  ],
-  [
-   "Assault Intercessor Squad",
-   "Khorne Berzerkers"
-  ],
-  [
-   "Invictor Tactical Warsuit",
-   "Blood Slaughterer"
-  ],
-  [
-   "Bladeguard Veteran Squad",
-   "Possessed"
-  ],
-  [
-   "Redemptor Dreadnought",
-   "Khorne Dreadnought"
-  ],
-  [
-   "Assault Intercessor",
-   "Khorne Berzerkers"
-  ],
-  [
-   "Bladeguard Veteran",
-   "Possessed"
-  ],
-  [
-   "Infiltrator Squad",
-   "Jakhals"
-  ],
-  [
-   "Intercessor Squad",
-   "World Eaters Legionaries"
-  ],
-  [
-   "Thunderhawk Relay",
-   "Warp Gate"
-  ],
-  [
-   "Hammerfall Bunker",
-   "Hellfire Tower"
-  ],
-  [
-   "Eliminator Squad",
-   "Autocannon Havocs"
-  ],
-  [
-   "Eradicator Squad",
-   "Havocs"
-  ],
-  [
-   "Terminator Squad",
-   "Red Butchers"
-  ],
-  [
-   "Tarantula Turret",
-   "Heavy Bolter Turret"
-  ],
-  [
-   "Chapel Barracks",
-   "Chaos Temple"
-  ],
-  [
-   "Space Marines",
-   "World Eaters"
-  ],
-  [
-   "Auspex Shrine",
-   "Listening Post"
-  ],
-  [
-   "Space Marine",
-   "World Eater"
-  ],
-  [
-   "Chapter Keep",
-   "Desecrated Stronghold"
-  ],
-  [
-   "Infiltrator",
-   "Jakhals"
-  ],
-  [
-   "Intercessor",
-   "World Eaters Legionaries"
-  ],
-  [
-   "Eliminator",
-   "Autocannon Havocs"
-  ],
-  [
-   "Eradicator",
-   "Havocs"
-  ],
-  [
-   "Terminator",
-   "Red Butchers"
-  ],
-  [
-   "Strategium",
-   "Sacrificial Circle"
-  ],
-  [
-   "Drop Pod",
-   "Dreadclaw"
-  ],
-  [
-   "Chapter",
-   "Warband"
-  ],
-  [
-   "Armoury",
-   "Machine Pit"
-  ],
-  [
-   "Sanctum",
-   "Daemon Pit"
-  ]
+  ["Supercharge Macro Plasma Incinerator", "Plasma Destroyer Overcharge"],
+  ["Twin Heavy Onslaught Gatling Cannon", "Heavy Bolter"],
+  ["Invictor Tactical Warsuit Squad", "Blood Slaughterer"],
+  ["Redemptor Dreadnought Squad", "Khorne Dreadnought"],
+  ["Repulsor Executioner Squad", "Chaos Land Raider"],
+  ["Assault Intercessor Squad", "Khorne Berzerkers"],
+  ["Invictor Tactical Warsuit", "Blood Slaughterer"],
+  ["Supercharge Plasma Pistol", "Champion: Overcharged Plasma"],
+  ["Fragstorm Grenade Barrage", "Frag Launcher"],
+  ["Bladeguard Veteran Squad", "Possessed"],
+  ["Special Issue Ammunition", "Killing Shot"],
+  ["Supercharge Combi-Plasma", "Combi-plasma: Overcharge"],
+  ["Gladiator Valiant Squad", "Chaos Vindicator"],
+  ["Gladiator Reaper Squad", "Chaos Predator"],
+  ["Chief Librarian Squads", "Daemon Princes of Khorne"],
+  ["Redemptor Dreadnought", "Khorne Dreadnought"],
+  ["Company Master Squads", "Lords of Khorne"],
+  ["Chief Librarian Squad", "Daemon Prince of Khorne"],
+  ["Storm Bolter Drop Pod", "Dreadclaw"],
+  ["Repulsor Executioner", "Chaos Land Raider"],
+  ["Company Master Squad", "Lord of Khorne"],
+  ["Assault Intercessor", "Khorne Berzerkers"],
+  ["Bladeguard Veteran", "Possessed"],
+  ["a Terminator Squad", "Red Butchers"],
+  ["Space Marine units", "World Eaters units"],
+  ["Infiltrator Squad", "Jakhals"],
+  ["Intercessor Squad", "World Eaters Legionaries"],
+  ["Thunderhawk Relay", "Warp Gate"],
+  ["Hammerfall Bunker", "Hellfire Tower"],
+  ["Gladiator Valiant", "Chaos Vindicator"],
+  ["Eliminator Squad", "Autocannon Havocs"],
+  ["Eradicator Squad", "Havocs"],
+  ["Terminator Squad", "Red Butchers"],
+  ["Tarantula Turret", "Heavy Bolter Turret"],
+  ["Gladiator Reaper", "Chaos Predator"],
+  ["Chief Librarians", "Daemon Princes of Khorne"],
+  ["an Auspex Shrine", "a Listening Post"],
+  ["Chapel Barracks", "Chaos Temple"],
+  ["Emperor's Wrath", "Doombolt: Warp Lightning"],
+  ["Company Masters", "Lords of Khorne"],
+  ["Chief Librarian", "Daemon Prince of Khorne"],
+  ["Power Generator", "Plasma Generator"],
+  ["Outrider Squad", "Bloodcrushers"],
+  ["Company Master", "Lord of Khorne"],
+  ["Chaplain Squad", "Blood Apostle"],
+  ["Twin Las-Talon", "Reaper Autocannon"],
+  ["Space Marines", "World Eaters"],
+  ["Auspex Shrine", "Listening Post"],
+  ["A Thunderhawk", "A Heldrake"],
+  ["Captain Squad", "Skull Hunter"],
+  ["Space Marine", "World Eater"],
+  ["Chapter Keep", "Desecrated Stronghold"],
+  ["Storm Bolter", "Combi-bolter"],
+  ["Infiltrator", "Jakhals"],
+  ["Intercessor", "World Eaters Legionaries"],
+  ["Eliminator", "Autocannon Havocs"],
+  ["Eradicator", "Havocs"],
+  ["Terminator", "Red Butchers"],
+  ["Strategium", "Sacrificial Circle"],
+  ["an Armoury", "a Machine Pit"],
+  ["Gladiator", "Chaos Predator and Chaos Vindicator"],
+  ["Armouries", "Machine Pits"],
+  ["Drop Pod", "Dreadclaw"],
+  ["Outrider", "Bloodcrushers"],
+  ["Chaplain", "Blood Apostle"],
+  ["Chapter", "Warband"],
+  ["Armoury", "Machine Pit"],
+  ["Sanctum", "Daemon Pit"],
+  ["Captain", "Skull Hunter"],
+  ["Smite", "Doombolt"]
  ]
 }

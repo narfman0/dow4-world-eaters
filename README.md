@@ -56,7 +56,7 @@ This comes with the first release after plugin 0.4.7. In the downloads up to the
 
 ## Abilities
 
-*Built, not tested in a match yet and not in a release; it needs a shared plugin newer than 0.4.7.* Khorne hates sorcery, hiding and running away, so
+*Tested in matches on 2026-12-30, not in a release yet; it needs a shared plugin newer than 0.4.7.* Khorne hates sorcery, hiding and running away, so
 the abilities that did just that are gone. The new ones are built from abilities of the stock game (all factions) with own numbers, names and texts;
 their effects and sounds are stock. **New** ones are in bold.
 

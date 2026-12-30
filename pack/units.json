@@ -13,7 +13,7 @@
     "abi_wea_warp_knit_flesh": { "like": "abi_adm_tchnoarchuniq_selfrepair", "give": ["unit_spm_bladeguard"], "fallen": true, "amount": 3.125, "without": ["SetAnimatorParameter"] },
     "abi_wea_suppressing_fire": { "like": "abi_spm_termcptuniq_offense_debuff", "give": ["unit_spm_eliminator"], "radius": 45, "duration": 8, "cooldown": 45, "buff": {"AllDamage": -0.15}, "with": [["buff_nec_chronomancuniq_timefreeze_bubble_debuff", "MotionSpeed", -0.3]], "auto": "gorkanaut_selfDmgBuff" },
     "abi_wea_braced_fire": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_eradic"], "without": ["DamageTarget"], "duration": 10, "cooldown": 40, "buff": {"FiringRate": 0.35}, "with": [["buff_adm_skimarshaluniq_statboost_buff", "ArmorPenetration", 3], ["buff_nec_chronomancuniq_timefreeze_bubble_debuff", "MotionSpeed", -0.6]] },
-    "abi_wea_blind_rage": { "like": "abi_nec_skorpekhlduniq_madness", "give": ["unit_spm_terminator"], "duration": 12, "cooldown": 60, "buff": {"AllDamage": 0.5} },
+    "abi_wea_blind_rage": { "like": "abi_nec_skorpekhlduniq_madness", "give": ["unit_spm_terminator"], "duration": 12, "cooldown": 60, "buff": {"AllDamage": 0.5}, "auto": "gorkanaut_selfDmgBuff" },
     "abi_wea_run_them_down": { "like": "abi_ork_warbossuniq_retreat_damage_buff", "give": ["unit_spm_outrider"], "buff": {"RetreatDamageModifier": 0.5} },
     "abi_wea_fire_frenzy": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_dreadnoughtrdm"], "without": ["DamageTarget"], "duration": 8, "cooldown": 45, "buff": {"FiringRate": 0.5}, "with": [["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", 0.2]] },
     "abi_spm_invictor_fragstorm_attack": { "like": "abi_ork_gorkanaut_charge", "range": 35, "cooldown": 35 },

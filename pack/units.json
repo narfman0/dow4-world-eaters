@@ -18,7 +18,6 @@
     "abi_wea_fire_frenzy": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_dreadnoughtrdm"], "without": ["DamageTarget"], "duration": 8, "cooldown": 45, "buff": {"FiringRate": 0.5}, "with": [["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", 0.2]] },
     "abi_spm_invictor_fragstorm_attack": { "like": "abi_ork_gorkanaut_charge", "range": 35, "cooldown": 35 },
     "abi_wea_smoke_launchers": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_gladiator"], "without": ["DamageTarget"], "duration": 8, "cooldown": 45, "buff": {"FiringRate": 0}, "with": [["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", -0.35]] },
-    "abi_spm_lion_battlecry": { "buff": {"IncomingDamageMultiplier": -0.5}, "_comment": "-0.8 as it stands. Shares of damage taken add up: with Smoke Launchers (-0.35) on top a tank near Angron took x0.00" },
     "abi_wea_red_angels_rage": { "like": "abi_adm_skimarshaluniq_aurabuff", "give": ["unit_spm_primarch_lion"], "radius": 25, "stack": false, "buff": {"AllDamage": 0.2, "IncomingDamageMultiplier": 0} },
     "abi_spm_termcptuniq_emergencyreserve": { "like": "abi_spm_chaplainuniq_charge", "range": 35, "cooldown": 40, "auto": "general_charge" },
     "abi_spm_chflibruniq_smite": { "like": "abi_ork_bbosssquiguniq_squigbite", "cooldown": 45, "auto": "ranged_damage_model_count_prio" },

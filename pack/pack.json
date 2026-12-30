@@ -30,6 +30,7 @@
    "donor": "unit_spm_primarch_lion",
    "name": "Angron",
    "card": "angron",
+   "primarch": true,
    "blurb": "The Red Angel, Daemon Primarch of Khorne (Primarch rules)."
   },
   {

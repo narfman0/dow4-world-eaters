@@ -58,18 +58,18 @@ get him.
 | Blood Apostle | `unit_spm_chaplainuniq*` |
 | Skull Hunter | `unit_spm_phoboscptuniq*` |
 
-**Not in 0.6.0:** Burners are on sale, in the Chaos Temple beside the World Eaters Legionaries: 320 requisition, no power, 15 seconds. They burn whole squads from close by and have nothing to buy; commanders can join them. Up to 0.6.0 no building made
-them. Computer players do not buy them yet. It needs a shared plugin newer than 0.6.0.
+**New in 0.7.0:** Burners are on sale, in the Chaos Temple beside the World Eaters Legionaries: 320 requisition, no power, 15 seconds. They burn whole squads from close by and have nothing to buy; commanders can join them. Up to 0.6.0 no building made
+them. Computer players do not buy them yet. It needs the shared plugin 0.7.0.
 
 ## Transports
 
-Not in 0.6.0. The Chaos Land Raider carries two squads, commanders on foot included. Select infantry and right-click on the transport to board; its button
+*New in 0.7.0.* The Chaos Land Raider carries two squads, commanders on foot included. Select infantry and right-click on the transport to board; its button
 "Unload" lets everybody out. A squad inside keeps its card in the unit bar, grey, and nobody shoots from inside. When the transport is destroyed,
 its passengers are thrown out with 40 % less health. Vehicles, walkers, Bloodcrushers, the Daemon Prince and Angron stay outside. The computer player
 does not load its transports.
 
 New beside it: the **Chaos Rhino**, 280 requisition, 20 power, 20 seconds, from the first vehicle building, without its upgrade. It carries two squads, is faster than the
-tanks and lightly armoured, and has only a combi-bolter against infantry. The computer player does not buy it. It needs a shared plugin newer than 0.6.0.
+tanks and lightly armoured, and has only a combi-bolter against infantry. The computer player does not buy it. It needs the shared plugin 0.7.0.
 
 ## Abilities
 
@@ -81,7 +81,7 @@ their effects and sounds are stock. **New** ones are in bold.
 |---|---|
 | Jakhals | **Howling Rush**: 40 % faster and +15 % damage for 8 s. They are no longer invisible from a distance; equipment: Praise the Blood God (more Blood Tithe) or Blood Stimms (lost members come back) |
 | World Eaters Legionaries | Frag Grenades; **Blood Price**: +30 % damage and more armour penetration for 8 s, but 15 % more damage taken |
-| Burners (not in 0.6.0) | Frag Grenades; **Blood Price** |
+| Burners (new in 0.7.0) | Frag Grenades; **Blood Price** |
 | Khorne Berzerkers | **Blood Rage**: +25 % damage and 25 % faster for 8 s |
 | Raptors | Jump Pack Assault |
 | Possessed | **Warp-Knit Flesh** (always on): badly hurt, the squad heals |

@@ -1,10 +1,13 @@
 {
   "units": [
-    { "id": "unit_wea_angron", "donor": "unit_spm_primarch_lion", "cost": 2.0, "time": 1.5 },
+    { "id": "unit_wea_angron", "donor": "unit_spm_primarch_lion", "population": 20, "upkeep": 90 },
     { "id": "unit_wea_lord", "donor": "unit_spm_termcptuniq_default" },
     { "id": "unit_wea_prince", "donor": "unit_spm_chflibruniq_default" },
     { "id": "unit_wea_apostle", "donor": "unit_spm_chaplainuniq_default" },
     { "id": "unit_wea_executioner", "donor": "unit_spm_phoboscptuniq_default" }
+  ],
+  "offers": [
+    {"at": "bdg_spm_hq", "like": "unit_spm_chflibruniq_default", "unit": "unit_wea_angron", "price": [1200, 150], "time": 45, "needs": "bdg_spm_production3_s2"}
   ],
   "abilities": {
     "abi_wea_howling_rush": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_infiltrat"], "without": ["DamageTarget"], "duration": 8, "cooldown": 40, "buff": {"FiringRate": 0}, "with": [["buff_nec_chronomancuniq_timefreeze_bubble_debuff", "MotionSpeed", 0.4], ["buff_nec_skorpekhlduniq_madness", "AllDamage", 0.15]] },

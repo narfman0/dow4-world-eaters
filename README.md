@@ -23,11 +23,14 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 The Red Angel, Daemon Primarch of Khorne (Primarch rules, `unit_spm_primarch_lion`).
 
 He is not on the lobby's commander list. Pick one of the commanders above; in the match your headquarters, the Desecrated Stronghold,
-sells Angron too, so you can have both on the field, one of each. He costs 700 requisition and 60 power and takes 45 seconds. If he
-falls, you can buy him again for the same price (is the headquarters still selected, select something else first, or his button does
-not show). Computer players do not get him yet.
+sells Angron too, so you can have both on the field, one of each. His button is there from the start but stays grey until you own an
+**upgraded Daemon Pit**; its text says so. He costs 1200 requisition and 150 power, takes 45 seconds, and while he lives he takes 20
+population and 90 requisition a minute. If he falls, you can buy him again for the same price (is the headquarters still selected, select
+something else first, or his button may stay grey). Computer players save for him and buy him too, from Medium up; Easy and Very Easy
+do not get him.
 
-This comes with the first release after plugin 0.4.7. In the downloads up to then Angron is the first commander on the lobby's list.
+This is on `main` and comes with the first release after 0.5.0. In 0.5.0 he costs 700 requisition and 60 power, can be bought from the
+start, and computer players do not get him.
 
 ## Units
 

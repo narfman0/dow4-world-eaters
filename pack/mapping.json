@@ -3,6 +3,7 @@
   "models": {
     "jakhal": {
       "source": "jakhal",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
@@ -77,6 +78,7 @@
     },
     "berzerker": {
       "source": "berzerker",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
@@ -103,6 +105,7 @@
     },
     "berzerker_champion": {
       "source": "berzerker_champion",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2"
@@ -128,6 +131,7 @@
     },
     "raptor": {
       "source": "raptor",
+      "leftHanded": true,
       "idle": [
         "idle_pistol_1",
         "idle_pistol_2",
@@ -155,6 +159,7 @@
     },
     "raptor_champion": {
       "source": "raptor_champion",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2"
@@ -299,6 +304,7 @@
     },
     "terminator_autocannon": {
       "source": "terminator_autocannon",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2"
@@ -322,6 +328,7 @@
     },
     "terminator_flamer": {
       "source": "terminator_flamer",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2"
@@ -345,6 +352,7 @@
     },
     "terminator": {
       "source": "terminator",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2"
@@ -391,6 +399,7 @@
     },
     "lord": {
       "source": "lord",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
@@ -441,6 +450,7 @@
     },
     "apostle": {
       "source": "apostle",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
@@ -473,6 +483,7 @@
     },
     "executioner": {
       "source": "executioner",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",

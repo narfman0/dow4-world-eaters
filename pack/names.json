@@ -1,5 +1,7 @@
 {
  "names": {
+  "unit_wea_infernus_pyreblaster_role": "Flamer Infantry",
+  "unit_wea_infernus_pyreblaster_description": "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>",
   "unit_wea_angron_name": "Angron",
   "unit_wea_lord_name": "Lord of Khorne",
   "unit_wea_prince_name": "Daemon Prince of Khorne",

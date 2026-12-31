@@ -59,7 +59,7 @@ get him.
 | Skull Hunter | `unit_spm_phoboscptuniq*` |
 
 **New in 0.7.0:** Burners are on sale, in the Chaos Temple beside the World Eaters Legionaries: 320 requisition, no power, 15 seconds. They burn whole squads from close by and have nothing to buy; commanders can join them. Up to 0.6.0 no building made
-them. Computer players do not buy them yet. It needs the shared plugin 0.7.0.
+them. Computer players buy them too. It needs the shared plugin 0.7.0.
 
 ## Transports
 

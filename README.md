@@ -3,7 +3,7 @@
 A faction pack for [DoW4 Factions](https://github.com/narfman0/dow4-factions): **World Eaters** as its own entry in the
 skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
-**Status:** experimental. It loads, shows its own models, and its AI won its check match; nobody has played it by hand yet.
+**Status:** experimental. It loads, shows its own models, and its AI won its check match.
 
 <!-- base -->
 ![World Eaters: units and buildings in the game](docs/base.jpg)
@@ -205,4 +205,4 @@ is by KING Art Games.
 - **Resource:** **Blood Tithe**: Khorne cares not from whence the blood flows: every death counts, their own as well.
 - **Buildings** are the Chaos Space Marines' in this legion's colours.
 
-Not tested: playing it by hand, the HUD colour, voices by ear, animations judged in motion, stratagem and ability names on screen, other maps, matches between two Chaos factions.
+Not tested: the HUD colour, voices by ear, animations judged in motion, stratagem and ability names on screen, other maps, matches between two Chaos factions.

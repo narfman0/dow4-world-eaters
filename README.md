@@ -83,6 +83,8 @@ their effects and sounds are stock. **New** ones are in bold.
 
 Upgrades, research, stratagems and abilities have pictures of the pack's own; none of the Space Marines' is left.
 
+The Red Butchers and the Dreadnought carry the weapon you buy for them.
+
 ## Buildings
 
 | World Eaters | Space Marines building it is a twin of |

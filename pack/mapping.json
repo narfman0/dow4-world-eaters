@@ -278,6 +278,52 @@
       ],
       "height": 5.0
     },
+    "terminator_autocannon": {
+      "source": "terminator_autocannon",
+      "idle": [
+        "idle_1",
+        "idle_2"
+      ],
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2"
+      ],
+      "fire": [
+        "fire_autocannon"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "height": 4.71,
+      "moveSpeed": 3.8,
+      "_note": "the butcher with the autocannon he bought; it hangs below his feet, built box 3.64 against 2.47, so the height is raised to keep him his size"
+    },
+    "terminator_flamer": {
+      "source": "terminator_flamer",
+      "idle": [
+        "idle_1",
+        "idle_2"
+      ],
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2"
+      ],
+      "fire": [
+        "fire_1"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "height": 3.2,
+      "moveSpeed": 3.8,
+      "_note": "the butcher with the flamer he bought"
+    },
     "terminator": {
       "source": "terminator",
       "idle": [
@@ -425,12 +471,34 @@
       "height": 3.0,
       "_note": "squad leader; every clip is borrowed from the Space Marine sergeant and marine models; the two stalks at shoulder height are its backpack exhausts; built box 2.14"
     },
+    "dreadnought_plasma": {
+      "source": "dreadnought_plasma",
+      "idle": [
+        "idle_1"
+      ],
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "weapon_r_fire_plasma_cannon"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "height": 6.4,
+      "moveSpeed": 4.8,
+      "_note": "Khorne's hull, the plasma cannon it bought"
+    },
     "dreadnought": {
       "source": "dreadnought",
       "idle": [
         "idle_1"
       ],
-      "moveSpeed": 4.8,
       "move": [
         "run_1"
       ],
@@ -445,8 +513,9 @@
       "die": [
         "die_1"
       ],
-      "height": 5.8,
-      "_note": "plain hull (vis_master), left claw, right autocannon; built box 3.71 with the icon on the hull"
+      "height": 6.4,
+      "moveSpeed": 4.8,
+      "_note": "Khorne's hull (corpus_khorne), left claw, right autocannon; built box 4.09 against 3.71 before, height raised with it"
     },
     "predator": {
       "source": "predator",
@@ -764,6 +833,14 @@
     "spm_invictor*": "slaughterer",
     "mod_spm_invictor*": "slaughterer",
     "wea_invictor*": "slaughterer",
+    "spm_terminator_assaultcannon*": "terminator_autocannon",
+    "mod_spm_terminator_assaultcannon*": "terminator_autocannon",
+    "wea_terminator_assaultcannon*": "terminator_autocannon",
+    "wea_wg_terminator_assaultcannon*": "terminator_autocannon",
+    "spm_terminator_hvyflamer*": "terminator_flamer",
+    "mod_spm_terminator_hvyflamer*": "terminator_flamer",
+    "wea_terminator_hvyflamer*": "terminator_flamer",
+    "wea_wg_terminator_hvyflamer*": "terminator_flamer",
     "spm_terminator*": "terminator",
     "mod_spm_terminator*": "terminator",
     "wea_terminator*": "terminator",
@@ -782,6 +859,9 @@
     "spm_phoboscptuniq*": "executioner",
     "mod_spm_phoboscptuniq*": "executioner",
     "wea_phoboscptuniq*": "executioner",
+    "spm_dreadnoughtrdm_plasmainci*": "dreadnought_plasma",
+    "mod_spm_dreadnoughtrdm_plasmainci*": "dreadnought_plasma",
+    "wea_dreadnoughtrdm_plasmainci*": "dreadnought_plasma",
     "spm_dreadnoughtrdm*": "dreadnought",
     "mod_spm_dreadnoughtrdm*": "dreadnought",
     "wea_dreadnoughtrdm*": "dreadnought",

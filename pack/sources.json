@@ -428,6 +428,101 @@
     "organic": true
    }
   },
+  "terminator_autocannon": {
+   "source": "chaos_lord_terminator",
+   "donor": [],
+   "show": [
+    "terminator_body_d2",
+    "foreleg_d2",
+    "standard_chest_armor",
+    "terminator_head_d201_khorne",
+    "shoulder_undivided_01_d2",
+    "shoulder_undivided_parts_d2",
+    "shoulder_undivided_r_01_d2",
+    "chain_axe_d2",
+    "reaper_autocannon"
+   ],
+   "mapping": {
+    "height": 4.71,
+    "idle": [
+     "idle_1",
+     "idle_2"
+    ],
+    "moveSpeed": 3.8,
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2"
+    ],
+    "fire": [
+     "fire_autocannon"
+    ],
+    "die": [
+     "die_1"
+    ],
+    "_note": "the butcher with the autocannon he bought; it hangs below his feet, built box 3.64 against 2.47, so the height is raised to keep him his size"
+   },
+   "keys": [
+    "spm_terminator_assaultcannon*",
+    "mod_spm_terminator_assaultcannon*",
+    "wea_terminator_assaultcannon*",
+    "wea_wg_terminator_assaultcannon*"
+   ],
+   "clips": [
+    "idle_1",
+    "idle_2",
+    "run_1",
+    "melee_1",
+    "melee_2",
+    "fire_autocannon",
+    "die_1"
+   ]
+  },
+  "terminator_flamer": {
+   "source": "chaos_lord_terminator",
+   "donor": [],
+   "show": [
+    "terminator_body_d2",
+    "foreleg_d2",
+    "standard_chest_armor",
+    "terminator_head_d201_khorne",
+    "shoulder_undivided_01_d2",
+    "shoulder_undivided_parts_d2",
+    "shoulder_undivided_r_01_d2",
+    "chain_axe_d2",
+    "weapon_combi_flamer"
+   ],
+   "mapping": {
+    "height": 3.2,
+    "idle": [
+     "idle_1",
+     "idle_2"
+    ],
+    "moveSpeed": 3.8,
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2"
+    ],
+    "fire": [
+     "fire_1"
+    ],
+    "die": [
+     "die_1"
+    ],
+    "_note": "the butcher with the flamer he bought"
+   },
+   "keys": [
+    "spm_terminator_hvyflamer*",
+    "mod_spm_terminator_hvyflamer*",
+    "wea_terminator_hvyflamer*",
+    "wea_wg_terminator_hvyflamer*"
+   ]
+  },
   "terminator": {
    "source": "chaos_lord_terminator",
    "donor": [
@@ -659,14 +754,46 @@
     "_note": "squad leader; every clip is borrowed from the Space Marine sergeant and marine models; the two stalks at shoulder height are its backpack exhausts; built box 2.14"
    }
   },
+  "dreadnought_plasma": {
+   "source": "chaos_dreadnought",
+   "donor": [],
+   "args": "--show corpus_khorne,foot_r,foot_l,object01,object02,object03,object04,chaos_dreadnought_leg_left_shin,chaos_dreadnought_leg_left,chaos_dreadnought_leg_right_shin,chaos_dreadnought_leg_right,chaos_dreadnought_pelvis,dreadnaught_melee_shoulder_l,dreadnaught_melee_bicep_l,dreadnaught_melee_forearm_l,dreadnaught_melee_wrist_l,dreadnaught_melee_l_panel,dreadnaught_melee_shoulder_r,weapon_plasma_cannon --clips idle_1,run_1,melee_1,melee_2,melee_3,weapon_r_fire_plasma_cannon,die_1",
+   "mapping": {
+    "height": 6.4,
+    "idle": [
+     "idle_1"
+    ],
+    "moveSpeed": 4.8,
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2",
+     "melee_3"
+    ],
+    "fire": [
+     "weapon_r_fire_plasma_cannon"
+    ],
+    "die": [
+     "die_1"
+    ],
+    "_note": "Khorne's hull, the plasma cannon it bought"
+   },
+   "keys": [
+    "spm_dreadnoughtrdm_plasmainci*",
+    "mod_spm_dreadnoughtrdm_plasmainci*",
+    "wea_dreadnoughtrdm_plasmainci*"
+   ]
+  },
   "dreadnought": {
    "source": "chaos_dreadnought",
    "donor": [
     "dreadnoughtrdm"
    ],
-   "args": "--show corpus,cloth_undivided,foot_r,foot_l,object01,object02,object03,object04,chaos_dreadnought_leg_left_shin,chaos_dreadnought_leg_left,chaos_dreadnought_leg_right_shin,chaos_dreadnought_leg_right,chaos_dreadnought_pelvis,dreadnaught_melee_shoulder_l,dreadnaught_melee_bicep_l,dreadnaught_melee_forearm_l,dreadnaught_melee_wrist_l,dreadnaught_melee_l_panel,dreadnaught_melee_shoulder_r,weapon_autocannon --clips idle_1,run_1,melee_1,melee_2,melee_3,weapon_r_fire_autocannon,die_1",
+   "args": "--show corpus_khorne,foot_r,foot_l,object01,object02,object03,object04,chaos_dreadnought_leg_left_shin,chaos_dreadnought_leg_left,chaos_dreadnought_leg_right_shin,chaos_dreadnought_leg_right,chaos_dreadnought_pelvis,dreadnaught_melee_shoulder_l,dreadnaught_melee_bicep_l,dreadnaught_melee_forearm_l,dreadnaught_melee_wrist_l,dreadnaught_melee_l_panel,dreadnaught_melee_shoulder_r,weapon_autocannon --clips idle_1,run_1,melee_1,melee_2,melee_3,weapon_r_fire_autocannon,die_1",
    "mapping": {
-    "height": 5.8,
+    "height": 6.4,
     "idle": [
      "idle_1"
     ],
@@ -685,7 +812,7 @@
     "die": [
      "die_1"
     ],
-    "_note": "plain hull (vis_master), left claw, right autocannon; built box 3.71 with the icon on the hull"
+    "_note": "Khorne's hull (corpus_khorne), left claw, right autocannon; built box 4.09 against 3.71 before, height raised with it"
    }
   },
   "predator": {

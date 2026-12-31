@@ -372,6 +372,7 @@
    ],
    "args": "--show juggernaut_torso,bloodletter_body,bloodletter_head_leader,hellblade --clips idle_1,idle_2,run_1,melee_1,melee_2,melee_3,die_1",
    "mapping": {
+    "paintedIn": [124, 16, 18, 213, 12, 12, 221, 70, 4],
     "height": 3.4,
     "idle": [
      "idle_1",
@@ -401,6 +402,7 @@
    ],
    "args": "--clips idle_1,idle_2,run_1,melee_1,melee_2,fire_main,fire_left,die",
    "mapping": {
+    "paintedIn": [124, 16, 18, 213, 12, 12, 221, 70, 4],
     "height": 5.0,
     "idle": [
      "idle_1",
@@ -641,6 +643,7 @@
     "chaos_lord_cloak"
    ],
    "mapping": {
+    "paintedIn": [124, 16, 18, 213, 12, 12, 221, 70, 4],
     "height": 6.3,
     "idle": [
      "idle_1",

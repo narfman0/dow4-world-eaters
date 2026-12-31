@@ -237,6 +237,7 @@
     },
     "juggernaut": {
       "source": "juggernaut",
+      "paintedIn": [124, 16, 18, 213, 12, 12, 221, 70, 4],
       "idle": [
         "idle_1",
         "idle_2"
@@ -263,6 +264,7 @@
     },
     "slaughterer": {
       "source": "slaughterer",
+      "paintedIn": [124, 16, 18, 213, 12, 12, 221, 70, 4],
       "idle": [
         "idle_1",
         "idle_2"
@@ -414,6 +416,7 @@
     },
     "prince": {
       "source": "prince",
+      "paintedIn": [124, 16, 18, 213, 12, 12, 221, 70, 4],
       "idle": [
         "idle_1",
         "idle_2",

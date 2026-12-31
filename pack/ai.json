@@ -1,0 +1,60 @@
+{
+  "_comment": "World Eaters: attack all the time, hardly a turret. Jakhals, Berzerkers, Bloodcrushers.",
+  "phases": [
+    {"jakhals": 1, "berzerkers": 0.5, "butchery": 0.6},
+    {"berzerkers": 1, "butchery": 1, "burners": 0.3},
+    {"berzerkers": 1, "butchery": 0.6, "legionaries": 0.6, "burners": 0.4, "possessed": 0.4},
+    {"butchery": 0.4, "berzerkers": 0.4, "burners": 0.2, "crushers": 1, "possessed": 1, "slaughterer": 0.8, "butchers": 0.8, "havocs": 0.3, "guns": 0.2, "legionaries": 0.5, "predator": 0.5},
+    {"jakhals": 0.15, "berzerkers": 0.15, "butchery": 0.15, "legionaries": 0.15, "burners": 0.15, "crushers": 0.15, "possessed": 0.15, "butchers": 0.15, "slaughterer": 0.15, "havocs": 0.15, "guns": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15},
+    {"jakhals": 0.15, "berzerkers": 0.15, "butchery": 0.15, "legionaries": 0.15, "burners": 0.15, "crushers": 0.15, "possessed": 0.15, "butchers": 0.15, "slaughterer": 0.15, "havocs": 0.15, "guns": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15},
+    {"jakhals": 0.15, "berzerkers": 0.15, "butchery": 0.15, "legionaries": 0.15, "burners": 0.15, "crushers": 0.15, "possessed": 0.15, "butchers": 0.15, "slaughterer": 0.15, "havocs": 0.15, "guns": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15}
+  ],
+  "lateFrom": 4,
+  "late": {
+    "butchers": {"butchers": 1.6, "possessed": 1, "raider": 1, "predator": 0.7},
+    "engines": {"slaughterer": 1.5, "dreadnought": 1.5, "berzerkers": 0.8, "predator": 0.7},
+    "riders": {"crushers": 1.6, "berzerkers": 1, "possessed": 0.8, "dreadnought": 0.8, "predator": 0.7}
+  },
+  "army": [[2, 3], [3, 4], [3, 6], [5, 7], [6, 8], [8, 10], [10, 12]],
+  "strength": [[10, 18], [14, 24], [20, 38], [34, 54], [52, 82], [82, 130], [130, 200]],
+  "income": [[0, 0], [450, 15], [550, 25], [650, 35], [780, 45], [900, 55], [1050, 60]],
+  "build": [
+    ["bdg_spm_production1_s1"],
+    ["bdg_spm_production1_s1"],
+    ["bdg_spm_production1_s1", "bdg_spm_production3_s1"],
+    ["bdg_spm_production1_s1", "bdg_spm_production3_s1", "bdg_spm_researchcenter_s1"],
+    null,
+    null,
+    null
+  ],
+  "buildingUpgrades": [
+    null,
+    null,
+    null,
+    ["upg_spm_production3_upgrade1"],
+    ["upg_spm_production3_upgrade1", "upg_spm_production1_upgrade1"],
+    ["upg_spm_production3_upgrade1", "upg_spm_production1_upgrade1", "upg_spm_production2_upgrade1"],
+    ["upg_spm_production3_upgrade1", "upg_spm_production1_upgrade1", "upg_spm_production2_upgrade1"]
+  ],
+  "forts": {
+    "bdg_spm_turretsmall_base_s1": [1, 1, 1, 1, 2, 2, 2]
+  },
+  "attack": 2,
+  "defend": [0.4, 0.4, 0],
+  "lists": {
+    "jakhals": {"tier": 0, "units": {"unit_spm_infiltrat_boltcarbine_default": 2}},
+    "berzerkers": {"tier": 0, "units": {"unit_spm_asintercessor_chainswd_default": 1}},
+    "butchery": {"tier": 0, "units": {"unit_spm_asintercessor_chainswd_default": 1, "unit_spm_infiltrat_boltcarbine_default": [1, 2]}},
+    "legionaries": {"tier": 0, "units": {"unit_spm_intercessor_boltrifle_default": 1}},
+    "burners": {"tier": 0, "units": {"unit_spm_infernus_pyreblaster": 1}},
+    "crushers": {"tier": 1, "units": {"unit_spm_outrider_standard_default": 2}},
+    "possessed": {"tier": 1, "units": {"unit_spm_bladeguard_default": 2}},
+    "butchers": {"tier": 1, "units": {"unit_spm_terminator_stormbolter_default": 2}},
+    "slaughterer": {"tier": 1, "units": {"unit_spm_invictor_incendium_default": 1}},
+    "havocs": {"tier": 1, "units": {"unit_spm_eradic_meltarifle_default": 1}},
+    "guns": {"tier": 1, "units": {"unit_spm_eliminator_boltsniper_default": 1}},
+    "dreadnought": {"tier": 2, "units": {"unit_spm_dreadnoughtrdm_onsgatling_default": 1}},
+    "predator": {"tier": 2, "units": {"unit_spm_gladiator_reaper_default": 1}},
+    "raider": {"tier": 2, "units": {"unit_spm_repulsorexec_plasmainci_default": 1, "unit_spm_asintercessor_chainswd_default": [1, 2]}}
+  }
+}

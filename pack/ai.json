@@ -5,9 +5,9 @@
     {"berzerkers": 1, "butchery": 1, "burners": 0.3},
     {"berzerkers": 1, "butchery": 0.6, "legionaries": 0.6, "burners": 0.4, "possessed": 0.4},
     {"butchery": 0.32, "berzerkers": 0.4, "burners": 0.2, "crushers": 1.56, "possessed": 1.02, "slaughterer": 0.64, "butchers": 0.38, "havocs": 0.2, "guns": 0.2, "legionaries": 0.59, "predator": 0.32},
-    {"jakhals": 0.15, "berzerkers": 0.15, "butchery": 0.15, "legionaries": 0.15, "burners": 0.15, "crushers": 0.15, "possessed": 0.15, "butchers": 0.15, "slaughterer": 0.15, "havocs": 0.15, "guns": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15},
-    {"jakhals": 0.15, "berzerkers": 0.15, "butchery": 0.15, "legionaries": 0.15, "burners": 0.15, "crushers": 0.15, "possessed": 0.15, "butchers": 0.15, "slaughterer": 0.15, "havocs": 0.15, "guns": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15},
-    {"jakhals": 0.15, "berzerkers": 0.15, "butchery": 0.15, "legionaries": 0.15, "burners": 0.15, "crushers": 0.15, "possessed": 0.15, "butchers": 0.15, "slaughterer": 0.15, "havocs": 0.15, "guns": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15}
+    {"jakhals": 0.15, "berzerkers": 0.15, "butchery": 0.15, "legionaries": 0.15, "burners": 0.15, "crushers": 0.15, "possessed": 0.15, "butchers": 0.15, "slaughterer": 0.15, "havocs": 0.15, "guns": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15, "rhino": 0.4},
+    {"jakhals": 0.15, "berzerkers": 0.15, "butchery": 0.15, "legionaries": 0.15, "burners": 0.15, "crushers": 0.15, "possessed": 0.15, "butchers": 0.15, "slaughterer": 0.15, "havocs": 0.15, "guns": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15, "rhino": 0.4},
+    {"jakhals": 0.15, "berzerkers": 0.15, "butchery": 0.15, "legionaries": 0.15, "burners": 0.15, "crushers": 0.15, "possessed": 0.15, "butchers": 0.15, "slaughterer": 0.15, "havocs": 0.15, "guns": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15, "rhino": 0.4}
   ],
   "lateFrom": 4,
   "late": {
@@ -55,7 +55,8 @@
     "guns": {"tier": 1, "units": {"unit_spm_eliminator_boltsniper_default": 1}},
     "dreadnought": {"tier": 2, "units": {"unit_spm_dreadnoughtrdm_onsgatling_default": 1}},
     "predator": {"tier": 2, "units": {"unit_spm_gladiator_reaper_default": 1}},
-    "raider": {"tier": 2, "units": {"unit_spm_repulsorexec_plasmainci_default": 1, "unit_spm_asintercessor_chainswd_default": [1, 2]}}
+    "raider": {"tier": 2, "units": {"unit_spm_repulsorexec_plasmainci_default": 1, "unit_spm_asintercessor_chainswd_default": [1, 2]}},
+    "rhino": {"tier": 1, "units": {"unit_wea_rhino": 1, "unit_spm_asintercessor_chainswd_default": [2, 2]}}
   },
   "wargear": {
     "butchers": ["upg_spm_terminator_assaultcannon", "upg_spm_terminator_hvyflamer", "upg_spm_asintercessorsgt_hmrplasma", "upg_spm_asintercessorsgt_pwrflame"],

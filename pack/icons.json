@@ -158,6 +158,8 @@
     "abi_wea_fire_frenzy": "abi_frenzy",
     "abi_wea_smoke_launchers": "abi_screen",
     "abi_wea_red_angels_rage": "red_creed",
+    "abi_wea_furnace_roar": "abi_weaken",
+    "abi_wea_furnace_heat": "abi_corrode",
     "abi_spm_invictor_fragstorm_attack": "abi_charge"
   },
   "keep": {},

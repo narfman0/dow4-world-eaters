@@ -1,6 +1,48 @@
 {
   "cards": {"infernus": "burner"},
   "models": {
+    "avatar": {
+      "source": "avatar",
+      "idle": [
+        "idle_1",
+        "idle_1",
+        "idle_2"
+      ],
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "cast": {
+        "abi_wea_furnace_roar": "cast_1"
+      },
+      "quiet": true,
+      "height": 12,
+      "moveSpeed": 4.29,
+      "_note": "own model: dow4-factions art/leaders/unquenched, packed by tools/avatar_art.py"
+    },
+    "belfry": {
+      "source": "belfry",
+      "idle": [
+        "idle_1"
+      ],
+      "stages": {
+        "build": "build_1",
+        "fill": "fill_1",
+        "full": "idle_toll",
+        "fall": "die_1"
+      },
+      "_cardClip": "idle_toll",
+      "height": 16,
+      "front": "camera-round",
+      "_note": "own model: dow4-factions art/leaders/furnace_arena, packed by tools/avatar_art.py; 15.5 m wide"
+    },
     "jakhal": {
       "source": "jakhal",
       "leftHanded": true,
@@ -907,6 +949,8 @@
     }
   },
   "units": {
+    "wea_avatar": "avatar",
+    "bdg_wea_arena*": "belfry",
     "spm_infiltrat*": "jakhal",
     "mod_spm_infiltrat*": "jakhal",
     "wea_infiltrat*": "jakhal",

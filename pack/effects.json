@@ -3,6 +3,18 @@
   "bursts": [
     { "note": "the Terminator Captain's burst, half as large", "effect": "e6abc3bb349836e4c8fd63bd4c79e438", "size": 0.5 }
   ],
+  "aura": [
+    { "note": "The Unquenched: the furnace burns out of his back where the wings grow, always. None of these fires throws light on the ground: with it the full arena took 3 ms a frame, without it 0.4", "for": ["avatar"], "joint": "wingR", "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "size": 1.0, "form": "light=0", "at": [[-0.2, 0.3, -0.5]] },
+    { "for": ["avatar"], "joint": "wingL", "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "size": 1.0, "form": "light=0", "at": [[0.2, 0.3, -0.5]] },
+    { "note": "and black smoke over it that stays behind him", "for": ["avatar"], "joint": "chest", "effect": "062c6c42a3e774c45817e82ee6985688", "form": "size=0.45 speed=1.7 life=1.5 rate=0.6 trail", "at": [[0, 2.6, -1.4]] },
+    { "note": "Furnace Arena: the chimneys smoke from the day it stands, and more with the fire", "for": ["bdg_wea_arena*"], "filled": 0, "effect": "338c1175b97251649b748b8c80e12b22", "form": "size=0.34 speed=1.5 life=1.6 rate=0.5 grey=1.5", "at": [[0.74, 0.93, -0.9], [-1.75, 0.93, -0.9]] },
+    { "for": ["bdg_wea_arena*"], "filled": 0.5, "effect": "062c6c42a3e774c45817e82ee6985688", "form": "size=0.40 speed=1.9 life=1.6 rate=0.6", "at": [[0.74, 0.93, -0.9], [-1.75, 0.93, -0.9]] },
+    { "note": "and the fire grows: in the maw, in the ring under it, then all over", "for": ["bdg_wea_arena*"], "filled": 0.1, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "size": 1.4, "form": "light=0", "at": [[0, 0.33, 1.7]] },
+    { "for": ["bdg_wea_arena*"], "filled": 0.45, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "size": 1.6, "form": "light=0", "at": [[1.5, 0.12, 4.6], [-1.5, 0.12, 4.6]] },
+    { "for": ["bdg_wea_arena*"], "filled": 0.75, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "size": 2.0, "form": "light=0", "at": [[0, 0.12, 6.0], [0, 0.36, 2.0]] },
+    { "for": ["bdg_wea_arena*"], "filled": 1, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "size": 2.8, "form": "light=0", "at": [[0, 0.13, 4.2]] }
+  ],
+  "fall": { "note": "the scorched ground where he falls; the game's steam is pale grey", "colour": "#ff6a28 greys=1 light=2", "form": "rate=0.5 alpha=2" },
   "glow": [
     { "for": ["abi_wea_*"], "effect": "14d7a398d78eb304bb74406bdbeed4d4", "colour": "#ff2818 light=0.7", "size": 0.75, "seconds": 8, "at": [[0, 0.05, 0]] }
   ],

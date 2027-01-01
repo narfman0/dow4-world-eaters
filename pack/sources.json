@@ -3,6 +3,55 @@
  "speech": "chaos_marines",
  "teamcolour": "chaos_marine_race/world_eaters.teamcolour",
  "models": {
+  "avatar": {
+   "source": "own_unquenched",
+   "donor": [
+    "wea_avatar"
+   ],
+   "mapping": {
+    "idle": [
+     "idle_1",
+     "idle_1",
+     "idle_2"
+    ],
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2",
+     "melee_3"
+    ],
+    "die": [
+     "die_1"
+    ],
+    "cast": {
+     "abi_wea_furnace_roar": "cast_1"
+    },
+    "quiet": true,
+    "height": 12,
+    "moveSpeed": 4.29
+   }
+  },
+  "belfry": {
+   "source": "own_furnace_arena",
+   "donor": [
+    "bdg_wea_arena"
+   ],
+   "mapping": {
+    "idle": [
+     "idle_1"
+    ],
+    "stages": {
+     "build": "build_1",
+     "fill": "fill_1",
+     "full": "idle_toll",
+     "fall": "die_1"
+    },
+    "height": 16,
+    "front": "camera-round"
+   }
+  },
   "jakhal": {
    "source": "cultist",
    "donor": [

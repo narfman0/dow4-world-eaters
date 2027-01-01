@@ -32,6 +32,23 @@ do not get him.
 This is so since 0.6.0. In 0.5.0 he cost 700 requisition and 60 power, could be bought from the start, and computer players did not
 get him.
 
+### The Furnace Arena and The Unquenched
+
+New in 0.8.0; needs the shared plugin 0.8.0. The Unquenched is the World Eaters' avatar: a horned giant whose chest is a barred furnace that burns out of his back, an axe in his right fist and a cleaver in place of his left hand,
+12 m high, the biggest thing on the field. No building sells him. You pay for him in squads:
+
+1. Own an **upgraded Daemon Pit** and build the **Furnace Arena**: 800 requisition, 120 power, 60 seconds. Everybody sees it, from the first moment, and gets a message.
+2. Select infantry and right-click on the arena. The squads go in and are gone for good; each fills it by its price, less for men already lost. It is full at 1500, and the fire in its maw and ring
+   grows with every squad. Commanders, Angron, vehicles and Bloodcrushers stay outside.
+3. The bell tolls for 30 seconds, then he comes and the arena is used up. If it is destroyed before that, everything you gave is lost.
+
+One arena at a time, and none while he lives. He takes 40 population, and 150 requisition and 6 power a minute. His blows hit whole groups and hurt buildings even more; **Furnace Heat** (always on)
+burns enemies close to him and takes 2 of their armour, and **Furnace Roar** makes enemies within 40 m 30 % slower and 20 % weaker for 10 seconds. He is slow, cannot retreat or be revived, and where he falls the
+ground is scorched for 30 seconds, for your troops too. His rules and numbers are those of the Death Guard's avatar. Computer players build the arena and use him on Hard and Very Hard.
+
+Both models were generated with Tripo from our own description, then taken apart, rigged and animated by this project; the sounds are this project's own.
+His skin and bronze and the arena's banners and bronze follow the army's colours in the Army Painter.
+
 ## Units
 
 | World Eaters | Space Marines unit it is a twin of |
@@ -52,6 +69,7 @@ get him.
 | Chaos Vindicator | `unit_spm_gladiator_valiant*` |
 | Chaos Land Raider (carries two squads) | `unit_spm_repulsorexec*` |
 | Chaos Rhino (carries two squads) | extra unit, on sale in the first vehicle building |
+| The Unquenched (new in 0.8.0) | extra unit, comes out of the Furnace Arena |
 | Angron | `unit_spm_primarch*` |
 | Lord of Khorne | `unit_spm_termcptuniq*` |
 | Daemon Prince of Khorne | `unit_spm_chflibruniq*` |
@@ -94,6 +112,7 @@ their effects and sounds are stock. **New** ones are in bold.
 | Chaos Predator, Chaos Vindicator | **Smoke Launchers**: 35 % less damage taken for 8 s |
 | Chaos Land Raider | Frag Launcher, Plasma Destroyer Overcharge |
 | Angron | Daemonic Roar, Daemonic Charge; **Red Angel's Rage** (always on): World Eaters near him deal 20 % more damage |
+| The Unquenched (new in 0.8.0) | **Furnace Heat** (always on); **Furnace Roar**: enemies within 40 m are 30 % slower and deal 20 % less damage for 10 s |
 | Lord of Khorne | Call to Slaughter; equipment: **Headlong Charge**, Stench of Slaughter |
 | Daemon Prince of Khorne | **Claim the Skull**: kills one of a squad and heals him; equipment: **Reaping Blow**, **Descent of Wrath** (dives onto the enemy), **Boiling Blood** (enemies take more damage), Endless Slaughter |
 | Blood Apostle | The Red Creed (always on); equipment: Dark Zeal (a charge), Dark Sermon, Litany of Endurance |
@@ -119,6 +138,7 @@ The Red Butchers and the Dreadnought carry the weapon you buy for them.
 | Power Node | `bdg_spm_powernode*` |
 | Heavy Bolter Turret | `bdg_spm_turretsmall*` |
 | Hellfire Tower | `bdg_spm_turretlarge*` |
+| Furnace Arena (new in 0.8.0) | extra building, on the rules of `bdg_spm_production3_s1` |
 
 ## Install
 
@@ -134,7 +154,7 @@ there: of a faction that is there twice the newer one is used. Of zips up to 0.7
 
 **Uninstall:** delete `BepInEx/plugins/DoW4WorldEaters/`, and `BepInEx/plugins/DoW4Factions/packs/wea/` if it is there.
 
-The download brings the faction's models, unit pictures and voices. They are converted from Ultimate Apocalypse, the mods it
+The download brings the faction's models, unit pictures and voices. The Unquenched and the Furnace Arena were generated with Tripo from our own description. All others are converted from Ultimate Apocalypse, the mods it
 carries and Dawn of War: Soulstorm, and are not ours: see
 [dow4-factions, Credits](https://github.com/narfman0/dow4-factions/blob/main/CREDITS.md).
 

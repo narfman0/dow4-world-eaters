@@ -14,7 +14,11 @@
     { "for": ["bdg_wea_arena*"], "filled": 0.75, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "size": 2.0, "form": "light=0", "at": [[0, 0.12, 6.0], [0, 0.36, 2.0]] },
     { "for": ["bdg_wea_arena*"], "filled": 1, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "size": 2.8, "form": "light=0", "at": [[0, 0.13, 4.2]] }
   ],
-  "fall": { "note": "the scorched ground where he falls; the game's steam is pale grey", "colour": "#ff6a28 greys=1 light=2", "form": "rate=0.5 alpha=2" },
+  "marks": [
+    { "note": "Furnace Roar: the sign on him and on those he weakens, red in the game", "for": ["abi_wea_furnace_roar"], "status": "Debuff", "by": "avatar", "colour": "#ff7a20 light=0.35" },
+    { "note": "Furnace Heat: the sign on those near him, red arrows in the game", "for": ["abi_wea_furnace_heat"], "status": "IngrainedSuperiority", "radius": 30, "seconds": 7, "colour": "#ff7a20" }
+  ],
+  "fall": { "note": "the scorched ground where he falls, in low smoke", "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "rings": [1, 5, 9], "colour": "#ff6a28 greys=1 light=2.2", "form": "size=9 speed=2 life=3 rate=0.036 alpha=2.9 gather" },
   "glow": [
     { "for": ["abi_wea_*"], "effect": "14d7a398d78eb304bb74406bdbeed4d4", "colour": "#ff2818 light=0.7", "size": 0.75, "seconds": 8, "at": [[0, 0.05, 0]] }
   ],

@@ -171,57 +171,31 @@
       "height": 2.85,
       "_note": "squad leader, power axe and bolt pistol; its texture has no team colour, so it stays red beside black squad members; built box 2.34"
     },
-    "raptor": {
-      "source": "raptor",
+    "berzerker_jump": {
+      "source": "berzerker_jump",
       "leftHanded": true,
-      "idle": [
-        "idle_pistol_1",
-        "idle_pistol_2",
-        "idle_pistol_3"
-      ],
-      "moveSpeed": 9.7,
-      "move": [
-        "run_pistol"
-      ],
+      "height": 3.05,
+      "idle": ["idle_1", "idle_2", "idle_3"],
+      "moveSpeed": 6.4,
+      "move": ["move_run_1"],
       "jump": ["fly_launch", "fly_climb", "fly_descend", "fly_land"],
-      "melee": [
-        "melee_1",
-        "melee_2",
-        "melee_3"
-      ],
-      "fire": [
-        "idle_firing_pistol"
-      ],
-      "die": [
-        "die",
-        "die_2",
-        "die_3"
-      ],
-      "height": 3.0,
-      "_note": "chainsword and bolt pistol; built box 2.47"
+      "melee": ["melee_1", "melee_2", "melee_3"],
+      "fire": ["idle_firing_1"],
+      "die": ["die_1", "die_2"],
+      "_note": "the same figure with the jump pack and the jump of the Raptors, in place of its own backpack (tools/pack_graft.py)"
     },
-    "raptor_champion": {
-      "source": "raptor_champion",
+    "berzerker_champion_jump": {
+      "source": "berzerker_champion_jump",
       "leftHanded": true,
-      "idle": [
-        "idle_1",
-        "idle_2"
-      ],
-      "moveSpeed": 9.7,
-      "move": [
-        "run_1"
-      ],
-      "jump": ["fly_launch", "fly_climb", "fly_descend", "fly_land"],
-      "melee": [
-        "melee_1",
-        "melee_2"
-      ],
-      "fire": [
-        "IDLE_FIRE"
-      ],
-      "die": [],
       "height": 3.0,
-      "_note": "squad leader; idle/run/melee borrowed from the Space Marine sergeant; no ground death clip resolves; built box 2.47"
+      "idle": ["idle_1", "idle_2"],
+      "moveSpeed": 6.5,
+      "move": ["move_run_1"],
+      "jump": ["fly_launch", "fly_climb", "fly_descend", "fly_land"],
+      "melee": ["melee_1", "melee_2", "melee_3"],
+      "fire": ["idle_firing_1"],
+      "die": ["die_1", "die_2"],
+      "_note": "the same figure with the jump pack and the jump of the Raptors, in place of its own backpack (tools/pack_graft.py)"
     },
     "possessed": {
       "source": "possessed",
@@ -977,12 +951,12 @@
     "spm_infiltratsgt*": "berzerker_champion",
     "mod_spm_infiltratsgt*": "berzerker_champion",
     "wea_infiltratsgt*": "berzerker_champion",
-    "spm_asintjumppack*": "raptor",
-    "mod_spm_asintjumppack*": "raptor",
-    "wea_asintjumppack*": "raptor",
-    "spm_asintjumppacksgt*": "raptor_champion",
-    "mod_spm_asintjumppacksgt*": "raptor_champion",
-    "wea_asintjumppacksgt*": "raptor_champion",
+    "spm_asintjumppack*": "berzerker_jump",
+    "mod_spm_asintjumppack*": "berzerker_jump",
+    "wea_asintjumppack*": "berzerker_jump",
+    "spm_asintjumppacksgt*": "berzerker_champion_jump",
+    "mod_spm_asintjumppacksgt*": "berzerker_champion_jump",
+    "wea_asintjumppacksgt*": "berzerker_champion_jump",
     "spm_bladeguard*": "possessed",
     "mod_spm_bladeguard*": "possessed",
     "wea_bladeguard*": "possessed",

@@ -57,7 +57,7 @@ His skin and bronze and the arena's banners and bronze follow the army's colours
 | World Eaters Legionaries | `unit_spm_intercessor*` |
 | Burners | `unit_spm_infernus*` |
 | Khorne Berzerkers | `unit_spm_asintercessor*` |
-| Raptors | `unit_spm_asintjumppack*` |
+| Khorne Berzerkers (Jump Packs): the same squad after the upgrade | `unit_spm_asintjumppack*` |
 | Possessed | `unit_spm_bladeguard*` |
 | Autocannon Havocs | `unit_spm_eliminator*` |
 | Havocs | `unit_spm_eradic*` |
@@ -101,7 +101,7 @@ their sounds and most of their effects are stock. Since 0.8.0 a unit glows while
 | World Eaters Legionaries | Frag Grenades; **Blood Price**: +30 % damage and more armour penetration for 8 s, but 15 % more damage taken |
 | Burners (new in 0.7.0) | Frag Grenades; **Blood Price** |
 | Khorne Berzerkers | **Blood Rage**: +25 % damage and 25 % faster for 8 s |
-| Raptors | Jump Pack Assault |
+| Khorne Berzerkers with jump packs | Jump Pack Assault, and **Blood Rage** stays |
 | Possessed | **Warp-Knit Flesh** (always on): badly hurt, the squad heals |
 | Autocannon Havocs | **Suppressing Fire**: enemies within 45 m are slower and deal less damage for 8 s. They are no longer invisible from a distance |
 | Havocs | **Braced Fire**: 35 % faster fire and more armour penetration for 10 s, but much slower on their feet |
@@ -178,7 +178,7 @@ look changes, not his rules; his unit card still shows the other model.
 
 | Your game | Units |
 |---|---|
-| Warhammer 40,000: Space Marine 2 | 6: Jakhals, World Eaters Legionaries, Khorne Berzerkers, Raptors, Havocs, Khorne Dreadnought |
+| Warhammer 40,000: Space Marine 2 | 6: Jakhals, World Eaters Legionaries, Khorne Berzerkers (on foot and with jump packs), Havocs, Khorne Dreadnought |
 | Warhammer 40,000: Battlesector with its Daemons of Khorne DLC | 2: Daemon Prince of Khorne, Bloodcrushers |
 
 They stay on your machine and are never part of a download.
@@ -207,11 +207,10 @@ is by KING Art Games.
 | ![Angron](docs/units/angron.jpg)<br>Angron | ![Lord of Khorne](docs/units/lord.jpg)<br>Lord of Khorne | ![Daemon Prince of Khorne](docs/units/prince.jpg)<br>Daemon Prince of Khorne |
 | ![Blood Apostle](docs/units/apostle.jpg)<br>Blood Apostle | ![Skull Hunter](docs/units/executioner.jpg)<br>Skull Hunter | ![Jakhals](docs/units/jakhal.jpg)<br>Jakhals |
 | ![World Eaters Legionaries](docs/units/legionary.jpg)<br>World Eaters Legionaries | ![Burners](docs/units/burner.jpg)<br>Burners | ![Khorne Berzerkers](docs/units/berzerker.jpg)<br>Khorne Berzerkers |
-| ![Berzerker champion](docs/units/berzerker_champion.jpg)<br>Berzerker champion | ![Raptors](docs/units/raptor.jpg)<br>Raptors | ![Raptor champion](docs/units/raptor_champion.jpg)<br>Raptor champion |
-| ![Possessed](docs/units/possessed.jpg)<br>Possessed | ![Havocs](docs/units/havoc.jpg)<br>Havocs | ![Autocannon Havocs](docs/units/autocannon.jpg)<br>Autocannon Havocs |
-| ![Bloodcrushers](docs/units/juggernaut.jpg)<br>Bloodcrushers | ![Blood Slaughterer](docs/units/slaughterer.jpg)<br>Blood Slaughterer | ![Red Butchers](docs/units/terminator.jpg)<br>Red Butchers |
-| ![Khorne Dreadnought](docs/units/dreadnought.jpg)<br>Khorne Dreadnought | ![Chaos Predator](docs/units/predator.jpg)<br>Chaos Predator | ![Chaos Vindicator](docs/units/vindicator.jpg)<br>Chaos Vindicator |
-| ![Chaos Land Raider](docs/units/land_raider.jpg)<br>Chaos Land Raider |  |  |
+| ![Berzerker champion](docs/units/berzerker_champion.jpg)<br>Berzerker champion | ![Khorne Berzerkers (Jump Packs)](docs/units/berzerker_jump.jpg)<br>Khorne Berzerkers (Jump Packs) | ![Possessed](docs/units/possessed.jpg)<br>Possessed |
+| ![Havocs](docs/units/havoc.jpg)<br>Havocs | ![Autocannon Havocs](docs/units/autocannon.jpg)<br>Autocannon Havocs | ![Bloodcrushers](docs/units/juggernaut.jpg)<br>Bloodcrushers |
+| ![Blood Slaughterer](docs/units/slaughterer.jpg)<br>Blood Slaughterer | ![Red Butchers](docs/units/terminator.jpg)<br>Red Butchers | ![Khorne Dreadnought](docs/units/dreadnought.jpg)<br>Khorne Dreadnought |
+| ![Chaos Predator](docs/units/predator.jpg)<br>Chaos Predator | ![Chaos Vindicator](docs/units/vindicator.jpg)<br>Chaos Vindicator | ![Chaos Land Raider](docs/units/land_raider.jpg)<br>Chaos Land Raider |
 
 ### Building pictures
 

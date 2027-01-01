@@ -34,7 +34,7 @@ get him.
 
 ### The Furnace Arena and The Unquenched
 
-New in 0.8.0; needs the shared plugin 0.8.0. The Unquenched is the World Eaters' avatar: a horned giant whose chest is a barred furnace that burns out of his back, an axe in his right fist and a cleaver in place of his left hand,
+New in 0.8.0. The Unquenched is the World Eaters' avatar: a horned giant whose chest is a barred furnace that burns out of his back, an axe in his right fist and a cleaver in place of his left hand,
 12 m high, the biggest thing on the field. No building sells him. You pay for him in squads:
 
 1. Own an **upgraded Daemon Pit** and build the **Furnace Arena**: 800 requisition, 120 power, 60 seconds. Everybody sees it, from the first moment, and gets a message.
@@ -77,7 +77,7 @@ His skin and bronze and the arena's banners and bronze follow the army's colours
 | Skull Hunter | `unit_spm_phoboscptuniq*` |
 
 **New in 0.7.0:** Burners are on sale, in the Chaos Temple beside the World Eaters Legionaries: 320 requisition, no power, 15 seconds. They burn whole squads from close by and have nothing to buy; commanders can join them. Up to 0.6.0 no building made
-them. Computer players buy them too. It needs the shared plugin 0.7.0.
+them. Computer players buy them too.
 
 ## Transports
 
@@ -87,13 +87,13 @@ its passengers are thrown out with 40 % less health. Vehicles, walkers, Bloodcru
 does not load its transports.
 
 New beside it: the **Chaos Rhino**, 280 requisition, 20 power, 20 seconds, from the first vehicle building, without its upgrade. It carries two squads, is faster than the
-tanks and lightly armoured, and has only a combi-bolter against infantry. The computer player does not buy it. It needs the shared plugin 0.7.0.
+tanks and lightly armoured, and has only a combi-bolter against infantry. The computer player does not buy it.
 
 ## Abilities
 
-*New in 0.6.0; it needs the shared plugin 0.6.0, so update both together. Tested in matches on 2026-12-30.* Khorne hates sorcery, hiding and running away, so
+*New in 0.6.0. Tested in matches on 2026-12-30.* Khorne hates sorcery, hiding and running away, so
 the abilities that did just that are gone. The new ones are built from abilities of the stock game (all factions) with own numbers, names and texts;
-their effects and sounds are stock. **New** ones are in bold.
+their sounds and most of their effects are stock. Since 0.8.0 a unit glows while one of them runs, and damaged vehicles and buildings smoke and burn (`OwnEffects = false` in the plugin's config turns this off). **New** ones are in bold.
 
 | Who | Ability |
 |---|---|

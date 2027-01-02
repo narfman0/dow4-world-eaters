@@ -1,0 +1,803 @@
+{
+ "_comment": "Translation into ru-RU, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "World Eaters": "Пожиратели Миров",
+  "Angron": "Ангрон",
+  "The Red Angel, Daemon Primarch of Khorne.": "Красный Ангел, демон-примарх Кхорна.",
+  "Lord of Khorne": "Лорд Кхорна",
+  "Axe and fury at the head of the warband.": "Топор и ярость во главе банды.",
+  "Daemon Prince of Khorne": "Демон-принц Кхорна",
+  "Raised by slaughter.": "Вознесен резней.",
+  "Blood Apostle": "Кровавый апостол",
+  "Preaches the red creed.": "Проповедует красное кредо.",
+  "Skull Hunter": "Охотник за черепами",
+  "Takes the heads that matter.": "Берет те головы, что чего-то стоят.",
+  "Blood Tithe": "Кровавая десятина",
+  "Khorne cares not from whence the blood flows: every death counts, their own as well.": "Кхорну все равно, откуда льется кровь: в счет идет каждая смерть, даже своя.",
+  "Chaos Rhino": "«Носорог» Хаоса",
+  "Transport": "Транспорт",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>Перевозит два отделения.</indent>\n• <indent=3%>Высокая мобильность.</indent>\n• <indent=3%>Слабое вооружение.</indent>",
+  "Combi-Bolter": "Комбиболтер",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Высокая скорострельность.</indent>\n• <indent=3%>Малоэффективна против брони.</indent>",
+  "Flamer Infantry": "Огнемётная пехота",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Хорошо показывают себя на близкой дистанции.</indent>\n• <indent=3%>Сжигает целые отделения.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>",
+  "The Unquenched": "Неутолимый",
+  "Avatar": "Аватар",
+  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>Поражает целые группы.</indent>\n• <indent=3%>Разрушает строения.</indent>\n• <indent=3%>Медлителен, не может отступать.</indent>",
+  "Furnace Arena": "Арена-горнило",
+  "Sacrifice": "Жертвоприношение",
+  "Right-click sends infantry in, for good. When full, The Unquenched comes after 30 s. If it falls before that, all is lost.": "Щелчок правой кнопкой навсегда отправляет пехоту внутрь. После заполнения через 30 сек. появится Неутолимый. Если арена падет раньше, все будет потеряно.",
+  "Furnace Roar": "Рев горнила",
+  "Enemies within 40 m are 30 % slower and deal 20 % less damage for 10 seconds.": "Враги в радиусе 40 м на 10 сек. замедляются на 30 % и наносят на 20 % меньше урона.",
+  "Furnace Heat": "Жар горнила",
+  "Enemies close to him lose armour and take damage.": "Враги рядом с ним теряют броню и получают урон.",
+  "Frag Grenades": "Осколочные гранаты",
+  "Mark for Death": "Метка смерти",
+  "Redeployment Time": "Время повторного развертывания",
+  "Howling Rush": "Завывающий рывок",
+  "Moves much faster and deals more damage for a duration.": "На время значительно увеличивает скорость передвижения и увеличивает наносимый урон.",
+  "Blood Price": "Цена крови",
+  "Deals more damage and pierces armour better for a duration. Takes more damage meanwhile.": "На время увеличивает наносимый урон и бронебойность. При этом увеличивает получаемый урон.",
+  "Blood Rage": "Кровавая ярость",
+  "Deals more damage and moves faster for a duration.": "На время увеличивает наносимый урон и скорость передвижения.",
+  "Warp-Knit Flesh": "Сращенная варпом плоть",
+  "Automatically restores HP for a duration when badly hurt.": "При тяжелых ранениях автоматически восстанавливает здоровье в течение некоторого времени.",
+  "Suppressing Fire": "Огонь на подавление",
+  "Enemies in range move slower and deal less damage for a duration.": "Враги в области действия на время замедляются и наносят меньше урона.",
+  "Braced Fire": "Огонь с упора",
+  "Fires faster and pierces armour better for a duration. Moves much slower meanwhile.": "На время увеличивает скорострельность и бронебойность. При этом сильно замедляет передвижение.",
+  "Blind Rage": "Слепая ярость",
+  "Switches to melee and deals far more damage for a duration. At first the unit fights on its own and takes no orders. It stays in melee until switched back.": "Переходит в ближний бой и на время значительно увеличивает наносимый урон. Поначалу боевая единица сражается сама и не слушает приказов. Остается в режиме ближнего боя, пока его не переключат.",
+  "Run Them Down": "Настичь бегущих",
+  "Deals more damage to retreating enemies.": "Увеличивает урон, наносимый отступающим врагам.",
+  "Fire Frenzy": "Огневое безумие",
+  "Greatly increases attack speed for a duration. Takes more damage meanwhile.": "На время значительно увеличивает скорость атаки. При этом увеличивает получаемый урон.",
+  "Smoke Launchers": "Дымовые гранатометы",
+  "Takes less damage for a duration.": "На время снижает получаемый урон.",
+  "Red Angel's Rage": "Гнев Красного Ангела",
+  "World Eaters nearby deal more damage.": "Пожиратели Миров поблизости наносят больше урона.",
+  "Claw Rush": "Рывок с когтями",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Совершает рывок в указанное место, нанося урон врагам на пути и сбивая их с ног.",
+  "Headlong Charge": "Безудержный натиск",
+  "Charge towards target location, damaging and knocking down enemies hit. Detaches unit first.": "Совершает рывок в указанное место, нанося урон врагам на пути и сбивая их с ног. Сначала отсоединяется от боевой единицы.",
+  "Claim the Skull": "Забрать череп",
+  "Kill a member of target enemy unit and restore HP. Deals damage to Commanders and machines instead.": "Убивает бойца указанной вражеской боевой единицы и восстанавливает здоровье. Командирам и машинам вместо этого наносит урон.",
+  "Reaping Blow": "Удар жнеца",
+  "Strike the ground around the Commander, dealing area damage and knocking down enemies.": "Бьет по земле вокруг командира, нанося урон по области и сбивая врагов с ног.",
+  "Swaps the <b>Claim the Skull</b> ability for <b>Reaping Blow</b>. Deals area damage and knocks down enemies.": "Заменяет способность <b>«Забрать череп»</b> на <b>«Удар жнеца»</b>. Наносит урон по области и сбивает врагов с ног.",
+  "Descent of Wrath": "Сошествие гнева",
+  "Dive onto target location, ignoring obstacles and dealing area damage on landing. Detaches unit first.": "Пикирует в указанное место, игнорируя препятствия и нанося урон по области при приземлении. Сначала отсоединяется от боевой единицы.",
+  "Boiling Blood": "Кипящая кровь",
+  "Enemies in range take more damage for a duration.": "Враги в области действия на время получают больше урона.",
+  "Increases damage dealt by units in range for a duration.": "На время увеличивает урон, наносимый боевыми единицами в области действия.",
+  "Increases attack speed and reduces ability cooldowns for the Commander.": "Увеличивает скорость атаки и ускоряет перезарядку способностей командира.",
+  "Bound Daemon": "Плененный демон",
+  "Praise the Blood God": "Хвала Кровавому Богу",
+  "Increases damage dealt by the Commander.": "Увеличивает наносимый командиром урон.",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Plasma Cannon: Overcharge</b></indent>": "• <indent=3%>Эффективен против тяжелой брони.</indent>\n• <indent=3%>Эффективен против техники.</indent>\n\nДает способность:\n• <indent=3%><b>Плазменная пушка: Перегрузка</b></indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Rushes into battle</indent>": "• <indent=3%>Хорошо показывает себя в дальнем бою.</indent>\n• <indent=3%>Высокая мобильность.</indent>\n• <indent=3%>Рвется в бой.</indent>",
+  "Fire Support Infantry": "Пехота огневой поддержки",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Хорошо показывают себя на большой дальности.</indent>\n• <indent=3%>Замедляет и ослабляет врагов.</indent>\n• <indent=3%>Не могут вести огонь во время движения.</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>Очень эффективны в ближнем бою.</indent>\n• <indent=3%>Эффективен против всех целей.</indent>\n• <indent=3%>Исцеляется при тяжелых ранениях.</indent>",
+  "Daemon Cavalry": "Демоническая кавалерия",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Очень высокая мобильность.</indent>\n• <indent=3%>Смертельно опасен для бегущих врагов.</indent>",
+  "Anti-Infantry Daemon Engine": "Противопехотная демон-машина",
+  "All-Purpose Daemon Engine": "Универсальная демон-машина",
+  "• <indent=3%>Winged slaughterer</indent>\n• <indent=3%>Excels in melee</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>Крылатый губитель.</indent>\n• <indent=3%>Очень эффективны в ближнем бою.</indent>\n• <indent=3%>Пикирует на врага.</indent>",
+  "Frag Launcher": "Осколочный гранатомет",
+  "Butcher Muster": "Сбор мясников",
+  "Plasma Cannon: Overcharge": "Плазменная пушка: Перегрузка",
+  "Skull Tally": "Счет черепов",
+  "Skull Champion: Overcharged Plasma": "Чемпион черепов: Перегрузка плазмы",
+  "Champion's Warband": "Банда чемпиона",
+  "Champion: Overcharged Plasma": "Чемпион: Перегрузка плазмы",
+  "Plasma Destroyer Overcharge": "Перегрузка плазменного уничтожителя",
+  "Havoc Launcher": "Ракетная установка «Хавок»",
+  "Coven: Warp Wards": "Ковен: Варп-обереги",
+  "Warband: Shrouded": "Банда: Под покровом",
+  "Retinue: Hardened": "Свита: Закалка",
+  "Lord's Retinue": "Свита лорда",
+  "Killing Shot": "Смертельный выстрел",
+  "Skull Mine": "Мина-череп",
+  "Rapid-Fire Bolt Pistol": "Скорострельный болт-пистолет",
+  "Skull Champion: Chainsword and Plasma Pistol": "Чемпион черепов: Цепной меч и плазменный пистолет",
+  "Champion: Rapid-Fire Autocannon": "Чемпион: Скорострельная автопушка",
+  "Killing Shot: Honed": "Смертельный выстрел: Отточенный",
+  "Warpfire Pistol: Overcharge": "Пистолет варп-огня: Перегрузка",
+  "Daemon Axe": "Демонический топор",
+  "Blood-Mad Escort": "Обезумевший от крови эскорт",
+  "Litany of Defiance": "Литания непокорности",
+  "Aura of Dread": "Аура ужаса",
+  "Apostle's Congregation": "Паства апостола",
+  "Marksman Bolters": "Болтеры меткого стрелка",
+  "Champion's Bolt Pistol": "Болт-пистолет чемпиона",
+  "Hatred of Sorcery": "Ненависть к колдовству",
+  "Blood Stimms": "Кровавые стимуляторы",
+  "Cursed Chainsword": "Проклятый цепной меч",
+  "Warpfire Pistol": "Пистолет варп-огня",
+  "Warp-Forged Plate": "Выкованные в варпе доспехи",
+  "Headhunter Bolt Pistol": "Болт-пистолет охотника за головами",
+  "Litany of Endurance": "Литания стойкости",
+  "Dark Sermon": "Темная проповедь",
+  "Mark of Chaos": "Метка Хаоса",
+  "Skull Champion: Power Maul and Plasma Pistol": "Чемпион черепов: Силовая булава и плазменный пистолет",
+  "Skull Champion: Power Sword and Plasma Pistol": "Чемпион черепов: Силовой меч и плазменный пистолет",
+  "Call to Slaughter": "Призыв к резне",
+  "Brass Axe": "Медный топор",
+  "Warpflame": "Варп-пламя",
+  "Stench of Slaughter": "Смрад резни",
+  "Skull Champion: Power Sword and Hand Flamer": "Чемпион черепов: Силовой меч и ручной огнемёт",
+  "Rapid-Fire Bolters": "Скорострельные болтеры",
+  "Reaper Autocannon": "Автопушка «Жнец»",
+  "Plasma Cannon": "Плазменная пушка",
+  "Twin Lascannon": "Спаренная лазпушка",
+  "Litany of Wrath": "Литания гнева",
+  "Executioner's Axe": "Топор палача",
+  "Blade Mastery": "Мастерство клинка",
+  "Collar of Brass": "Медный ошейник",
+  "Berserk Fury": "Ярость берсерка",
+  "Skin of Brass": "Кожа из меди",
+  "Litany of Slaughter": "Литания резни",
+  "Champion: Power Maul and Plasma Pistol": "Чемпион: Силовая булава и плазменный пистолет",
+  "Skull Champion: Power Maul and Bolt Pistol": "Чемпион черепов: Силовая булава и болт-пистолет",
+  "Skull Champion: Power Sword and Bolt Pistol": "Чемпион черепов: Силовой меч и болт-пистолет",
+  "Missile Launcher": "Ракетная установка",
+  "Warp-Hardened Armour": "Закаленная варпом броня",
+  "Jump Pack Assault": "Штурм на прыжковых ранцах",
+  "Champion: Power Sword and Hand Flamer": "Чемпион: Силовой меч и ручной огнемёт",
+  "Flamers": "Огнемёты",
+  "Hellfire Lance": "Копье адского пламени",
+  "Plasma Destroyer": "Плазменный уничтожитель",
+  "Hellfire Flamers": "Огнемёты адского пламени",
+  "Bloodied Fervour": "Кровавое рвение",
+  "Reinforced Turrets I": "Укрепленные турели I",
+  "Reinforced Turrets II": "Укрепленные турели II",
+  "Listening Post Plating I": "Обшивка постов прослушивания I",
+  "Listening Post Plating II": "Обшивка постов прослушивания II",
+  "Listening Post Plating III": "Обшивка постов прослушивания III",
+  "Blooded Engines": "Окропленные кровью машины",
+  "Autocannon Havocs Reinforcements": "Подкрепление: хавоки с автопушками",
+  "Butchers Unleashed": "Мясники на свободе",
+  "Grenade Launchers": "Гранатометы",
+  "Jump Packs": "Прыжковые ранцы",
+  "Hexfire Guns": "Колдовские огнемёты",
+  "Fortify Listening Post": "Укрепить пост прослушивания",
+  "Fortify Listening Post II": "Укрепить пост прослушивания II",
+  "Doombolt: Daze": "Разряд рока: Ошеломление",
+  "Hardened Structures": "Укрепленные строения",
+  "Unholy Vigour I": "Нечестивая сила I",
+  "Unholy Vigour II": "Нечестивая сила II",
+  "Unholy Vigour III": "Нечестивая сила III",
+  "Brazen Hooves": "Медные копыта",
+  "Curse of Chaos": "Проклятие Хаоса",
+  "Shroud of Shadow": "Покров тени",
+  "Daemonforged Weapons I": "Выкованное демонами оружие I",
+  "Daemonforged Weapons II": "Выкованное демонами оружие II",
+  "Daemonforged Weapons III": "Выкованное демонами оружие III",
+  "Long War Veterans": "Ветераны Долгой войны",
+  "Temple Muster": "Сбор в храме",
+  "Scavenged Armour": "Трофейная броня",
+  "The Red Creed": "Красное кредо",
+  "Warp Storm": "Варп-шторм",
+  "Warp Rift": "Варп-разлом",
+  "Scent of Blood": "Запах крови",
+  "Bloodcrushers Reinforcements": "Подкрепление: кровавые сокрушители",
+  "Heavy Flamer": "Тяжелый огнемёт",
+  "Expand Chaos Temple": "Расширить храм Хаоса",
+  "Expand Machine Pit": "Расширить машинную яму",
+  "Expand Daemon Pit": "Расширить яму демонов",
+  "Warp Gate Capacity": "Вместимость врат варпа",
+  "Dreadclaw": "«Коготь ужаса»",
+  "Heldrake Strike": "Удар хелдрейка",
+  "Warp Sight": "Варп-зрение",
+  "Dark Zeal": "Темное рвение",
+  "Armour-Piercing Shells": "Бронебойные снаряды",
+  "Chaos Vindicator": "«Виндикатор» Хаоса",
+  "Infernal Breath": "Инфернальное дыхание",
+  "Dreadclaw Plating": "Обшивка «Когтя ужаса»",
+  "Shrouding Rites": "Обряды сокрытия",
+  "Blooded Warband": "Окропленная кровью банда",
+  "Dreadnought Hide": "Шкура дредноута",
+  "Chaos Predator": "«Хищник» Хаоса",
+  "Endless Slaughter": "Бесконечная резня",
+  "Demolisher Cannon": "Пушка «Разрушитель»",
+  "Dreadclaw Weapons": "Вооружение «Когтя ужаса»",
+  "Tank Armour I": "Танковая броня I",
+  "Tank Armour II": "Танковая броня II",
+  "Dark Favour": "Темная милость",
+  "Autocannon Turret": "Турель с автопушкой",
+  "Relentless Advance": "Неумолимое продвижение",
+  "Daemonic Wards": "Демонические обереги",
+  "Dreadnought Frame I": "Каркас дредноута I",
+  "Dreadnought Frame II": "Каркас дредноута II",
+  "Scarred Hides": "Шкуры в шрамах",
+  "Khorne Dreadnought": "Дредноут Кхорна",
+  "Reserve Capacity": "Вместимость резерва",
+  "Khorne Berzerkers": "Берсерки Кхорна",
+  "Khorne Berzerkers (Jump Packs)": "Берсерки Кхорна (прыжковые ранцы)",
+  "Sacrificial Circle": "Жертвенный круг",
+  "Plasma Generator": "Плазменный генератор",
+  "Daemonic Roar": "Демонический рев",
+  "Dark Chirurgery": "Темная хирургия",
+  "Swift Conquest I": "Быстрое завоевание I",
+  "Swift Conquest II": "Быстрое завоевание II",
+  "Plasma Siphon I": "Плазменный сифон I",
+  "Plasma Siphon II": "Плазменный сифон II",
+  "Plasma Siphon III": "Плазменный сифон III",
+  "Swift Reserves": "Быстрые резервы",
+  "Chaos Land Raider": "«Лэнд рейдер» Хаоса",
+  "Listening Post": "Пост прослушивания",
+  "World Eaters Legionaries": "Легионеры Пожирателей Миров",
+  "Warp Gate": "Врата варпа",
+  "Possessed": "Одержимый",
+  "Autocannon Havocs": "Хавоки с автопушками",
+  "Red Butchers": "Красные мясники",
+  "Chaos Temple": "Храм Хаоса",
+  "Machine Pit": "Машинная яма",
+  "Daemon Pit": "Яма демонов",
+  "Heavy Bolter Turret": "Турель с тяжелым болтером",
+  "Hellfire Tower": "Башня адского пламени",
+  "Daemonic Charge": "Демонический натиск",
+  "Jakhals": "Джакхалы",
+  "Burners": "Поджигатели",
+  "Bloodcrushers": "Кровавые сокрушители",
+  "Blood Slaughterer": "Кровавый резник",
+  "Power Node": "Энергетический узел",
+  "Aspiring Champions": "Восходящие чемпионы",
+  "Havocs": "Хавоки",
+  "Desecrated Stronghold": "Оскверненная твердыня",
+  "Alpha Legion": "Альфа-Легион",
+  "Black Legion": "Черный Легион",
+  "Death Guard": "Гвардия Смерти",
+  "Emperor's Children": "Дети Императора",
+  "Iron Warriors": "Железные Воины",
+  "Night Lords": "Повелители Ночи",
+  "Thousand Sons": "Тысяча Сынов",
+  "Word Bearers": "Несущие Слово",
+  "Belfry": "Колокольня",
+  "Jakhal": "Джакхал",
+  "Legionary": "Легионер",
+  "Burner": "Поджигатель",
+  "Berzerker": "Берсерк",
+  "Berzerker Champion": "Чемпион берсерков",
+  "Berzerker Jump": "Берсерк с прыжковым ранцем",
+  "Berzerker Champion Jump": "Чемпион берсерков с прыжковым ранцем",
+  "Havoc": "Хавок",
+  "Autocannon": "Автопушка",
+  "Juggernaut": "Джаггернаут",
+  "Slaughterer": "Резник",
+  "Terminator Autocannon": "Терминатор с автопушкой",
+  "Terminator Flamer": "Терминатор с огнемётом",
+  "Terminator": "Терминатор",
+  "Lord": "Лорд",
+  "Prince": "Принц",
+  "Apostle": "Апостол",
+  "Executioner": "Палач",
+  "Dreadnought Plasma": "Дредноут с плазменной пушкой",
+  "Dreadnought": "Дредноут",
+  "Predator": "«Хищник»",
+  "Vindicator": "«Виндикатор»",
+  "Rhino": "«Носорог»",
+  "Land Raider": "«Лэнд рейдер»",
+  "Headquarters": "Штаб",
+  "Temple": "Храм",
+  "Circle": "Круг",
+  "Warpgate": "Врата варпа",
+  "Listening Post 2": "Пост прослушивания 2",
+  "Listening Post 3": "Пост прослушивания 3",
+  "Generator": "Генератор",
+  "Turret": "Турель",
+  "Turret Missile": "Турель с ракетами",
+  "Tower": "Башня"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_description": [
+   "5d7ea720",
+   "• <indent=3%>Имеет комбиболтер.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Низкая прочность.</indent>"
+  ],
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "edaedb61",
+   "«Коготь ужаса»"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "bcd91635",
+   "Оскверненная твердыня"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "Пост прослушивания I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "66ac0613",
+   "• <indent=3%>Производит снабжение.</indent>\n• <indent=3%>Защищает от захвата врагом.</indent>\n• <indent=3%>Имеет тяжелый болтер.</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "Пост прослушивания II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "cd20a7a0",
+   "• <indent=3%>Производит снабжение.</indent>\n• <indent=3%>Защищает от захвата врагом.</indent>\n• <indent=3%>Имеет автопушку «Жнец».</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "Пост прослушивания III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "c2a73766",
+   "Храм Хаоса"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "c2a73766",
+   "Храм Хаоса"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "a5d94bb8",
+   "Машинная яма"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "a5d94bb8",
+   "Машинная яма"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "46a22587",
+   "Яма демонов"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "46a22587",
+   "Яма демонов"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "3db7f269",
+   "Врата варпа"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "4a801b45",
+   "Жертвенный круг"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "8fb88875",
+   "Башня адского пламени"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "8fb88875",
+   "Башня адского пламени"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "71216204",
+   "Турель с тяжелым болтером"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "71216204",
+   "Турель с тяжелым болтером"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "6b121a8c",
+   "Требуется улучшенное строение: Яма демонов"
+  ],
+  "rec_spm_build_production1": [
+   "34eb9d87",
+   "Постройте храм Хаоса"
+  ],
+  "rec_spm_build_production2": [
+   "4ebaaf44",
+   "Постройте машинную яму"
+  ],
+  "rec_spm_build_production3": [
+   "c3231a40",
+   "Постройте яму демонов"
+  ],
+  "rec_spm_build_production3_plain": [
+   "181c500c",
+   "Здесь можно производить элиту банды"
+  ],
+  "rec_spm_build_redeployment": [
+   "a54afed4",
+   "Постройте врата варпа"
+  ],
+  "rec_spm_build_researchcenter": [
+   "6f6ad358",
+   "Постройте жертвенный круг"
+  ],
+  "rec_spm_research_production1_s1": [
+   "70b5d118",
+   "Доступно исследование: Храм Хаоса"
+  ],
+  "rec_spm_research_production1_s2": [
+   "70b5d118",
+   "Доступно исследование: Храм Хаоса"
+  ],
+  "rec_spm_research_production2_s1": [
+   "f5b72bee",
+   "Доступно исследование: Машинная яма"
+  ],
+  "rec_spm_research_production2_s2": [
+   "f5b72bee",
+   "Доступно исследование: Машинная яма"
+  ],
+  "rec_spm_research_production3_s1": [
+   "9c013bfc",
+   "Доступно исследование: Яма демонов"
+  ],
+  "rec_spm_research_production3_s2": [
+   "9c013bfc",
+   "Доступно исследование: Яма демонов"
+  ],
+  "rec_spm_research_researchcenter": [
+   "df731498",
+   "Доступно исследование: Жертвенный круг"
+  ],
+  "rec_spm_upgrade_production1": [
+   "d8b681c4",
+   "Доступно улучшение: Храм Хаоса"
+  ],
+  "rec_spm_upgrade_production2": [
+   "515e1932",
+   "Доступно улучшение: Машинная яма"
+  ],
+  "rec_spm_upgrade_production3": [
+   "98ae25f9",
+   "Доступно улучшение: Яма демонов"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "c9962853",
+   "Увеличивает урон, наносимый боевыми единицами из ям демонов."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "2888ff7c",
+   "Увеличивает урон, наносимый кровавыми сокрушителями в ближнем бою."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "d6bcd1f7",
+   "Значительно сокращает время производства красных мясников, в том числе в резерве."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "5d594d36",
+   "Увеличивает количество опыта, получаемого боевыми единицами из ям демонов."
+  ],
+  "res_spm_production3_xp_buff_1_name": [
+   "2adf8e70",
+   "Герои банды"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "422e7687",
+   "Сокращает время производства боевых единиц из храма Хаоса."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "b41fc097",
+   "Увеличивает максимальную вместимость врат варпа."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "5dd5c0c7",
+   "Сокращает время развертывания боевых единиц из резерва и врат варпа.\n\nОтменяет дополнительное время развертывания строений за пределами области действия оскверненной твердыни."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "78a5f235",
+   "Увеличивает броню боевых единиц:\n• <indent=3%>Джакхалы</indent>\n• <indent=3%>Легионеры Пожирателей Миров</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "623d1fd9",
+   "Увеличивает «Спасительную неуязвимость» боевых единиц:\n• <indent=3%>Дредноут Кхорна</indent>\n• <indent=3%>«Хищник» Хаоса и «Виндикатор» Хаоса</indent>\n• <indent=3%>«Лэнд рейдер» Хаоса</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "9d1d2f85",
+   "Увеличивает максимальное здоровье боевых единиц:\n• <indent=3%>Джакхалы</indent>\n• <indent=3%>Хавоки с автопушками</indent>\n• <indent=3%>Кровавый резник</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "Увеличивает максимальное здоровье постов прослушивания и техники."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "099427d0",
+   "Все боевые единицы из храма Хаоса и ям демонов начинают с 1 уровнем ветеранства.\n\nНе распространяется на:\n• <indent=3%>Дредноут Кхорна</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "322f4a5c",
+   "Все боевые единицы из машинных ям начинают с 1 уровнем ветеранства."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "2ba49e3e",
+   "Увеличивает максимальное здоровье боевых единиц:\n• <indent=3%>Кровавый резник</indent>\n• <indent=3%>Дредноут Кхорна</indent>"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "d6b3172d",
+   "Чемпион: Перегрузка плазмы"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "d6b3172d",
+   "Чемпион: Перегрузка плазмы"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "62970d06",
+   "Забрать череп"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "a8101391",
+   "Осколочный гранатомет"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "125491cd",
+   "Перегрузка плазменного уничтожителя"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "6161764d",
+   "Увеличивает поступление кровавой десятины."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "f5fcba3e",
+   "Комплекс связи джакхалов"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "d6b3172d",
+   "Чемпион: Перегрузка плазмы"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "a8101391",
+   "Осколочный гранатомет"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "ea416185",
+   "Увеличивает наносимый и снижает получаемый урон всех боевых единиц Пожирателей Миров."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "6e37e5a2",
+   "Увеличивает поступление кровавой десятины и весь урон, наносимый всеми боевыми единицами."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "c05d86a4",
+   "Пистолет варп-огня: Перегрузка"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "c05d86a4",
+   "Пистолет варп-огня: Перегрузка"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "cb6716d5",
+   "Смертельный выстрел"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "a8101391",
+   "Осколочный гранатомет"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "125491cd",
+   "Перегрузка плазменного уничтожителя"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "89d4189a",
+   "Хелдрейк бомбит указанное место, нанося урон всем целям в области поражения."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "47761bc7",
+   "Телепортирует в указанное место красных мясников."
+  ],
+  "tooltip_vet_spm_content": [
+   "f27a6271",
+   "Боевые единицы получают опыт в бою. Ветеранство присваивается при достижении определенного количества опыта.\n\nКаждый уровень ветеранства увеличивает максимальное здоровье боевой единицы.\n\nКаждый уровень ветеранства также увеличивает урон, наносимый боевыми единицами Пожирателей Миров."
+  ],
+  "tooltip_vet_spm_title": [
+   "e31b05eb",
+   "Ветеранство Пожирателей Миров"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "e2b0d0db",
+   "Берсерки Кхорна"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "e2b0d0db",
+   "Берсерки Кхорна"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "4f142e2a",
+   "Одержимый"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "1c2e766d",
+   "Кровавый апостол"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "dbb49735",
+   "Демон-принц Кхорна"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "0090ae27",
+   "Дредноут Кхорна"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "0090ae27",
+   "Дредноут Кхорна"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "5d7ea720",
+   "• <indent=3%>Имеет комбиболтер.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Низкая прочность.</indent>"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "edaedb61",
+   "«Коготь ужаса»"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "743cd186",
+   "Хавоки с автопушками"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "743cd186",
+   "Хавоки с автопушками"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "632a0879",
+   "Хавоки"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "819e1bad",
+   "«Хищник» Хаоса"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "77eca417",
+   "«Виндикатор» Хаоса"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "d5095a46",
+   "Джакхалы"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "dd8e5add",
+   "Легионеры Пожирателей Миров"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "dd8e5add",
+   "Легионеры Пожирателей Миров"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "e1e9dd6a",
+   "Кровавый резник"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "e1e9dd6a",
+   "Кровавый резник"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "a1812200",
+   "Кровавые сокрушители"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "b18ec98b",
+   "Охотник за черепами"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "3f5a8a84",
+   "«Лэнд рейдер» Хаоса"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "3f5a8a84",
+   "«Лэнд рейдер» Хаоса"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "1abb898c",
+   "Лорд Кхорна"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "1abb898c",
+   "Лорд Кхорна"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "1abb898c",
+   "Лорд Кхорна"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "9515b95a",
+   "Красные мясники"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "36f0398e",
+   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Эффективен против тяжелой брони.</indent>\n\nДает способность:\n• <indent=3%><b>Чемпион: Перегрузка плазмы</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "36f0398e",
+   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Эффективен против тяжелой брони.</indent>\n\nДает способность:\n• <indent=3%><b>Чемпион: Перегрузка плазмы</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "62970d06",
+   "Забрать череп"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "49429ede",
+   "Улучшает способность <b>«Забрать череп»</b> до <b>«Удар жнеца»</b>. Увеличивает область действия."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "Осколочный гранатомет"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "82d95089",
+   "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Игнорирует укрытия и гарнизоны.</indent>\n\nДает способность:\n• <indent=3%><b>Осколочный гранатомет</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "78a0ea89",
+   "• <indent=3%>Эффективен против тяжелой брони.</indent>\n• <indent=3%>Эффективен против техники.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка плазменного уничтожителя</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "6161764d",
+   "Увеличивает поступление кровавой десятины."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "f5fcba3e",
+   "Комплекс связи джакхалов"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "36f0398e",
+   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Эффективен против тяжелой брони.</indent>\n\nДает способность:\n• <indent=3%><b>Чемпион: Перегрузка плазмы</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "Осколочный гранатомет"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "Пост прослушивания I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "Пост прослушивания II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "Пост прослушивания III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "6e37e5a2",
+   "Увеличивает поступление кровавой десятины и весь урон, наносимый всеми боевыми единицами."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "ae4620df",
+   "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Высокая дальность.</indent>\n\nДает способность:\n• <indent=3%><b>Смертельный выстрел</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "d941d583",
+   "• <indent=3%>Эффективен против техники.</indent>\n• <indent=3%>Увеличивает скорость передвижения.</indent>\n\nДает способность:\n• <indent=3%><b>Пистолет варп-огня: Перегрузка</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "c9865ead",
+   "Открывает хавоков с автопушками, кровавых резников и дополнительные исследования."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "f5b8f203",
+   "Открывает «Хищники» Хаоса, «Лэнд рейдеры» Хаоса и дополнительные исследования."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "6743810a",
+   "Открывает красных мясников, дредноуты Кхорна и дополнительные исследования."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "Осколочный гранатомет"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "196c0adc",
+   "• <indent=3%>Эффективен против брони.</indent>\n• <indent=3%>Наносит урон по области.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка плазменного уничтожителя</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "125491cd",
+   "Перегрузка плазменного уничтожителя"
+  ],
+  "upg_spm_termcptuniq_weapon_default_name": [
+   "cd92bd63",
+   "Комбиболтер и силовой меч"
+  ]
+ }
+}

@@ -1,0 +1,803 @@
+{
+ "_comment": "Translation into ko-KR, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "World Eaters": "월드 이터",
+  "Angron": "앙그론",
+  "The Red Angel, Daemon Primarch of Khorne.": "붉은 천사, 코온의 데몬 프라이마크.",
+  "Lord of Khorne": "코온 로드",
+  "Axe and fury at the head of the warband.": "도끼와 분노로 워밴드의 선두에 선다.",
+  "Daemon Prince of Khorne": "코온의 데몬 프린스",
+  "Raised by slaughter.": "학살로 승천한 자.",
+  "Blood Apostle": "블러드 어포슬",
+  "Preaches the red creed.": "붉은 교리를 설파한다.",
+  "Skull Hunter": "스컬 헌터",
+  "Takes the heads that matter.": "가치 있는 머리만을 거둔다.",
+  "Blood Tithe": "피의 공물",
+  "Khorne cares not from whence the blood flows: every death counts, their own as well.": "코온께서는 피가 어디서 흐르는지 개의치 않으신다. 적의 죽음도, 아군의 죽음도 모두 바쳐진다.",
+  "Chaos Rhino": "카오스 라이노",
+  "Transport": "수송 차량",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>두 개 분대 수송</indent>\n• <indent=3%>높은 기동성</indent>\n• <indent=3%>가벼운 무장</indent>",
+  "Combi-Bolter": "콤비 볼터",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>발사 속도 빠름</indent>\n• <indent=3%>장갑을 상대로 비효율적임</indent>",
+  "Flamer Infantry": "플레이머 보병",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>근거리에서 효과적임</indent>\n• <indent=3%>분대 전체를 불태움</indent>\n• <indent=3%>보병을 상대로 좋음</indent>",
+  "The Unquenched": "꺼지지 않는 자",
+  "Avatar": "화신",
+  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>무리 전체를 타격함</indent>\n• <indent=3%>건물을 부숨</indent>\n• <indent=3%>느림, 후퇴 불가</indent>",
+  "Furnace Arena": "용광로 투기장",
+  "Sacrifice": "제물",
+  "Right-click sends infantry in, for good. When full, The Unquenched comes after 30 s. If it falls before that, all is lost.": "우클릭하면 보병이 들어가며 다시 나올 수 없습니다. 가득 차면 30초 후 꺼지지 않는 자가 나타납니다. 그 전에 무너지면 모두 잃습니다.",
+  "Furnace Roar": "용광로의 포효",
+  "Enemies within 40 m are 30 % slower and deal 20 % less damage for 10 seconds.": "40m 안에 있는 적이 10초 동안 30% 느려지고 주는 피해량이 20% 감소합니다.",
+  "Furnace Heat": "용광로의 열기",
+  "Enemies close to him lose armour and take damage.": "가까이 있는 적의 장갑이 감소하고 적이 피해를 받습니다.",
+  "Frag Grenades": "파편 수류탄",
+  "Mark for Death": "죽음의 표식",
+  "Redeployment Time": "재배치 시간",
+  "Howling Rush": "울부짖는 쇄도",
+  "Moves much faster and deals more damage for a duration.": "일정 시간 동안 이동 속도가 크게 증가하고 주는 피해량이 증가합니다.",
+  "Blood Price": "피의 대가",
+  "Deals more damage and pierces armour better for a duration. Takes more damage meanwhile.": "일정 시간 동안 주는 피해량과 장갑 관통이 증가합니다. 그동안 받는 피해량이 증가합니다.",
+  "Blood Rage": "피의 격노",
+  "Deals more damage and moves faster for a duration.": "일정 시간 동안 주는 피해량과 이동 속도가 증가합니다.",
+  "Warp-Knit Flesh": "워프로 엮은 살점",
+  "Automatically restores HP for a duration when badly hurt.": "큰 부상을 입으면 일정 시간 동안 자동으로 체력을 회복합니다.",
+  "Suppressing Fire": "제압 사격",
+  "Enemies in range move slower and deal less damage for a duration.": "일정 시간 동안 범위 내에 있는 적의 이동 속도와 주는 피해량이 감소합니다.",
+  "Braced Fire": "거치 사격",
+  "Fires faster and pierces armour better for a duration. Moves much slower meanwhile.": "일정 시간 동안 발사 속도와 장갑 관통이 증가합니다. 그동안 이동 속도가 크게 느려집니다.",
+  "Blind Rage": "눈먼 격노",
+  "Switches to melee and deals far more damage for a duration. At first the unit fights on its own and takes no orders. It stays in melee until switched back.": "일정 시간 동안 근접 전투로 전환하고 주는 피해량이 크게 증가합니다. 처음에는 유닛이 스스로 싸우며 명령을 받지 않습니다. 다시 전환할 때까지 근접 전투를 유지합니다.",
+  "Run Them Down": "끝까지 추격",
+  "Deals more damage to retreating enemies.": "후퇴하는 적에게 주는 피해량이 증가합니다.",
+  "Fire Frenzy": "사격 광란",
+  "Greatly increases attack speed for a duration. Takes more damage meanwhile.": "일정 시간 동안 공격 속도가 크게 증가합니다. 그동안 받는 피해량이 증가합니다.",
+  "Smoke Launchers": "연막 발사기",
+  "Takes less damage for a duration.": "일정 시간 동안 받는 피해량이 감소합니다.",
+  "Red Angel's Rage": "붉은 천사의 격노",
+  "World Eaters nearby deal more damage.": "주변의 월드 이터가 주는 피해량이 증가합니다.",
+  "Claw Rush": "발톱 쇄도",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "대상 지점으로 돌격하여 부딪힌 적에게 피해를 주고 넘어뜨립니다.",
+  "Headlong Charge": "저돌적인 돌격",
+  "Charge towards target location, damaging and knocking down enemies hit. Detaches unit first.": "대상 지점으로 돌격하여 부딪힌 적에게 피해를 주고 넘어뜨립니다. 먼저 유닛을 분리합니다.",
+  "Claim the Skull": "해골 수확",
+  "Kill a member of target enemy unit and restore HP. Deals damage to Commanders and machines instead.": "대상 적 유닛의 분대원 하나를 처치하고 체력을 회복합니다. 지휘관과 기계에는 대신 피해를 줍니다.",
+  "Reaping Blow": "거두는 일격",
+  "Strike the ground around the Commander, dealing area damage and knocking down enemies.": "지휘관 주위의 땅을 내리쳐 광역 피해를 주고 적을 넘어뜨립니다.",
+  "Swaps the <b>Claim the Skull</b> ability for <b>Reaping Blow</b>. Deals area damage and knocks down enemies.": "<b>해골 수확</b> 능력을 <b>거두는 일격</b>으로 교체합니다. 광역 피해를 주고 적을 넘어뜨립니다.",
+  "Descent of Wrath": "분노의 강하",
+  "Dive onto target location, ignoring obstacles and dealing area damage on landing. Detaches unit first.": "장애물을 무시하고 대상 지점으로 급강하하여 착지할 때 광역 피해를 줍니다. 먼저 유닛을 분리합니다.",
+  "Boiling Blood": "끓는 피",
+  "Enemies in range take more damage for a duration.": "일정 시간 동안 범위 내에 있는 적이 받는 피해량이 증가합니다.",
+  "Increases damage dealt by units in range for a duration.": "일정 시간 동안 범위 내에 있는 유닛이 주는 피해량이 증가합니다.",
+  "Increases attack speed and reduces ability cooldowns for the Commander.": "지휘관의 공격 속도가 증가하고 능력 재사용 대기시간이 감소합니다.",
+  "Bound Daemon": "속박된 데몬",
+  "Praise the Blood God": "피의 신 찬양",
+  "Increases damage dealt by the Commander.": "지휘관이 주는 피해량이 증가합니다.",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Plasma Cannon: Overcharge</b></indent>": "• <indent=3%>중장갑을 상대로 좋음</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>플라스마 캐논: 과충전</b></indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Rushes into battle</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>높은 기동성</indent>\n• <indent=3%>전투로 쇄도함</indent>",
+  "Fire Support Infantry": "화력 지원 보병",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>장거리에서 효과적임</indent>\n• <indent=3%>적을 느리고 약하게 만듦</indent>\n• <indent=3%>이동 중에 사격할 수 없음</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>근접전에 매우 뛰어남</indent>\n• <indent=3%>모든 대상을 상대로 좋음</indent>\n• <indent=3%>큰 부상을 입으면 회복함</indent>",
+  "Daemon Cavalry": "데몬 기병",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>매우 높은 기동성</indent>\n• <indent=3%>도망치는 적에게 치명적임</indent>",
+  "Anti-Infantry Daemon Engine": "대보병 데몬 엔진",
+  "All-Purpose Daemon Engine": "만능형 데몬 엔진",
+  "• <indent=3%>Winged slaughterer</indent>\n• <indent=3%>Excels in melee</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>날개 달린 학살자</indent>\n• <indent=3%>근접전에 매우 뛰어남</indent>\n• <indent=3%>적에게 급강하함</indent>",
+  "Frag Launcher": "파편 발사기",
+  "Butcher Muster": "레드 부처 소집",
+  "Plasma Cannon: Overcharge": "플라스마 캐논: 과충전",
+  "Skull Tally": "해골 집계",
+  "Skull Champion: Overcharged Plasma": "스컬 챔피언: 과충전 플라스마",
+  "Champion's Warband": "챔피언의 워밴드",
+  "Champion: Overcharged Plasma": "챔피언: 과충전 플라스마",
+  "Plasma Destroyer Overcharge": "플라스마 디스트로이어 과충전",
+  "Havoc Launcher": "하복 발사기",
+  "Coven: Warp Wards": "코븐: 워프 수호 결계",
+  "Warband: Shrouded": "워밴드: 장막 속으로",
+  "Retinue: Hardened": "수행대: 단련됨",
+  "Lord's Retinue": "로드의 수행대",
+  "Killing Shot": "필살 사격",
+  "Skull Mine": "해골 지뢰",
+  "Rapid-Fire Bolt Pistol": "속사 볼트 피스톨",
+  "Skull Champion: Chainsword and Plasma Pistol": "스컬 챔피언: 체인소드/플라스마 피스톨",
+  "Champion: Rapid-Fire Autocannon": "챔피언: 속사 오토캐논",
+  "Killing Shot: Honed": "필살 사격: 연마됨",
+  "Warpfire Pistol: Overcharge": "워프파이어 피스톨: 과충전",
+  "Daemon Axe": "데몬 액스",
+  "Blood-Mad Escort": "피에 미친 호위대",
+  "Litany of Defiance": "저항의 기도",
+  "Aura of Dread": "공포의 오라",
+  "Apostle's Congregation": "어포슬의 신도단",
+  "Marksman Bolters": "저격수 볼터",
+  "Champion's Bolt Pistol": "챔피언의 볼트 피스톨",
+  "Hatred of Sorcery": "마법에 대한 증오",
+  "Blood Stimms": "피의 자극제",
+  "Cursed Chainsword": "저주받은 체인소드",
+  "Warpfire Pistol": "워프파이어 피스톨",
+  "Warp-Forged Plate": "워프 단조 갑옷",
+  "Headhunter Bolt Pistol": "헤드헌터 볼트 피스톨",
+  "Litany of Endurance": "인내의 기도",
+  "Dark Sermon": "어둠의 설교",
+  "Mark of Chaos": "카오스의 징표",
+  "Skull Champion: Power Maul and Plasma Pistol": "스컬 챔피언: 파워 마울/플라스마 피스톨",
+  "Skull Champion: Power Sword and Plasma Pistol": "스컬 챔피언: 파워 소드/플라스마 피스톨",
+  "Call to Slaughter": "학살의 부름",
+  "Brass Axe": "황동 도끼",
+  "Warpflame": "워프플레임",
+  "Stench of Slaughter": "학살의 악취",
+  "Skull Champion: Power Sword and Hand Flamer": "스컬 챔피언: 파워 소드/핸드 플레이머",
+  "Rapid-Fire Bolters": "속사 볼터",
+  "Reaper Autocannon": "리퍼 오토캐논",
+  "Plasma Cannon": "플라스마 캐논",
+  "Twin Lascannon": "트윈 라스캐논",
+  "Litany of Wrath": "분노의 기도",
+  "Executioner's Axe": "처형자의 도끼",
+  "Blade Mastery": "검술 통달",
+  "Collar of Brass": "황동 목줄",
+  "Berserk Fury": "광전사의 분노",
+  "Skin of Brass": "황동 살갗",
+  "Litany of Slaughter": "학살의 기도",
+  "Champion: Power Maul and Plasma Pistol": "챔피언: 파워 마울/플라스마 피스톨",
+  "Skull Champion: Power Maul and Bolt Pistol": "스컬 챔피언: 파워 마울/볼트 피스톨",
+  "Skull Champion: Power Sword and Bolt Pistol": "스컬 챔피언: 파워 소드/볼트 피스톨",
+  "Missile Launcher": "미사일 발사기",
+  "Warp-Hardened Armour": "워프 강화 장갑",
+  "Jump Pack Assault": "점프 팩 강습",
+  "Champion: Power Sword and Hand Flamer": "챔피언: 파워 소드/핸드 플레이머",
+  "Flamers": "플레이머",
+  "Hellfire Lance": "헬파이어 랜스",
+  "Plasma Destroyer": "플라스마 디스트로이어",
+  "Hellfire Flamers": "헬파이어 플레이머",
+  "Bloodied Fervour": "피투성이 열정",
+  "Reinforced Turrets I": "터렛 강화 I",
+  "Reinforced Turrets II": "터렛 강화 II",
+  "Listening Post Plating I": "청음 초소 장갑판 I",
+  "Listening Post Plating II": "청음 초소 장갑판 II",
+  "Listening Post Plating III": "청음 초소 장갑판 III",
+  "Blooded Engines": "피에 젖은 엔진",
+  "Autocannon Havocs Reinforcements": "오토캐논 하복 증원",
+  "Butchers Unleashed": "풀려난 레드 부처",
+  "Grenade Launchers": "유탄 발사기",
+  "Jump Packs": "점프 팩",
+  "Hexfire Guns": "헥스파이어 건",
+  "Fortify Listening Post": "청음 초소 요새화",
+  "Fortify Listening Post II": "청음 초소 요새화 II",
+  "Doombolt: Daze": "둠볼트: 혼미",
+  "Hardened Structures": "구조물 강화",
+  "Unholy Vigour I": "부정한 활력 I",
+  "Unholy Vigour II": "부정한 활력 II",
+  "Unholy Vigour III": "부정한 활력 III",
+  "Brazen Hooves": "황동 발굽",
+  "Curse of Chaos": "카오스의 저주",
+  "Shroud of Shadow": "그림자의 장막",
+  "Daemonforged Weapons I": "데몬 단조 무기 I",
+  "Daemonforged Weapons II": "데몬 단조 무기 II",
+  "Daemonforged Weapons III": "데몬 단조 무기 III",
+  "Long War Veterans": "기나긴 전쟁의 베테랑",
+  "Temple Muster": "신전 소집",
+  "Scavenged Armour": "노획한 갑옷",
+  "The Red Creed": "붉은 교리",
+  "Warp Storm": "워프 폭풍",
+  "Warp Rift": "워프 균열",
+  "Scent of Blood": "피 냄새",
+  "Bloodcrushers Reinforcements": "블러드크러셔 증원",
+  "Heavy Flamer": "헤비 플레이머",
+  "Expand Chaos Temple": "카오스 신전 확장",
+  "Expand Machine Pit": "기계 구덩이 확장",
+  "Expand Daemon Pit": "데몬 구덩이 확장",
+  "Warp Gate Capacity": "워프 관문 수용량",
+  "Dreadclaw": "드레드클로",
+  "Heldrake Strike": "헬드레이크 폭격",
+  "Warp Sight": "워프 시야",
+  "Dark Zeal": "어둠의 열성",
+  "Armour-Piercing Shells": "철갑탄",
+  "Chaos Vindicator": "카오스 빈디케이터",
+  "Infernal Breath": "지옥불 숨결",
+  "Dreadclaw Plating": "드레드클로 장갑판",
+  "Shrouding Rites": "장막의 의식",
+  "Blooded Warband": "피로 단련된 워밴드",
+  "Dreadnought Hide": "드레드노트 외피",
+  "Chaos Predator": "카오스 프레데터",
+  "Endless Slaughter": "끝없는 학살",
+  "Demolisher Cannon": "데몰리셔 캐논",
+  "Dreadclaw Weapons": "드레드클로 무기",
+  "Tank Armour I": "전차 장갑 I",
+  "Tank Armour II": "전차 장갑 II",
+  "Dark Favour": "어둠의 총애",
+  "Autocannon Turret": "오토캐논 터렛",
+  "Relentless Advance": "무자비한 진군",
+  "Daemonic Wards": "데몬의 수호 결계",
+  "Dreadnought Frame I": "드레드노트 프레임 I",
+  "Dreadnought Frame II": "드레드노트 프레임 II",
+  "Scarred Hides": "흉터투성이 가죽",
+  "Khorne Dreadnought": "코온 드레드노트",
+  "Reserve Capacity": "예비대 수용량",
+  "Khorne Berzerkers": "코온 버저커",
+  "Khorne Berzerkers (Jump Packs)": "코온 버저커(점프 팩)",
+  "Sacrificial Circle": "희생의 제단",
+  "Plasma Generator": "플라스마 발전기",
+  "Daemonic Roar": "데몬의 포효",
+  "Dark Chirurgery": "암흑 수술",
+  "Swift Conquest I": "신속한 정복 I",
+  "Swift Conquest II": "신속한 정복 II",
+  "Plasma Siphon I": "플라스마 흡수기 I",
+  "Plasma Siphon II": "플라스마 흡수기 II",
+  "Plasma Siphon III": "플라스마 흡수기 III",
+  "Swift Reserves": "신속한 예비대",
+  "Chaos Land Raider": "카오스 랜드 레이더",
+  "Listening Post": "청음 초소",
+  "World Eaters Legionaries": "월드 이터 리저너리",
+  "Warp Gate": "워프 관문",
+  "Possessed": "포제스드",
+  "Autocannon Havocs": "오토캐논 하복",
+  "Red Butchers": "레드 부처",
+  "Chaos Temple": "카오스 신전",
+  "Machine Pit": "기계 구덩이",
+  "Daemon Pit": "데몬 구덩이",
+  "Heavy Bolter Turret": "헤비 볼터 터렛",
+  "Hellfire Tower": "헬파이어 탑",
+  "Daemonic Charge": "데몬의 돌격",
+  "Jakhals": "자칼",
+  "Burners": "버너",
+  "Bloodcrushers": "블러드크러셔",
+  "Blood Slaughterer": "블러드 슬로터러",
+  "Power Node": "전력 노드",
+  "Aspiring Champions": "어스파이어링 챔피언",
+  "Havocs": "하복",
+  "Desecrated Stronghold": "더럽혀진 요새",
+  "Alpha Legion": "알파 리전",
+  "Black Legion": "블랙 리전",
+  "Death Guard": "데스 가드",
+  "Emperor's Children": "엠퍼러스 칠드런",
+  "Iron Warriors": "아이언 워리어",
+  "Night Lords": "나이트 로드",
+  "Thousand Sons": "사우전드 선",
+  "Word Bearers": "워드 베어러",
+  "Belfry": "종탑",
+  "Jakhal": "자칼",
+  "Legionary": "리저너리",
+  "Burner": "버너",
+  "Berzerker": "버저커",
+  "Berzerker Champion": "버저커 챔피언",
+  "Berzerker Jump": "버저커 점프",
+  "Berzerker Champion Jump": "버저커 챔피언 점프",
+  "Havoc": "하복",
+  "Autocannon": "오토캐논",
+  "Juggernaut": "저거너트",
+  "Slaughterer": "슬로터러",
+  "Terminator Autocannon": "터미네이터 오토캐논",
+  "Terminator Flamer": "터미네이터 플레이머",
+  "Terminator": "터미네이터",
+  "Lord": "로드",
+  "Prince": "프린스",
+  "Apostle": "어포슬",
+  "Executioner": "익스큐셔너",
+  "Dreadnought Plasma": "드레드노트 플라스마",
+  "Dreadnought": "드레드노트",
+  "Predator": "프레데터",
+  "Vindicator": "빈디케이터",
+  "Rhino": "라이노",
+  "Land Raider": "랜드 레이더",
+  "Headquarters": "본부",
+  "Temple": "신전",
+  "Circle": "제단",
+  "Warpgate": "워프 관문",
+  "Listening Post 2": "청음 초소 2",
+  "Listening Post 3": "청음 초소 3",
+  "Generator": "발전기",
+  "Turret": "터렛",
+  "Turret Missile": "터렛 미사일",
+  "Tower": "탑"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_description": [
+   "5d7ea720",
+   "• <indent=3%>콤비 볼터로 무장함</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>내구도 낮음</indent>"
+  ],
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "edaedb61",
+   "드레드클로"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "bcd91635",
+   "더럽혀진 요새"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "청음 초소 I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "66ac0613",
+   "• <indent=3%>징발 자원을 제공함</indent>\n• <indent=3%>적 점령을 방지함</indent>\n• <indent=3%>헤비 볼터로 무장함</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "청음 초소 II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "cd20a7a0",
+   "• <indent=3%>징발 자원을 제공함</indent>\n• <indent=3%>적 점령을 방지함</indent>\n• <indent=3%>리퍼 오토캐논으로 무장함</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "청음 초소 III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "플라스마 발전기"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "c2a73766",
+   "카오스 신전"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "c2a73766",
+   "카오스 신전"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "a5d94bb8",
+   "기계 구덩이"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "a5d94bb8",
+   "기계 구덩이"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "46a22587",
+   "데몬 구덩이"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "46a22587",
+   "데몬 구덩이"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "3db7f269",
+   "워프 관문"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "4a801b45",
+   "희생의 제단"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "8fb88875",
+   "헬파이어 탑"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "8fb88875",
+   "헬파이어 탑"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "71216204",
+   "헤비 볼터 터렛"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "71216204",
+   "헤비 볼터 터렛"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "6b121a8c",
+   "업그레이드된 건물 필요: 데몬 구덩이"
+  ],
+  "rec_spm_build_production1": [
+   "34eb9d87",
+   "카오스 신전 건설"
+  ],
+  "rec_spm_build_production2": [
+   "4ebaaf44",
+   "기계 구덩이 건설"
+  ],
+  "rec_spm_build_production3": [
+   "c3231a40",
+   "데몬 구덩이 건설"
+  ],
+  "rec_spm_build_production3_plain": [
+   "181c500c",
+   "건설 시 워밴드 정예병을 생산할 수 있습니다"
+  ],
+  "rec_spm_build_redeployment": [
+   "a54afed4",
+   "워프 관문 건설"
+  ],
+  "rec_spm_build_researchcenter": [
+   "6f6ad358",
+   "희생의 제단 건설"
+  ],
+  "rec_spm_research_production1_s1": [
+   "70b5d118",
+   "연구 가능: 카오스 신전"
+  ],
+  "rec_spm_research_production1_s2": [
+   "70b5d118",
+   "연구 가능: 카오스 신전"
+  ],
+  "rec_spm_research_production2_s1": [
+   "f5b72bee",
+   "연구 가능: 기계 구덩이"
+  ],
+  "rec_spm_research_production2_s2": [
+   "f5b72bee",
+   "연구 가능: 기계 구덩이"
+  ],
+  "rec_spm_research_production3_s1": [
+   "9c013bfc",
+   "연구 가능: 데몬 구덩이"
+  ],
+  "rec_spm_research_production3_s2": [
+   "9c013bfc",
+   "연구 가능: 데몬 구덩이"
+  ],
+  "rec_spm_research_researchcenter": [
+   "df731498",
+   "연구 가능: 희생의 제단"
+  ],
+  "rec_spm_upgrade_production1": [
+   "d8b681c4",
+   "업그레이드 가능: 카오스 신전"
+  ],
+  "rec_spm_upgrade_production2": [
+   "515e1932",
+   "업그레이드 가능: 기계 구덩이"
+  ],
+  "rec_spm_upgrade_production3": [
+   "98ae25f9",
+   "업그레이드 가능: 데몬 구덩이"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "c9962853",
+   "데몬 구덩이에서 생산되는 유닛이 주는 피해량이 증가합니다."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "2888ff7c",
+   "블러드크러셔가 주는 근접 피해량이 증가합니다."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "d6bcd1f7",
+   "레드 부처의 생산 시간과 예비대 생산 시간이 대폭 감소합니다."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "5d594d36",
+   "데몬 구덩이에서 생산되는 유닛의 경험치 획득량이 증가합니다."
+  ],
+  "res_spm_production3_xp_buff_1_name": [
+   "2adf8e70",
+   "워밴드의 영웅"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "422e7687",
+   "카오스 신전에서 생산되는 유닛의 생산 시간이 감소합니다."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "b41fc097",
+   "워프 관문의 최대 수용 인원이 증가합니다."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "5dd5c0c7",
+   "예비대와 워프 관문에서 나오는 유닛의 배치 시간이 감소합니다.\n\n더럽혀진 요새의 범위 밖에 있는 구조물의 추가 배치 시간이 사라집니다."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "78a5f235",
+   "다음 유닛의 장갑이 증가합니다.\n• <indent=3%>자칼</indent>\n• <indent=3%>월드 이터 리저너리</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "623d1fd9",
+   "다음 유닛의 불침 방호가 증가합니다.\n• <indent=3%>코온 드레드노트</indent>\n• <indent=3%>카오스 프레데터와 카오스 빈디케이터</indent>\n• <indent=3%>카오스 랜드 레이더</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "9d1d2f85",
+   "다음 유닛의 최대 체력이 증가합니다.\n• <indent=3%>자칼</indent>\n• <indent=3%>오토캐논 하복</indent>\n• <indent=3%>블러드 슬로터러</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "청음 초소와 차량의 최대 체력이 증가합니다."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "099427d0",
+   "카오스 신전과 데몬 구덩이에서 생산되는 모든 유닛이 숙련도 레벨 1로 시작합니다.\n\n다음 유닛에는 적용되지 않습니다.\n• <indent=3%>코온 드레드노트</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "322f4a5c",
+   "기계 구덩이에서 생산되는 모든 유닛이 숙련도 레벨 1로 시작합니다."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "2ba49e3e",
+   "다음 유닛의 최대 체력이 증가합니다.\n• <indent=3%>블러드 슬로터러</indent>\n• <indent=3%>코온 드레드노트</indent>"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "d6b3172d",
+   "챔피언: 과충전 플라스마"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "d6b3172d",
+   "챔피언: 과충전 플라스마"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "62970d06",
+   "해골 수확"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "a8101391",
+   "파편 발사기"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "125491cd",
+   "플라스마 디스트로이어 과충전"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "6161764d",
+   "피의 공물 획득량이 증가합니다."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "f5fcba3e",
+   "자칼 통신기"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "d6b3172d",
+   "챔피언: 과충전 플라스마"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "a8101391",
+   "파편 발사기"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "ea416185",
+   "모든 월드 이터 유닛이 주는 피해량이 증가하고 받는 피해량이 감소합니다."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "6e37e5a2",
+   "피의 공물 획득량과 모든 유닛이 주는 모든 피해량이 증가합니다."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "c05d86a4",
+   "워프파이어 피스톨: 과충전"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "c05d86a4",
+   "워프파이어 피스톨: 과충전"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "cb6716d5",
+   "필살 사격"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "a8101391",
+   "파편 발사기"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "125491cd",
+   "플라스마 디스트로이어 과충전"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "89d4189a",
+   "헬드레이크가 대상 지점을 폭격하여 범위 내에 있는 모든 대상에게 피해를 줍니다."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "47761bc7",
+   "대상 지점에 레드 부처를 배치합니다."
+  ],
+  "tooltip_vet_spm_content": [
+   "f27a6271",
+   "유닛이 전투를 통해 경험치를 획득합니다. 경험치가 일정 수치에 도달하면 숙련도를 얻습니다.\n\n숙련도 레벨이 오를 때마다 유닛의 최대 체력이 증가합니다.\n\n월드 이터 유닛은 숙련도 레벨이 오를 때마다 주는 피해량도 증가합니다."
+  ],
+  "tooltip_vet_spm_title": [
+   "e31b05eb",
+   "월드 이터 숙련도"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "e2b0d0db",
+   "코온 버저커"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "e2b0d0db",
+   "코온 버저커"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "4f142e2a",
+   "포제스드"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "1c2e766d",
+   "블러드 어포슬"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "dbb49735",
+   "코온의 데몬 프린스"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "0090ae27",
+   "코온 드레드노트"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "0090ae27",
+   "코온 드레드노트"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "5d7ea720",
+   "• <indent=3%>콤비 볼터로 무장함</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>내구도 낮음</indent>"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "edaedb61",
+   "드레드클로"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "743cd186",
+   "오토캐논 하복"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "743cd186",
+   "오토캐논 하복"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "632a0879",
+   "하복"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "819e1bad",
+   "카오스 프레데터"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "77eca417",
+   "카오스 빈디케이터"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "d5095a46",
+   "자칼"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "dd8e5add",
+   "월드 이터 리저너리"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "dd8e5add",
+   "월드 이터 리저너리"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "e1e9dd6a",
+   "블러드 슬로터러"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "e1e9dd6a",
+   "블러드 슬로터러"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "a1812200",
+   "블러드크러셔"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "b18ec98b",
+   "스컬 헌터"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "3f5a8a84",
+   "카오스 랜드 레이더"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "3f5a8a84",
+   "카오스 랜드 레이더"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "1abb898c",
+   "코온 로드"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "1abb898c",
+   "코온 로드"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "1abb898c",
+   "코온 로드"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "9515b95a",
+   "레드 부처"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "36f0398e",
+   "• <indent=3%>분대원 하나의 무장을 교체함</indent>\n• <indent=3%>중장갑을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>챔피언: 과충전 플라스마</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "36f0398e",
+   "• <indent=3%>분대원 하나의 무장을 교체함</indent>\n• <indent=3%>중장갑을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>챔피언: 과충전 플라스마</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "62970d06",
+   "해골 수확"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "49429ede",
+   "<b>해골 수확</b> 능력을 <b>거두는 일격</b>으로 업그레이드합니다. 효과 범위가 증가합니다."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "파편 발사기"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "82d95089",
+   "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>엄폐물과 주둔지를 무시함</indent>\n\n능력 부여:\n• <indent=3%><b>파편 발사기</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "78a0ea89",
+   "• <indent=3%>중장갑을 상대로 좋음</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>플라스마 디스트로이어 과충전</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "6161764d",
+   "피의 공물 획득량이 증가합니다."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "f5fcba3e",
+   "자칼 통신기"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "36f0398e",
+   "• <indent=3%>분대원 하나의 무장을 교체함</indent>\n• <indent=3%>중장갑을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>챔피언: 과충전 플라스마</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "파편 발사기"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "청음 초소 I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "청음 초소 II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "청음 초소 III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "6e37e5a2",
+   "피의 공물 획득량과 모든 유닛이 주는 모든 피해량이 증가합니다."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "ae4620df",
+   "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>긴 사정거리</indent>\n\n능력 부여:\n• <indent=3%><b>필살 사격</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "d941d583",
+   "• <indent=3%>차량을 상대로 좋음</indent>\n• <indent=3%>이동 속도가 증가함</indent>\n\n능력 부여:\n• <indent=3%><b>워프파이어 피스톨: 과충전</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "플라스마 발전기"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "플라스마 발전기"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "플라스마 발전기"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "c9865ead",
+   "오토캐논 하복, 블러드 슬로터러 및 추가 연구를 잠금 해제합니다."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "f5b8f203",
+   "카오스 프레데터, 카오스 랜드 레이더 및 추가 연구를 잠금 해제합니다."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "6743810a",
+   "레드 부처, 코온 드레드노트 및 추가 연구를 잠금 해제합니다."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "파편 발사기"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "196c0adc",
+   "• <indent=3%>장갑을 상대로 좋음</indent>\n• <indent=3%>광역 피해를 줌</indent>\n\n능력 부여:\n• <indent=3%><b>플라스마 디스트로이어 과충전</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "125491cd",
+   "플라스마 디스트로이어 과충전"
+  ],
+  "upg_spm_termcptuniq_weapon_default_name": [
+   "cd92bd63",
+   "콤비 볼터/파워 소드"
+  ]
+ }
+}

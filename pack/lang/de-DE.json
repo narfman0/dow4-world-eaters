@@ -1,0 +1,803 @@
+{
+ "_comment": "Translation into de-DE, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "World Eaters": "World Eaters",
+  "Angron": "Angron",
+  "The Red Angel, Daemon Primarch of Khorne.": "Der Rote Engel, Dämonenprimarch des Khorne.",
+  "Lord of Khorne": "Lord des Khorne",
+  "Axe and fury at the head of the warband.": "Axt und Zorn an der Spitze der Kriegsbande.",
+  "Daemon Prince of Khorne": "Dämonenprinz des Khorne",
+  "Raised by slaughter.": "Durch Gemetzel erhoben.",
+  "Blood Apostle": "Blutapostel",
+  "Preaches the red creed.": "Predigt das rote Bekenntnis.",
+  "Skull Hunter": "Schädeljäger",
+  "Takes the heads that matter.": "Nimmt die Köpfe, die zählen.",
+  "Blood Tithe": "Blutzehnt",
+  "Khorne cares not from whence the blood flows: every death counts, their own as well.": "Khorne ist es gleich, woher das Blut fließt: Jeder Tod zählt, auch der eigene.",
+  "Chaos Rhino": "Rhino des Chaos",
+  "Transport": "Transporter",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>Transportiert zwei Trupps</indent>\n• <indent=3%>Hohe Mobilität</indent>\n• <indent=3%>Leicht bewaffnet</indent>",
+  "Combi-Bolter": "Kombi-Bolter",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Hohe Feuerrate</indent>\n• <indent=3%>Ineffektiv gegen gepanzerte Einheiten</indent>",
+  "Flamer Infantry": "Flammenwerfer-Infanterie",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Effektiv auf kurze Distanz</indent>\n• <indent=3%>Verbrennt ganze Trupps</indent>\n• <indent=3%>Gut gegen Infanterie</indent>",
+  "The Unquenched": "Der Unauslöschliche",
+  "Avatar": "Avatar",
+  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>Trifft ganze Gruppen</indent>\n• <indent=3%>Reißt Gebäude nieder</indent>\n• <indent=3%>Langsam, kann sich nicht zurückziehen</indent>",
+  "Furnace Arena": "Schmelzofen-Arena",
+  "Sacrifice": "Opferstätte",
+  "Right-click sends infantry in, for good. When full, The Unquenched comes after 30 s. If it falls before that, all is lost.": "Rechtsklick schickt Infanterie hinein, für immer. Ist sie voll, kommt nach 30 s Der Unauslöschliche. Fällt das Gebäude vorher, ist alles verloren.",
+  "Furnace Roar": "Brüllen des Schmelzofens",
+  "Enemies within 40 m are 30 % slower and deal 20 % less damage for 10 seconds.": "Feinde im Umkreis von 40 m sind 10 Sekunden lang 30 % langsamer und verursachen 20 % weniger Schaden.",
+  "Furnace Heat": "Hitze des Schmelzofens",
+  "Enemies close to him lose armour and take damage.": "Feinde in seiner Nähe verlieren Rüstung und erleiden Schaden.",
+  "Frag Grenades": "Fragmentgranaten",
+  "Mark for Death": "Todesmal",
+  "Redeployment Time": "Neuaufstellungszeit",
+  "Howling Rush": "Heulender Ansturm",
+  "Moves much faster and deals more damage for a duration.": "Bewegt sich für kurze Zeit viel schneller und verursacht mehr Schaden.",
+  "Blood Price": "Blutpreis",
+  "Deals more damage and pierces armour better for a duration. Takes more damage meanwhile.": "Verursacht für kurze Zeit mehr Schaden und hat höheren Durchschlag. Erleidet währenddessen mehr Schaden.",
+  "Blood Rage": "Blutrausch",
+  "Deals more damage and moves faster for a duration.": "Verursacht für kurze Zeit mehr Schaden und bewegt sich schneller.",
+  "Warp-Knit Flesh": "Warpgewirktes Fleisch",
+  "Automatically restores HP for a duration when badly hurt.": "Stellt bei schwerer Verwundung für kurze Zeit automatisch LP wieder her.",
+  "Suppressing Fire": "Sperrfeuer",
+  "Enemies in range move slower and deal less damage for a duration.": "Feinde in Reichweite bewegen sich für kurze Zeit langsamer und verursachen weniger Schaden.",
+  "Braced Fire": "Gestütztes Feuer",
+  "Fires faster and pierces armour better for a duration. Moves much slower meanwhile.": "Feuert für kurze Zeit schneller und hat höheren Durchschlag. Bewegt sich währenddessen viel langsamer.",
+  "Blind Rage": "Blinde Wut",
+  "Switches to melee and deals far more damage for a duration. At first the unit fights on its own and takes no orders. It stays in melee until switched back.": "Wechselt in den Nahkampf und verursacht für kurze Zeit weit mehr Schaden. Anfangs kämpft die Einheit auf eigene Faust und nimmt keine Befehle an. Sie bleibt im Nahkampf, bis sie zurückgeschaltet wird.",
+  "Run Them Down": "Macht sie nieder",
+  "Deals more damage to retreating enemies.": "Verursacht mehr Schaden gegen Feinde auf dem Rückzug.",
+  "Fire Frenzy": "Feuerrausch",
+  "Greatly increases attack speed for a duration. Takes more damage meanwhile.": "Erhöht für kurze Zeit die Angriffsgeschwindigkeit stark. Erleidet währenddessen mehr Schaden.",
+  "Smoke Launchers": "Nebelwerfer",
+  "Takes less damage for a duration.": "Erleidet für kurze Zeit weniger Schaden.",
+  "Red Angel's Rage": "Raserei des Roten Engels",
+  "World Eaters nearby deal more damage.": "Einheiten der World Eaters in der Nähe verursachen mehr Schaden.",
+  "Claw Rush": "Klauensturm",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Stürmt auf den Zielort zu, fügt getroffenen Feinden Schaden zu und stößt sie zu Boden.",
+  "Headlong Charge": "Ungestümer Ansturm",
+  "Charge towards target location, damaging and knocking down enemies hit. Detaches unit first.": "Stürmt auf den Zielort zu, fügt getroffenen Feinden Schaden zu und stößt sie zu Boden. Trennt zuerst die Einheit.",
+  "Claim the Skull": "Fordere den Schädel",
+  "Kill a member of target enemy unit and restore HP. Deals damage to Commanders and machines instead.": "Tötet ein Mitglied der feindlichen Zieleinheit und stellt LP wieder her. Fügt Kommandanten und Maschinen stattdessen Schaden zu.",
+  "Reaping Blow": "Schnitterhieb",
+  "Strike the ground around the Commander, dealing area damage and knocking down enemies.": "Schlägt rund um den Kommandanten auf den Boden, verursacht Flächenschaden und stößt Feinde zu Boden.",
+  "Swaps the <b>Claim the Skull</b> ability for <b>Reaping Blow</b>. Deals area damage and knocks down enemies.": "Tauscht die Fähigkeit <b>Fordere den Schädel</b> gegen <b>Schnitterhieb</b>. Verursacht Flächenschaden und stößt Feinde zu Boden.",
+  "Descent of Wrath": "Sturzflug des Zorns",
+  "Dive onto target location, ignoring obstacles and dealing area damage on landing. Detaches unit first.": "Stürzt sich auf den Zielort, ignoriert Hindernisse und verursacht bei der Landung Flächenschaden. Trennt zuerst die Einheit.",
+  "Boiling Blood": "Kochendes Blut",
+  "Enemies in range take more damage for a duration.": "Feinde in Reichweite erleiden für kurze Zeit mehr Schaden.",
+  "Increases damage dealt by units in range for a duration.": "Erhöht für kurze Zeit den von Einheiten in Reichweite verursachten Schaden.",
+  "Increases attack speed and reduces ability cooldowns for the Commander.": "Erhöht die Angriffsgeschwindigkeit und verringert die Fähigkeitsabklingzeiten des Kommandanten.",
+  "Bound Daemon": "Gebundener Dämon",
+  "Praise the Blood God": "Preist den Blutgott",
+  "Increases damage dealt by the Commander.": "Erhöht den vom Kommandanten verursachten Schaden.",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Plasma Cannon: Overcharge</b></indent>": "• <indent=3%>Gut gegen schwer gepanzerte Einheiten</indent>\n• <indent=3%>Gut gegen Fahrzeuge</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Plasmakanone: Überladen</b></indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Rushes into battle</indent>": "• <indent=3%>Effektiv auf Distanz</indent>\n• <indent=3%>Hohe Mobilität</indent>\n• <indent=3%>Stürmt in die Schlacht</indent>",
+  "Fire Support Infantry": "Feuerunterstützungs-Infanterie",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Effektiv auf große Distanz</indent>\n• <indent=3%>Verlangsamt und schwächt Feinde</indent>\n• <indent=3%>Kein Feuern während der Bewegung möglich</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>Hervorragend im Nahkampf</indent>\n• <indent=3%>Gut gegen alle Ziele</indent>\n• <indent=3%>Heilt sich bei schwerer Verwundung</indent>",
+  "Daemon Cavalry": "Dämonen-Kavallerie",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Sehr hohe Mobilität</indent>\n• <indent=3%>Tödlich für fliehende Feinde</indent>",
+  "Anti-Infantry Daemon Engine": "Anti-Infanterie-Dämonenmaschine",
+  "All-Purpose Daemon Engine": "Allzweck-Dämonenmaschine",
+  "• <indent=3%>Winged slaughterer</indent>\n• <indent=3%>Excels in melee</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>Geflügelter Schlächter</indent>\n• <indent=3%>Hervorragend im Nahkampf</indent>\n• <indent=3%>Stürzt sich auf den Feind</indent>",
+  "Frag Launcher": "Fragmentwerfer",
+  "Butcher Muster": "Schlächteraufgebot",
+  "Plasma Cannon: Overcharge": "Plasmakanone: Überladen",
+  "Skull Tally": "Schädelzählung",
+  "Skull Champion: Overcharged Plasma": "Schädelchampion: Überladenes Plasma",
+  "Champion's Warband": "Kriegsbande des Champions",
+  "Champion: Overcharged Plasma": "Champion: Überladenes Plasma",
+  "Plasma Destroyer Overcharge": "Plasmazerstörer-Überladung",
+  "Havoc Launcher": "Havoc-Raketenwerfer",
+  "Coven: Warp Wards": "Zirkel: Warpschutz",
+  "Warband: Shrouded": "Kriegsbande: Verhüllt",
+  "Retinue: Hardened": "Gefolge: Abgehärtet",
+  "Lord's Retinue": "Gefolge des Lords",
+  "Killing Shot": "Todesschuss",
+  "Skull Mine": "Schädelmine",
+  "Rapid-Fire Bolt Pistol": "Schnellfeuer-Boltpistole",
+  "Skull Champion: Chainsword and Plasma Pistol": "Schädelchampion: Kettenschwert und Plasmapistole",
+  "Champion: Rapid-Fire Autocannon": "Champion: Schnellfeuer-Maschinenkanone",
+  "Killing Shot: Honed": "Todesschuss: Geschärft",
+  "Warpfire Pistol: Overcharge": "Warpfeuerpistole: Überladen",
+  "Daemon Axe": "Dämonenaxt",
+  "Blood-Mad Escort": "Blutrünstige Eskorte",
+  "Litany of Defiance": "Litanei des Trotzes",
+  "Aura of Dread": "Aura des Schreckens",
+  "Apostle's Congregation": "Gemeinde des Apostels",
+  "Marksman Bolters": "Präzisionsbolter",
+  "Champion's Bolt Pistol": "Boltpistole des Champions",
+  "Hatred of Sorcery": "Hass auf Hexerei",
+  "Blood Stimms": "Blutstimulanzien",
+  "Cursed Chainsword": "Verfluchtes Kettenschwert",
+  "Warpfire Pistol": "Warpfeuerpistole",
+  "Warp-Forged Plate": "Warpgeschmiedete Rüstung",
+  "Headhunter Bolt Pistol": "Kopfjäger-Boltpistole",
+  "Litany of Endurance": "Litanei der Ausdauer",
+  "Dark Sermon": "Dunkle Predigt",
+  "Mark of Chaos": "Mal des Chaos",
+  "Skull Champion: Power Maul and Plasma Pistol": "Schädelchampion: Energiekeule und Plasmapistole",
+  "Skull Champion: Power Sword and Plasma Pistol": "Schädelchampion: Energieschwert und Plasmapistole",
+  "Call to Slaughter": "Ruf zum Gemetzel",
+  "Brass Axe": "Messingaxt",
+  "Warpflame": "Warpflammen",
+  "Stench of Slaughter": "Gestank des Gemetzels",
+  "Skull Champion: Power Sword and Hand Flamer": "Schädelchampion: Energieschwert und Flammenpistole",
+  "Rapid-Fire Bolters": "Schnellfeuerbolter",
+  "Reaper Autocannon": "Reaper-Maschinenkanone",
+  "Plasma Cannon": "Plasmakanone",
+  "Twin Lascannon": "Zwillingslaserkanone",
+  "Litany of Wrath": "Litanei des Zorns",
+  "Executioner's Axe": "Henkersaxt",
+  "Blade Mastery": "Klingenmeisterschaft",
+  "Collar of Brass": "Halsband aus Messing",
+  "Berserk Fury": "Berserkerwut",
+  "Skin of Brass": "Haut aus Messing",
+  "Litany of Slaughter": "Litanei des Gemetzels",
+  "Champion: Power Maul and Plasma Pistol": "Champion: Energiekeule und Plasmapistole",
+  "Skull Champion: Power Maul and Bolt Pistol": "Schädelchampion: Energiekeule und Boltpistole",
+  "Skull Champion: Power Sword and Bolt Pistol": "Schädelchampion: Energieschwert und Boltpistole",
+  "Missile Launcher": "Raketenwerfer",
+  "Warp-Hardened Armour": "Warpgehärtete Rüstung",
+  "Jump Pack Assault": "Sprungmodul-Angriff",
+  "Champion: Power Sword and Hand Flamer": "Champion: Energieschwert und Flammenpistole",
+  "Flamers": "Flammenwerfer",
+  "Hellfire Lance": "Höllenfeuerlanze",
+  "Plasma Destroyer": "Plasmazerstörer",
+  "Hellfire Flamers": "Höllenfeuer-Flammenwerfer",
+  "Bloodied Fervour": "Blutiger Eifer",
+  "Reinforced Turrets I": "Verstärkte Türme I",
+  "Reinforced Turrets II": "Verstärkte Türme II",
+  "Listening Post Plating I": "Horchposten-Panzerung I",
+  "Listening Post Plating II": "Horchposten-Panzerung II",
+  "Listening Post Plating III": "Horchposten-Panzerung III",
+  "Blooded Engines": "Blutgetaufte Maschinen",
+  "Autocannon Havocs Reinforcements": "Verstärkung: Havocs (Maschinenkanonen)",
+  "Butchers Unleashed": "Entfesselte Schlächter",
+  "Grenade Launchers": "Granatwerfer",
+  "Jump Packs": "Sprungmodule",
+  "Hexfire Guns": "Hexenfeuerwaffen",
+  "Fortify Listening Post": "Horchposten befestigen",
+  "Fortify Listening Post II": "Horchposten befestigen II",
+  "Doombolt: Daze": "Verdammnisblitz: Benommenheit",
+  "Hardened Structures": "Gehärtete Gebäude",
+  "Unholy Vigour I": "Unheilige Kraft I",
+  "Unholy Vigour II": "Unheilige Kraft II",
+  "Unholy Vigour III": "Unheilige Kraft III",
+  "Brazen Hooves": "Eherne Hufe",
+  "Curse of Chaos": "Fluch des Chaos",
+  "Shroud of Shadow": "Schleier der Schatten",
+  "Daemonforged Weapons I": "Dämonengeschmiedete Waffen I",
+  "Daemonforged Weapons II": "Dämonengeschmiedete Waffen II",
+  "Daemonforged Weapons III": "Dämonengeschmiedete Waffen III",
+  "Long War Veterans": "Veteranen des Langen Krieges",
+  "Temple Muster": "Tempelaufgebot",
+  "Scavenged Armour": "Erbeutete Rüstung",
+  "The Red Creed": "Das rote Bekenntnis",
+  "Warp Storm": "Warpsturm",
+  "Warp Rift": "Warpriss",
+  "Scent of Blood": "Blutgeruch",
+  "Bloodcrushers Reinforcements": "Verstärkung: Zermalmer",
+  "Heavy Flamer": "Schwerer Flammenwerfer",
+  "Expand Chaos Temple": "Chaostempel ausbauen",
+  "Expand Machine Pit": "Maschinengrube ausbauen",
+  "Expand Daemon Pit": "Dämonengrube ausbauen",
+  "Warp Gate Capacity": "Warptor-Kapazität",
+  "Dreadclaw": "Dreadclaw",
+  "Heldrake Strike": "Höllendrachen-Angriff",
+  "Warp Sight": "Warpsicht",
+  "Dark Zeal": "Dunkler Eifer",
+  "Armour-Piercing Shells": "Panzerbrechende Geschosse",
+  "Chaos Vindicator": "Vindicator des Chaos",
+  "Infernal Breath": "Infernalischer Odem",
+  "Dreadclaw Plating": "Dreadclaw-Panzerung",
+  "Shrouding Rites": "Riten der Verhüllung",
+  "Blooded Warband": "Bluterprobte Kriegsbande",
+  "Dreadnought Hide": "Dreadnought-Haut",
+  "Chaos Predator": "Predator des Chaos",
+  "Endless Slaughter": "Endloses Gemetzel",
+  "Demolisher Cannon": "Demolisher-Geschütz",
+  "Dreadclaw Weapons": "Dreadclaw-Waffen",
+  "Tank Armour I": "Panzerplatten I",
+  "Tank Armour II": "Panzerplatten II",
+  "Dark Favour": "Dunkle Gunst",
+  "Autocannon Turret": "Maschinenkanonenturm",
+  "Relentless Advance": "Unerbittlicher Vormarsch",
+  "Daemonic Wards": "Dämonische Schutzzeichen",
+  "Dreadnought Frame I": "Dreadnought-Rahmen I",
+  "Dreadnought Frame II": "Dreadnought-Rahmen II",
+  "Scarred Hides": "Vernarbte Häute",
+  "Khorne Dreadnought": "Khorne-Dreadnought",
+  "Reserve Capacity": "Reservekapazität",
+  "Khorne Berzerkers": "Khorne-Berserker",
+  "Khorne Berzerkers (Jump Packs)": "Khorne-Berserker (Sprungmodule)",
+  "Sacrificial Circle": "Opferkreis",
+  "Plasma Generator": "Plasmagenerator",
+  "Daemonic Roar": "Dämonisches Gebrüll",
+  "Dark Chirurgery": "Dunkle Chirurgie",
+  "Swift Conquest I": "Schnelle Eroberung I",
+  "Swift Conquest II": "Schnelle Eroberung II",
+  "Plasma Siphon I": "Plasmasiphon I",
+  "Plasma Siphon II": "Plasmasiphon II",
+  "Plasma Siphon III": "Plasmasiphon III",
+  "Swift Reserves": "Schnelle Reserven",
+  "Chaos Land Raider": "Land Raider des Chaos",
+  "Listening Post": "Horchposten",
+  "World Eaters Legionaries": "Legionäre der World Eaters",
+  "Warp Gate": "Warptor",
+  "Possessed": "Besessener",
+  "Autocannon Havocs": "Havocs (Maschinenkanonen)",
+  "Red Butchers": "Rote Schlächter",
+  "Chaos Temple": "Chaostempel",
+  "Machine Pit": "Maschinengrube",
+  "Daemon Pit": "Dämonengrube",
+  "Heavy Bolter Turret": "Schwerer-Bolter-Turm",
+  "Hellfire Tower": "Höllenfeuerturm",
+  "Daemonic Charge": "Dämonischer Ansturm",
+  "Jakhals": "Jakhals",
+  "Burners": "Brenner",
+  "Bloodcrushers": "Zermalmer",
+  "Blood Slaughterer": "Blutschlächter",
+  "Power Node": "Energieknoten",
+  "Aspiring Champions": "Aufstrebende Champions",
+  "Havocs": "Havocs",
+  "Desecrated Stronghold": "Entweihte Festung",
+  "Alpha Legion": "Alpha Legion",
+  "Black Legion": "Black Legion",
+  "Death Guard": "Death Guard",
+  "Emperor's Children": "Emperor's Children",
+  "Iron Warriors": "Iron Warriors",
+  "Night Lords": "Night Lords",
+  "Thousand Sons": "Thousand Sons",
+  "Word Bearers": "Word Bearers",
+  "Belfry": "Glockenturm",
+  "Jakhal": "Jakhal",
+  "Legionary": "Legionär",
+  "Burner": "Brenner",
+  "Berzerker": "Berserker",
+  "Berzerker Champion": "Berserker-Champion",
+  "Berzerker Jump": "Berserker (Sprungmodul)",
+  "Berzerker Champion Jump": "Berserker-Champion (Sprungmodul)",
+  "Havoc": "Havoc",
+  "Autocannon": "Maschinenkanone",
+  "Juggernaut": "Moloch",
+  "Slaughterer": "Blutschlächter",
+  "Terminator Autocannon": "Terminator (Maschinenkanone)",
+  "Terminator Flamer": "Terminator (Flammenwerfer)",
+  "Terminator": "Terminator",
+  "Lord": "Lord",
+  "Prince": "Prinz",
+  "Apostle": "Apostel",
+  "Executioner": "Henker",
+  "Dreadnought Plasma": "Dreadnought (Plasma)",
+  "Dreadnought": "Dreadnought",
+  "Predator": "Predator",
+  "Vindicator": "Vindicator",
+  "Rhino": "Rhino",
+  "Land Raider": "Land Raider",
+  "Headquarters": "Hauptquartier",
+  "Temple": "Tempel",
+  "Circle": "Kreis",
+  "Warpgate": "Warptor",
+  "Listening Post 2": "Horchposten 2",
+  "Listening Post 3": "Horchposten 3",
+  "Generator": "Generator",
+  "Turret": "Turm",
+  "Turret Missile": "Turm (Raketen)",
+  "Tower": "Großer Turm"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_description": [
+   "5d7ea720",
+   "• <indent=3%>Mit Kombi-Bolter bewaffnet</indent>\n• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Niedrige Widerstandskraft</indent>"
+  ],
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "edaedb61",
+   "Dreadclaw"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "bcd91635",
+   "Entweihte Festung"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "Horchposten I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "66ac0613",
+   "• <indent=3%>Liefert Anforderung</indent>\n• <indent=3%>Unterbindet feindliche Einnahme</indent>\n• <indent=3%>Mit Schwerem Bolter bewaffnet</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "Horchposten II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "cd20a7a0",
+   "• <indent=3%>Liefert Anforderung</indent>\n• <indent=3%>Unterbindet feindliche Einnahme</indent>\n• <indent=3%>Mit Reaper-Maschinenkanone bewaffnet</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "Horchposten III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "Plasmagenerator"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "c2a73766",
+   "Chaostempel"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "c2a73766",
+   "Chaostempel"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "a5d94bb8",
+   "Maschinengrube"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "a5d94bb8",
+   "Maschinengrube"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "46a22587",
+   "Dämonengrube"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "46a22587",
+   "Dämonengrube"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "3db7f269",
+   "Warptor"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "4a801b45",
+   "Opferkreis"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "8fb88875",
+   "Höllenfeuerturm"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "8fb88875",
+   "Höllenfeuerturm"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "71216204",
+   "Schwerer-Bolter-Turm"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "71216204",
+   "Schwerer-Bolter-Turm"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "6b121a8c",
+   "Benötigt verbessertes Gebäude: Dämonengrube"
+  ],
+  "rec_spm_build_production1": [
+   "34eb9d87",
+   "Chaostempel errichten"
+  ],
+  "rec_spm_build_production2": [
+   "4ebaaf44",
+   "Maschinengrube errichten"
+  ],
+  "rec_spm_build_production3": [
+   "c3231a40",
+   "Dämonengrube errichten"
+  ],
+  "rec_spm_build_production3_plain": [
+   "181c500c",
+   "Baue dieses Gebäude, um die Elite der Kriegsbande zu produzieren."
+  ],
+  "rec_spm_build_redeployment": [
+   "a54afed4",
+   "Warptor errichten"
+  ],
+  "rec_spm_build_researchcenter": [
+   "6f6ad358",
+   "Opferkreis errichten"
+  ],
+  "rec_spm_research_production1_s1": [
+   "70b5d118",
+   "Forschung verfügbar: Chaostempel"
+  ],
+  "rec_spm_research_production1_s2": [
+   "70b5d118",
+   "Forschung verfügbar: Chaostempel"
+  ],
+  "rec_spm_research_production2_s1": [
+   "f5b72bee",
+   "Forschung verfügbar: Maschinengrube"
+  ],
+  "rec_spm_research_production2_s2": [
+   "f5b72bee",
+   "Forschung verfügbar: Maschinengrube"
+  ],
+  "rec_spm_research_production3_s1": [
+   "9c013bfc",
+   "Forschung verfügbar: Dämonengrube"
+  ],
+  "rec_spm_research_production3_s2": [
+   "9c013bfc",
+   "Forschung verfügbar: Dämonengrube"
+  ],
+  "rec_spm_research_researchcenter": [
+   "df731498",
+   "Forschung verfügbar: Opferkreis"
+  ],
+  "rec_spm_upgrade_production1": [
+   "d8b681c4",
+   "Verbesserung verfügbar: Chaostempel"
+  ],
+  "rec_spm_upgrade_production2": [
+   "515e1932",
+   "Verbesserung verfügbar: Maschinengrube"
+  ],
+  "rec_spm_upgrade_production3": [
+   "98ae25f9",
+   "Verbesserung verfügbar: Dämonengrube"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "c9962853",
+   "Erhöht den von Einheiten aus Dämonengruben verursachten Schaden."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "2888ff7c",
+   "Erhöht den von Zermalmern verursachten Nahkampfschaden."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "d6bcd1f7",
+   "Verringert die Produktionszeit und die Reserve-Produktionszeit für Rote Schlächter erheblich."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "5d594d36",
+   "Erhöht den EP-Gewinn für Einheiten aus Dämonengruben."
+  ],
+  "res_spm_production3_xp_buff_1_name": [
+   "2adf8e70",
+   "Helden der Kriegsbande"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "422e7687",
+   "Verringert die Produktionszeit für Einheiten aus dem Chaostempel."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "b41fc097",
+   "Erhöht die maximale Kapazität von Warptoren."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "5dd5c0c7",
+   "Verringert die Aufstellungszeit für Einheiten aus der Reserve und dem Warptor.\n\nEntfernt die zusätzliche Aufstellungszeit für Gebäude außerhalb der Reichweite einer Entweihten Festung."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "78a5f235",
+   "Erhöht die Rüstung der folgenden Einheiten:\n• <indent=3%>Jakhals</indent>\n• <indent=3%>Legionäre der World Eaters</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "623d1fd9",
+   "Erhöht den Rettungswurf der folgenden Einheiten:\n• <indent=3%>Khorne-Dreadnought</indent>\n• <indent=3%>Predator des Chaos und Vindicator des Chaos</indent>\n• <indent=3%>Land Raider des Chaos</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "9d1d2f85",
+   "Erhöht die maximalen LP der folgenden Einheiten:\n• <indent=3%>Jakhals</indent>\n• <indent=3%>Havocs (Maschinenkanonen)</indent>\n• <indent=3%>Blutschlächter</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "Erhöht die maximalen LP für Horchposten und Fahrzeuge."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "099427d0",
+   "Alle Einheiten aus Chaostempel und Dämonengruben beginnen mit Veteranenrang 1.\n\nGilt nicht für:\n• <indent=3%>Khorne-Dreadnought</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "322f4a5c",
+   "Alle Einheiten aus Maschinengruben beginnen mit Veteranenrang 1."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "2ba49e3e",
+   "Erhöht die maximalen LP der folgenden Einheiten:\n• <indent=3%>Blutschlächter</indent>\n• <indent=3%>Khorne-Dreadnought</indent>"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "d6b3172d",
+   "Champion: Überladenes Plasma"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "d6b3172d",
+   "Champion: Überladenes Plasma"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "62970d06",
+   "Fordere den Schädel"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "a8101391",
+   "Fragmentwerfer"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "125491cd",
+   "Plasmazerstörer-Überladung"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "6161764d",
+   "Erhöht den Zugewinn an Blutzehnt."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "f5fcba3e",
+   "Jakhals-Voxanlage"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "d6b3172d",
+   "Champion: Überladenes Plasma"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "a8101391",
+   "Fragmentwerfer"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "ea416185",
+   "Erhöht den verursachten Schaden und verringert den erlittenen Schaden aller Einheiten der World Eaters."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "6e37e5a2",
+   "Erhöht den Zugewinn an Blutzehnt und den gesamten verursachten Schaden aller Einheiten."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "c05d86a4",
+   "Warpfeuerpistole: Überladen"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "c05d86a4",
+   "Warpfeuerpistole: Überladen"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "cb6716d5",
+   "Todesschuss"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "a8101391",
+   "Fragmentwerfer"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "125491cd",
+   "Plasmazerstörer-Überladung"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "89d4189a",
+   "Ein Höllendrache bombardiert den Zielort und fügt allem in Reichweite Schaden zu."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "47761bc7",
+   "Stellt Rote Schlächter am Zielort auf."
+  ],
+  "tooltip_vet_spm_content": [
+   "f27a6271",
+   "Einheiten erhalten EP durch Kämpfe. Veteranenränge werden ab bestimmten EP-Werten erreicht.\n\nJeder Veteranenrang erhöht die maximalen LP der Einheit.\n\nEinheiten der World Eaters verursachen zudem mit jedem Veteranenrang mehr Schaden."
+  ],
+  "tooltip_vet_spm_title": [
+   "e31b05eb",
+   "Veteranenrang der World Eaters"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "e2b0d0db",
+   "Khorne-Berserker"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "e2b0d0db",
+   "Khorne-Berserker"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "4f142e2a",
+   "Besessener"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "1c2e766d",
+   "Blutapostel"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "dbb49735",
+   "Dämonenprinz des Khorne"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "0090ae27",
+   "Khorne-Dreadnought"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "0090ae27",
+   "Khorne-Dreadnought"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "5d7ea720",
+   "• <indent=3%>Mit Kombi-Bolter bewaffnet</indent>\n• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Niedrige Widerstandskraft</indent>"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "edaedb61",
+   "Dreadclaw"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "743cd186",
+   "Havocs (Maschinenkanonen)"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "743cd186",
+   "Havocs (Maschinenkanonen)"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "632a0879",
+   "Havocs"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "819e1bad",
+   "Predator des Chaos"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "77eca417",
+   "Vindicator des Chaos"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "d5095a46",
+   "Jakhals"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "dd8e5add",
+   "Legionäre der World Eaters"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "dd8e5add",
+   "Legionäre der World Eaters"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "e1e9dd6a",
+   "Blutschlächter"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "e1e9dd6a",
+   "Blutschlächter"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "a1812200",
+   "Zermalmer"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "b18ec98b",
+   "Schädeljäger"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "3f5a8a84",
+   "Land Raider des Chaos"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "3f5a8a84",
+   "Land Raider des Chaos"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "1abb898c",
+   "Lord des Khorne"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "1abb898c",
+   "Lord des Khorne"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "1abb898c",
+   "Lord des Khorne"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "9515b95a",
+   "Rote Schlächter"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "36f0398e",
+   "• <indent=3%>Tauscht die Bewaffnung eines Mitglieds</indent>\n• <indent=3%>Gut gegen schwer gepanzerte Einheiten</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Champion: Überladenes Plasma</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "36f0398e",
+   "• <indent=3%>Tauscht die Bewaffnung eines Mitglieds</indent>\n• <indent=3%>Gut gegen schwer gepanzerte Einheiten</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Champion: Überladenes Plasma</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "62970d06",
+   "Fordere den Schädel"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "49429ede",
+   "Verbessert die Fähigkeit <b>Fordere den Schädel</b> zu <b>Schnitterhieb</b>. Vergrößert den Wirkungsbereich."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "Fragmentwerfer"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "82d95089",
+   "• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Ignoriert Deckung und Garnisonen</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Fragmentwerfer</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "78a0ea89",
+   "• <indent=3%>Gut gegen schwer gepanzerte Einheiten</indent>\n• <indent=3%>Gut gegen Fahrzeuge</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Plasmazerstörer-Überladung</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "6161764d",
+   "Erhöht den Zugewinn an Blutzehnt."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "f5fcba3e",
+   "Jakhals-Voxanlage"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "36f0398e",
+   "• <indent=3%>Tauscht die Bewaffnung eines Mitglieds</indent>\n• <indent=3%>Gut gegen schwer gepanzerte Einheiten</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Champion: Überladenes Plasma</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "Fragmentwerfer"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "Horchposten I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "Horchposten II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "Horchposten III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "6e37e5a2",
+   "Erhöht den Zugewinn an Blutzehnt und den gesamten verursachten Schaden aller Einheiten."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "ae4620df",
+   "• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Große Reichweite</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Todesschuss</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "d941d583",
+   "• <indent=3%>Gut gegen Fahrzeuge</indent>\n• <indent=3%>Erhöht die Bewegungsgeschwindigkeit</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Warpfeuerpistole: Überladen</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "Plasmagenerator"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "Plasmagenerator"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "Plasmagenerator"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "c9865ead",
+   "Schaltet Havocs (Maschinenkanonen), Blutschlächter und weitere Forschung frei."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "f5b8f203",
+   "Schaltet Predators des Chaos, Land Raiders des Chaos und weitere Forschung frei."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "6743810a",
+   "Schaltet Rote Schlächter, Khorne-Dreadnoughts und weitere Forschung frei."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "Fragmentwerfer"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "196c0adc",
+   "• <indent=3%>Gut gegen gepanzerte Einheiten</indent>\n• <indent=3%>Verursacht Flächenschaden</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Plasmazerstörer-Überladung</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "125491cd",
+   "Plasmazerstörer-Überladung"
+  ],
+  "upg_spm_termcptuniq_weapon_default_name": [
+   "cd92bd63",
+   "Kombi-Bolter / Energieschwert"
+  ]
+ }
+}

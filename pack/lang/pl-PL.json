@@ -1,0 +1,803 @@
+{
+ "_comment": "Translation into pl-PL, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "World Eaters": "Pożeracze Światów",
+  "Angron": "Angron",
+  "The Red Angel, Daemon Primarch of Khorne.": "Czerwony Anioł, Demoniczny Primarcha Khorne'a.",
+  "Lord of Khorne": "Lord Khorne'a",
+  "Axe and fury at the head of the warband.": "Topór i furia na czele bandy.",
+  "Daemon Prince of Khorne": "Demoniczny Książę Khorne'a",
+  "Raised by slaughter.": "Wyniesiony przez rzeź.",
+  "Blood Apostle": "Krwawy Apostoł",
+  "Preaches the red creed.": "Głosi czerwone wyznanie.",
+  "Skull Hunter": "Łowca Czaszek",
+  "Takes the heads that matter.": "Ścina głowy, które się liczą.",
+  "Blood Tithe": "Krwawa Dziesięcina",
+  "Khorne cares not from whence the blood flows: every death counts, their own as well.": "Khorne nie dba o to, skąd płynie krew: liczy się każda śmierć, także ich własna.",
+  "Chaos Rhino": "Rhino Chaosu",
+  "Transport": "Transporter",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>Przewozi dwa oddziały</indent>\n• <indent=3%>Wysoka mobilność</indent>\n• <indent=3%>Lekkie uzbrojenie</indent>",
+  "Combi-Bolter": "Kombibolter",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Wysoka szybkostrzelność</indent>\n• <indent=3%>Nieskuteczność przeciwko opancerzonym celom</indent>",
+  "Flamer Infantry": "Piechota z Miotaczami Ognia",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Skuteczność na krótki dystans</indent>\n• <indent=3%>Pali całe oddziały</indent>\n• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>",
+  "The Unquenched": "Nieugaszony",
+  "Avatar": "Awatar",
+  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>Uderza w całe grupy</indent>\n• <indent=3%>Burzy budynki</indent>\n• <indent=3%>Niska prędkość, nie może się wycofać</indent>",
+  "Furnace Arena": "Arena Pieca",
+  "Sacrifice": "Ofiara",
+  "Right-click sends infantry in, for good. When full, The Unquenched comes after 30 s. If it falls before that, all is lost.": "Kliknięcie prawym przyciskiem bezpowrotnie wysyła piechotę do środka. 30 s po zapełnieniu nadchodzi Nieugaszony. Jeśli arena wcześniej padnie, wszystko przepadnie.",
+  "Furnace Roar": "Ryk Pieca",
+  "Enemies within 40 m are 30 % slower and deal 20 % less damage for 10 seconds.": "Wrogowie w promieniu 40 m są o 30% wolniejsi i zadają o 20% mniejsze obrażenia przez 10 sekund.",
+  "Furnace Heat": "Żar Pieca",
+  "Enemies close to him lose armour and take damage.": "Wrogowie w jego pobliżu tracą pancerz i odnoszą obrażenia.",
+  "Frag Grenades": "Granaty Odłamkowe",
+  "Mark for Death": "Piętno Śmierci",
+  "Redeployment Time": "Czas do ponownego rozmieszczenia",
+  "Howling Rush": "Wyjący Pęd",
+  "Moves much faster and deals more damage for a duration.": "Przez pewien czas porusza się znacznie szybciej i zadaje większe obrażenia.",
+  "Blood Price": "Cena Krwi",
+  "Deals more damage and pierces armour better for a duration. Takes more damage meanwhile.": "Przez pewien czas zadaje większe obrażenia i lepiej przebija pancerz, ale odnosi większe obrażenia.",
+  "Blood Rage": "Krwawy Szał",
+  "Deals more damage and moves faster for a duration.": "Przez pewien czas zadaje większe obrażenia i porusza się szybciej.",
+  "Warp-Knit Flesh": "Ciało Zrośnięte Osnową",
+  "Automatically restores HP for a duration when badly hurt.": "Przy ciężkich ranach przez pewien czas automatycznie odzyskuje PZ.",
+  "Suppressing Fire": "Ogień Zaporowy",
+  "Enemies in range move slower and deal less damage for a duration.": "Przez pewien czas wrogowie w zasięgu poruszają się wolniej i zadają mniejsze obrażenia.",
+  "Braced Fire": "Ogień z Podparcia",
+  "Fires faster and pierces armour better for a duration. Moves much slower meanwhile.": "Przez pewien czas strzela szybciej i lepiej przebija pancerz, ale porusza się znacznie wolniej.",
+  "Blind Rage": "Ślepa Furia",
+  "Switches to melee and deals far more damage for a duration. At first the unit fights on its own and takes no orders. It stays in melee until switched back.": "Przełącza się na walkę wręcz i przez pewien czas zadaje znacznie większe obrażenia. Na początku jednostka walczy samodzielnie i nie przyjmuje rozkazów. Walczy wręcz, dopóki nie zostanie przełączona z powrotem.",
+  "Run Them Down": "Dopaść Ich",
+  "Deals more damage to retreating enemies.": "Zadaje większe obrażenia wycofującym się wrogom.",
+  "Fire Frenzy": "Szał Ognia",
+  "Greatly increases attack speed for a duration. Takes more damage meanwhile.": "Przez pewien czas znacznie zwiększa szybkość ataku. W tym czasie jednostka odnosi większe obrażenia.",
+  "Smoke Launchers": "Wyrzutnie Dymu",
+  "Takes less damage for a duration.": "Przez pewien czas odnosi mniejsze obrażenia.",
+  "Red Angel's Rage": "Szał Czerwonego Anioła",
+  "World Eaters nearby deal more damage.": "Pobliscy Pożeracze Światów zadają większe obrażenia.",
+  "Claw Rush": "Szarża Szponów",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Zaszarżuj w stronę wybranej lokalizacji, zadając obrażenia trafionym wrogom i powalając ich.",
+  "Headlong Charge": "Szaleńcza Szarża",
+  "Charge towards target location, damaging and knocking down enemies hit. Detaches unit first.": "Zaszarżuj w stronę wybranej lokalizacji, zadając obrażenia trafionym wrogom i powalając ich. Najpierw odłącza jednostkę.",
+  "Claim the Skull": "Zdobycie Czaszki",
+  "Kill a member of target enemy unit and restore HP. Deals damage to Commanders and machines instead.": "Zabij członka wybranej wrogiej jednostki i odzyskaj PZ. Dowódcy i maszyny zamiast tego odnoszą obrażenia.",
+  "Reaping Blow": "Żniwny Cios",
+  "Strike the ground around the Commander, dealing area damage and knocking down enemies.": "Uderz w ziemię wokół Dowódcy, zadając obrażenia obszarowe i powalając wrogów.",
+  "Swaps the <b>Claim the Skull</b> ability for <b>Reaping Blow</b>. Deals area damage and knocks down enemies.": "Zamienia zdolność <b>Zdobycie Czaszki</b> na <b>Żniwny Cios</b>. Zadaje obrażenia obszarowe i powala wrogów.",
+  "Descent of Wrath": "Zstąpienie Gniewu",
+  "Dive onto target location, ignoring obstacles and dealing area damage on landing. Detaches unit first.": "Zanurkuj na wybraną lokalizację, ignorując przeszkody i zadając obrażenia obszarowe przy lądowaniu. Najpierw odłącza jednostkę.",
+  "Boiling Blood": "Wrząca Krew",
+  "Enemies in range take more damage for a duration.": "Przez pewien czas wrogowie w zasięgu odnoszą większe obrażenia.",
+  "Increases damage dealt by units in range for a duration.": "Przez pewien czas zwiększa obrażenia zadawane przez jednostki w zasięgu.",
+  "Increases attack speed and reduces ability cooldowns for the Commander.": "Zwiększa szybkość ataku i skraca czasy odnowienia zdolności Dowódcy.",
+  "Bound Daemon": "Spętany Demon",
+  "Praise the Blood God": "Chwała Bogu Krwi",
+  "Increases damage dealt by the Commander.": "Zwiększa obrażenia zadawane przez Dowódcę.",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Plasma Cannon: Overcharge</b></indent>": "• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n• <indent=3%>Dobra skuteczność przeciwko pojazdom</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Działo Plazmowe: Przeciążenie</b></indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Rushes into battle</indent>": "• <indent=3%>Skuteczność na dystans</indent>\n• <indent=3%>Wysoka mobilność</indent>\n• <indent=3%>Pędzi w bój</indent>",
+  "Fire Support Infantry": "Piechota Wsparcia Ogniowego",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Skuteczność na długi dystans</indent>\n• <indent=3%>Spowalnia i osłabia wrogów</indent>\n• <indent=3%>Nie może strzelać w ruchu</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>Wyjątkowa skuteczność w walce wręcz</indent>\n• <indent=3%>Dobra skuteczność przeciwko wszystkim celom</indent>\n• <indent=3%>Leczy się przy ciężkich ranach</indent>",
+  "Daemon Cavalry": "Demoniczna Kawaleria",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Bardzo wysoka mobilność</indent>\n• <indent=3%>Zabójcza skuteczność przeciwko uciekającym wrogom</indent>",
+  "Anti-Infantry Daemon Engine": "Przeciwpiechotna Machina Demonów",
+  "All-Purpose Daemon Engine": "Uniwersalna Machina Demonów",
+  "• <indent=3%>Winged slaughterer</indent>\n• <indent=3%>Excels in melee</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>Skrzydlaty rzeźnik</indent>\n• <indent=3%>Wyjątkowa skuteczność w walce wręcz</indent>\n• <indent=3%>Nurkuje na wroga</indent>",
+  "Frag Launcher": "Wyrzutnia Odłamkowa",
+  "Butcher Muster": "Zaciąg Oprawców",
+  "Plasma Cannon: Overcharge": "Działo Plazmowe: Przeciążenie",
+  "Skull Tally": "Rachunek Czaszek",
+  "Skull Champion: Overcharged Plasma": "Czempion: Przeciążona Plazma",
+  "Champion's Warband": "Banda Czempiona",
+  "Champion: Overcharged Plasma": "Czempion: Przeciążona Plazma",
+  "Plasma Destroyer Overcharge": "Przeciążenie Niszczyciela Plazmowego",
+  "Havoc Launcher": "Wyrzutnia Spustoszenia",
+  "Coven: Warp Wards": "Sabat: Osłony Osnowy",
+  "Warband: Shrouded": "Banda: Całun",
+  "Retinue: Hardened": "Świta: Zahartowanie",
+  "Lord's Retinue": "Świta Lorda",
+  "Killing Shot": "Zabójczy Strzał",
+  "Skull Mine": "Mina Czaszkowa",
+  "Rapid-Fire Bolt Pistol": "Szybkostrzelny Pistolet Boltowy",
+  "Skull Champion: Chainsword and Plasma Pistol": "Czempion: Miecz Łańcuchowy/Pistolet Plazmowy",
+  "Champion: Rapid-Fire Autocannon": "Czempion: Szybkostrzelne Działo Automatyczne",
+  "Killing Shot: Honed": "Zabójczy Strzał: Wyostrzenie",
+  "Warpfire Pistol: Overcharge": "Pistolet Ognia Osnowy: Przeciążenie",
+  "Daemon Axe": "Demoniczny Topór",
+  "Blood-Mad Escort": "Eskorta Oszalała od Krwi",
+  "Litany of Defiance": "Litania Oporu",
+  "Aura of Dread": "Aura Lęku",
+  "Apostle's Congregation": "Kongregacja Apostoła",
+  "Marksman Bolters": "Boltery Strzelców Wyborowych",
+  "Champion's Bolt Pistol": "Pistolet Boltowy Czempiona",
+  "Hatred of Sorcery": "Nienawiść do Magii",
+  "Blood Stimms": "Krwawe Stymulanty",
+  "Cursed Chainsword": "Przeklęty Miecz Łańcuchowy",
+  "Warpfire Pistol": "Pistolet Ognia Osnowy",
+  "Warp-Forged Plate": "Zbroja Wykuta w Osnowie",
+  "Headhunter Bolt Pistol": "Pistolet Boltowy Łowcy Głów",
+  "Litany of Endurance": "Litania Wytrwałości",
+  "Dark Sermon": "Mroczne Kazanie",
+  "Mark of Chaos": "Znak Chaosu",
+  "Skull Champion: Power Maul and Plasma Pistol": "Czempion: Buława Wspomagana/Pistolet Plazmowy",
+  "Skull Champion: Power Sword and Plasma Pistol": "Czempion: Miecz Wspomagany/Pistolet Plazmowy",
+  "Call to Slaughter": "Wezwanie do Rzezi",
+  "Brass Axe": "Mosiężny Topór",
+  "Warpflame": "Płomień Osnowy",
+  "Stench of Slaughter": "Odór Rzezi",
+  "Skull Champion: Power Sword and Hand Flamer": "Czempion: Miecz Wspomagany/Ręczny Miotacz Ognia",
+  "Rapid-Fire Bolters": "Szybkostrzelne Boltery",
+  "Reaper Autocannon": "Działo Automatyczne Żniwiarz",
+  "Plasma Cannon": "Działo Plazmowe",
+  "Twin Lascannon": "Podwójne Działo Laserowe",
+  "Litany of Wrath": "Litania Gniewu",
+  "Executioner's Axe": "Topór Kata",
+  "Blade Mastery": "Mistrzostwo Ostrza",
+  "Collar of Brass": "Obroża z Mosiądzu",
+  "Berserk Fury": "Furia Berserkera",
+  "Skin of Brass": "Skóra z Mosiądzu",
+  "Litany of Slaughter": "Litania Rzezi",
+  "Champion: Power Maul and Plasma Pistol": "Czempion: Buława Wspomagana/Pistolet Plazmowy",
+  "Skull Champion: Power Maul and Bolt Pistol": "Czempion: Buława Wspomagana/Pistolet Boltowy",
+  "Skull Champion: Power Sword and Bolt Pistol": "Czempion: Miecz Wspomagany/Pistolet Boltowy",
+  "Missile Launcher": "Wyrzutnia Rakiet",
+  "Warp-Hardened Armour": "Pancerz Zahartowany w Osnowie",
+  "Jump Pack Assault": "Szturm z Plecakiem Odrzutowym",
+  "Champion: Power Sword and Hand Flamer": "Czempion: Miecz Wspomagany/Ręczny Miotacz Ognia",
+  "Flamers": "Miotacze Ognia",
+  "Hellfire Lance": "Lanca Ognia Piekielnego",
+  "Plasma Destroyer": "Niszczyciel Plazmowy",
+  "Hellfire Flamers": "Miotacze Ognia Piekielnego",
+  "Bloodied Fervour": "Skrwawiony Zapał",
+  "Reinforced Turrets I": "Wzmocnione Wieże I",
+  "Reinforced Turrets II": "Wzmocnione Wieże II",
+  "Listening Post Plating I": "Opancerzenie Posterunków Nasłuchowych I",
+  "Listening Post Plating II": "Opancerzenie Posterunków Nasłuchowych II",
+  "Listening Post Plating III": "Opancerzenie Posterunków Nasłuchowych III",
+  "Blooded Engines": "Machiny Zaprawione w Boju",
+  "Autocannon Havocs Reinforcements": "Wsparcie Spustoszycieli z Działami Automatycznymi",
+  "Butchers Unleashed": "Oprawcy Spuszczeni z Uwięzi",
+  "Grenade Launchers": "Granatniki",
+  "Jump Packs": "Plecak Odrzutowy",
+  "Hexfire Guns": "Karabiny Ognia Klątwy",
+  "Fortify Listening Post": "Ufortyfikuj Posterunek Nasłuchowy",
+  "Fortify Listening Post II": "Ufortyfikuj Posterunek Nasłuchowy II",
+  "Doombolt: Daze": "Pocisk Zagłady: Oszołomienie",
+  "Hardened Structures": "Utwardzone Konstrukcje",
+  "Unholy Vigour I": "Bezbożny Wigor I",
+  "Unholy Vigour II": "Bezbożny Wigor II",
+  "Unholy Vigour III": "Bezbożny Wigor III",
+  "Brazen Hooves": "Spiżowe Kopyta",
+  "Curse of Chaos": "Klątwa Chaosu",
+  "Shroud of Shadow": "Całun Cienia",
+  "Daemonforged Weapons I": "Broń Wykuta przez Demony I",
+  "Daemonforged Weapons II": "Broń Wykuta przez Demony II",
+  "Daemonforged Weapons III": "Broń Wykuta przez Demony III",
+  "Long War Veterans": "Weterani Długiej Wojny",
+  "Temple Muster": "Zaciąg Świątynny",
+  "Scavenged Armour": "Łupiony Pancerz",
+  "The Red Creed": "Czerwone Wyznanie",
+  "Warp Storm": "Burza Osnowy",
+  "Warp Rift": "Szczelina Osnowy",
+  "Scent of Blood": "Woń Krwi",
+  "Bloodcrushers Reinforcements": "Wsparcie Krwawych Miażdżycieli",
+  "Heavy Flamer": "Ciężki Miotacz Ognia",
+  "Expand Chaos Temple": "Rozbudowa Świątyni Chaosu",
+  "Expand Machine Pit": "Rozbudowa Jamy Maszyn",
+  "Expand Daemon Pit": "Rozbudowa Jamy Demonów",
+  "Warp Gate Capacity": "Pojemność Wrót Osnowy",
+  "Dreadclaw": "Szpon Grozy",
+  "Heldrake Strike": "Nalot Piekielnego Smoka",
+  "Warp Sight": "Wzrok Osnowy",
+  "Dark Zeal": "Mroczna Gorliwość",
+  "Armour-Piercing Shells": "Pociski Przeciwpancerne",
+  "Chaos Vindicator": "Vindicator Chaosu",
+  "Infernal Breath": "Infernalny Dech",
+  "Dreadclaw Plating": "Opancerzenie Szponu Grozy",
+  "Shrouding Rites": "Obrzędy Całunu",
+  "Blooded Warband": "Banda Zaprawiona w Boju",
+  "Dreadnought Hide": "Skóra Drednota",
+  "Chaos Predator": "Predator Chaosu",
+  "Endless Slaughter": "Niekończąca się Rzeź",
+  "Demolisher Cannon": "Działo Burzące",
+  "Dreadclaw Weapons": "Uzbrojenie Szponu Grozy",
+  "Tank Armour I": "Pancerz Czołgów I",
+  "Tank Armour II": "Pancerz Czołgów II",
+  "Dark Favour": "Mroczna Łaska",
+  "Autocannon Turret": "Wieża z Działem Automatycznym",
+  "Relentless Advance": "Nieustępliwe Natarcie",
+  "Daemonic Wards": "Demoniczne Osłony",
+  "Dreadnought Frame I": "Szkielet Drednota I",
+  "Dreadnought Frame II": "Szkielet Drednota II",
+  "Scarred Hides": "Pokryte Bliznami Skóry",
+  "Khorne Dreadnought": "Drednot Khorne'a",
+  "Reserve Capacity": "Pojemność Rezerw",
+  "Khorne Berzerkers": "Berserkerzy Khorne'a",
+  "Khorne Berzerkers (Jump Packs)": "Berserkerzy Khorne'a (Plecaki Odrzutowe)",
+  "Sacrificial Circle": "Krąg Ofiarny",
+  "Plasma Generator": "Generator Plazmy",
+  "Daemonic Roar": "Demoniczny Ryk",
+  "Dark Chirurgery": "Mroczna Chirurgia",
+  "Swift Conquest I": "Szybki Podbój I",
+  "Swift Conquest II": "Szybki Podbój II",
+  "Plasma Siphon I": "Syfon Plazmy I",
+  "Plasma Siphon II": "Syfon Plazmy II",
+  "Plasma Siphon III": "Syfon Plazmy III",
+  "Swift Reserves": "Szybkie Rezerwy",
+  "Chaos Land Raider": "Land Raider Chaosu",
+  "Listening Post": "Posterunek Nasłuchowy",
+  "World Eaters Legionaries": "Legioniści Pożeraczy Światów",
+  "Warp Gate": "Wrota Osnowy",
+  "Possessed": "Opętany",
+  "Autocannon Havocs": "Spustoszyciele z Działami Automatycznymi",
+  "Red Butchers": "Czerwoni Oprawcy",
+  "Chaos Temple": "Świątynia Chaosu",
+  "Machine Pit": "Jama Maszyn",
+  "Daemon Pit": "Jama Demonów",
+  "Heavy Bolter Turret": "Wieża z Ciężkim Bolterem",
+  "Hellfire Tower": "Baszta Ognia Piekielnego",
+  "Daemonic Charge": "Demoniczna Szarża",
+  "Jakhals": "Jakhale",
+  "Burners": "Podpalacze",
+  "Bloodcrushers": "Krwawi Miażdżyciele",
+  "Blood Slaughterer": "Krwawy Rzeźnik",
+  "Power Node": "Węzeł Energetyczny",
+  "Aspiring Champions": "Aspirujący Czempioni",
+  "Havocs": "Spustoszyciele",
+  "Desecrated Stronghold": "Zbezczeszczona Twierdza",
+  "Alpha Legion": "Legion Alfa",
+  "Black Legion": "Czarny Legion",
+  "Death Guard": "Gwardia Śmierci",
+  "Emperor's Children": "Dzieci Imperatora",
+  "Iron Warriors": "Żelaźni Wojownicy",
+  "Night Lords": "Władcy Nocy",
+  "Thousand Sons": "Tysiąc Synów",
+  "Word Bearers": "Niosący Słowo",
+  "Belfry": "Dzwonnica",
+  "Jakhal": "Jakhal",
+  "Legionary": "Legionista",
+  "Burner": "Podpalacz",
+  "Berzerker": "Berserker",
+  "Berzerker Champion": "Czempion Berserkerów",
+  "Berzerker Jump": "Berserker z Plecakiem Odrzutowym",
+  "Berzerker Champion Jump": "Czempion Berserkerów z Plecakiem Odrzutowym",
+  "Havoc": "Spustoszyciel",
+  "Autocannon": "Działo Automatyczne",
+  "Juggernaut": "Juggernaut",
+  "Slaughterer": "Rzeźnik",
+  "Terminator Autocannon": "Terminator z Działem Automatycznym",
+  "Terminator Flamer": "Terminator z Miotaczem Ognia",
+  "Terminator": "Terminator",
+  "Lord": "Lord",
+  "Prince": "Książę",
+  "Apostle": "Apostoł",
+  "Executioner": "Kat",
+  "Dreadnought Plasma": "Drednot z Bronią Plazmową",
+  "Dreadnought": "Drednot",
+  "Predator": "Predator",
+  "Vindicator": "Vindicator",
+  "Rhino": "Rhino",
+  "Land Raider": "Land Raider",
+  "Headquarters": "Kwatera Główna",
+  "Temple": "Świątynia",
+  "Circle": "Krąg",
+  "Warpgate": "Wrota Osnowy",
+  "Listening Post 2": "Posterunek Nasłuchowy 2",
+  "Listening Post 3": "Posterunek Nasłuchowy 3",
+  "Generator": "Generator",
+  "Turret": "Wieża",
+  "Turret Missile": "Wieża Rakietowa",
+  "Tower": "Baszta"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_description": [
+   "5d7ea720",
+   "• <indent=3%>Ma Kombibolter</indent>\n• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Niska wytrzymałość</indent>"
+  ],
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "edaedb61",
+   "Szpon Grozy"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "bcd91635",
+   "Zbezczeszczona Twierdza"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "Posterunek Nasłuchowy I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "66ac0613",
+   "• <indent=3%>Zapewnia rekwizycję</indent>\n• <indent=3%>Zapobiega przejęciu przez wroga</indent>\n• <indent=3%>Ma Ciężki Bolter</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "Posterunek Nasłuchowy II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "cd20a7a0",
+   "• <indent=3%>Zapewnia rekwizycję</indent>\n• <indent=3%>Zapobiega przejęciu przez wroga</indent>\n• <indent=3%>Ma Działo Automatyczne Żniwiarz</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "Posterunek Nasłuchowy III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "Generator Plazmy"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "c2a73766",
+   "Świątynia Chaosu"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "c2a73766",
+   "Świątynia Chaosu"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "a5d94bb8",
+   "Jama Maszyn"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "a5d94bb8",
+   "Jama Maszyn"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "46a22587",
+   "Jama Demonów"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "46a22587",
+   "Jama Demonów"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "3db7f269",
+   "Wrota Osnowy"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "4a801b45",
+   "Krąg Ofiarny"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "8fb88875",
+   "Baszta Ognia Piekielnego"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "8fb88875",
+   "Baszta Ognia Piekielnego"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "71216204",
+   "Wieża z Ciężkim Bolterem"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "71216204",
+   "Wieża z Ciężkim Bolterem"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "6b121a8c",
+   "Wymaga ulepszonej konstrukcji: Jama Demonów"
+  ],
+  "rec_spm_build_production1": [
+   "34eb9d87",
+   "Zbuduj Świątynię Chaosu"
+  ],
+  "rec_spm_build_production2": [
+   "4ebaaf44",
+   "Zbuduj Jamę Maszyn"
+  ],
+  "rec_spm_build_production3": [
+   "c3231a40",
+   "Zbuduj Jamę Demonów"
+  ],
+  "rec_spm_build_production3_plain": [
+   "181c500c",
+   "Zbuduj, aby produkować elitę bandy"
+  ],
+  "rec_spm_build_redeployment": [
+   "a54afed4",
+   "Zbuduj Wrota Osnowy"
+  ],
+  "rec_spm_build_researchcenter": [
+   "6f6ad358",
+   "Zbuduj Krąg Ofiarny"
+  ],
+  "rec_spm_research_production1_s1": [
+   "70b5d118",
+   "Dostępne badania: Świątynia Chaosu"
+  ],
+  "rec_spm_research_production1_s2": [
+   "70b5d118",
+   "Dostępne badania: Świątynia Chaosu"
+  ],
+  "rec_spm_research_production2_s1": [
+   "f5b72bee",
+   "Dostępne badania: Jama Maszyn"
+  ],
+  "rec_spm_research_production2_s2": [
+   "f5b72bee",
+   "Dostępne badania: Jama Maszyn"
+  ],
+  "rec_spm_research_production3_s1": [
+   "9c013bfc",
+   "Dostępne badania: Jama Demonów"
+  ],
+  "rec_spm_research_production3_s2": [
+   "9c013bfc",
+   "Dostępne badania: Jama Demonów"
+  ],
+  "rec_spm_research_researchcenter": [
+   "df731498",
+   "Dostępne badania: Krąg Ofiarny"
+  ],
+  "rec_spm_upgrade_production1": [
+   "d8b681c4",
+   "Dostępne ulepszenie: Świątynia Chaosu"
+  ],
+  "rec_spm_upgrade_production2": [
+   "515e1932",
+   "Dostępne ulepszenie: Jama Maszyn"
+  ],
+  "rec_spm_upgrade_production3": [
+   "98ae25f9",
+   "Dostępne ulepszenie: Jama Demonów"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "c9962853",
+   "Zwiększa obrażenia zadawane przez jednostki z Jam Demonów."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "2888ff7c",
+   "Zwiększa obrażenia w walce wręcz zadawane przez Krwawych Miażdżycieli."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "d6bcd1f7",
+   "Znacznie skraca czas produkcji Czerwonych Oprawców, także w rezerwach."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "5d594d36",
+   "Zwiększa liczbę PD zdobywanych przez jednostki z Jam Demonów."
+  ],
+  "res_spm_production3_xp_buff_1_name": [
+   "2adf8e70",
+   "Bohaterowie Bandy"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "422e7687",
+   "Skraca czas produkcji jednostek ze Świątyni Chaosu."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "b41fc097",
+   "Zwiększa maksymalną pojemność Wrót Osnowy."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "5dd5c0c7",
+   "Skraca czas rozmieszczania jednostek z rezerw i Wrót Osnowy.\n\nUsuwa dodatkowy czas rozmieszczania konstrukcji poza zasięgiem Zbezczeszczonej Twierdzy."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "78a5f235",
+   "Zwiększa pancerz następujących jednostek:\n• <indent=3%>Jakhale</indent>\n• <indent=3%>Legioniści Pożeraczy Światów</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "623d1fd9",
+   "Zwiększa prawdopodobieństwo rzutu obronnego na niezniszczalność następujących jednostek:\n• <indent=3%>Drednot Khorne'a</indent>\n• <indent=3%>Predator Chaosu i Vindicator Chaosu</indent>\n• <indent=3%>Land Raider Chaosu</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "9d1d2f85",
+   "Zwiększa maksymalną liczbę PZ następujących jednostek:\n• <indent=3%>Jakhale</indent>\n• <indent=3%>Spustoszyciele z Działami Automatycznymi</indent>\n• <indent=3%>Krwawy Rzeźnik</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "Zwiększa maksymalną liczbę PZ Posterunków Nasłuchowych i pojazdów."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "099427d0",
+   "Wszystkie jednostki ze Świątyni Chaosu i Jam Demonów zaczynają z biegłością bojową na poziomie 1.\n\nNie dotyczy następujących konstrukcji:\n• <indent=3%>Drednot Khorne'a</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "322f4a5c",
+   "Wszystkie jednostki z Jam Maszyn zaczynają z biegłością bojową na poziomie 1."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "2ba49e3e",
+   "Zwiększa maksymalną liczbę PZ następujących jednostek:\n• <indent=3%>Krwawy Rzeźnik</indent>\n• <indent=3%>Drednot Khorne'a</indent>"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "d6b3172d",
+   "Czempion: Przeciążona Plazma"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "d6b3172d",
+   "Czempion: Przeciążona Plazma"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "62970d06",
+   "Zdobycie Czaszki"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "a8101391",
+   "Wyrzutnia Odłamkowa"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "125491cd",
+   "Przeciążenie Niszczyciela Plazmowego"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "6161764d",
+   "Zwiększa ilość zdobywanej krwawej dziesięciny."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "f5fcba3e",
+   "Macierz Komunikacyjna Jakhali"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "d6b3172d",
+   "Czempion: Przeciążona Plazma"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "a8101391",
+   "Wyrzutnia Odłamkowa"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "ea416185",
+   "Zwiększa obrażenia zadawane przez wszystkie jednostki Pożeraczy Światów i zmniejsza odnoszone przez nie obrażenia."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "6e37e5a2",
+   "Zwiększa ilość zdobywanej krwawej dziesięciny i wszystkie obrażenia zadawane przez wszystkie jednostki."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "c05d86a4",
+   "Pistolet Ognia Osnowy: Przeciążenie"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "c05d86a4",
+   "Pistolet Ognia Osnowy: Przeciążenie"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "cb6716d5",
+   "Zabójczy Strzał"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "a8101391",
+   "Wyrzutnia Odłamkowa"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "125491cd",
+   "Przeciążenie Niszczyciela Plazmowego"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "89d4189a",
+   "Piekielny Smok bombarduje wybraną lokalizację, zadając obrażenia wszystkim obiektom w zasięgu."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "47761bc7",
+   "Rozmieść Czerwonych Oprawców w wybranej lokalizacji."
+  ],
+  "tooltip_vet_spm_content": [
+   "f27a6271",
+   "Jednostki zdobywają PD w walce. Biegłość bojową uzyskują po przekroczeniu określonych progów PD.\n\nKażdy poziom biegłości bojowej zwiększa maksymalną liczbę PZ jednostki.\n\nKażdy poziom biegłości bojowej zwiększa także obrażenia zadawane przez jednostki Pożeraczy Światów."
+  ],
+  "tooltip_vet_spm_title": [
+   "e31b05eb",
+   "Biegłość bojowa Pożeraczy Światów"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "e2b0d0db",
+   "Berserkerzy Khorne'a"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "e2b0d0db",
+   "Berserkerzy Khorne'a"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "4f142e2a",
+   "Opętany"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "1c2e766d",
+   "Krwawy Apostoł"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "dbb49735",
+   "Demoniczny Książę Khorne'a"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "0090ae27",
+   "Drednot Khorne'a"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "0090ae27",
+   "Drednot Khorne'a"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "5d7ea720",
+   "• <indent=3%>Ma Kombibolter</indent>\n• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Niska wytrzymałość</indent>"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "edaedb61",
+   "Szpon Grozy"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "743cd186",
+   "Spustoszyciele z Działami Automatycznymi"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "743cd186",
+   "Spustoszyciele z Działami Automatycznymi"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "632a0879",
+   "Spustoszyciele"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "819e1bad",
+   "Predator Chaosu"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "77eca417",
+   "Vindicator Chaosu"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "d5095a46",
+   "Jakhale"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "dd8e5add",
+   "Legioniści Pożeraczy Światów"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "dd8e5add",
+   "Legioniści Pożeraczy Światów"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "e1e9dd6a",
+   "Krwawy Rzeźnik"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "e1e9dd6a",
+   "Krwawy Rzeźnik"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "a1812200",
+   "Krwawi Miażdżyciele"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "b18ec98b",
+   "Łowca Czaszek"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "3f5a8a84",
+   "Land Raider Chaosu"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "3f5a8a84",
+   "Land Raider Chaosu"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "1abb898c",
+   "Lord Khorne'a"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "1abb898c",
+   "Lord Khorne'a"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "1abb898c",
+   "Lord Khorne'a"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "9515b95a",
+   "Czerwoni Oprawcy"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "36f0398e",
+   "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Czempion: Przeciążona Plazma</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "36f0398e",
+   "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Czempion: Przeciążona Plazma</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "62970d06",
+   "Zdobycie Czaszki"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "49429ede",
+   "Ulepsza zdolność <b>Zdobycie Czaszki</b> do wersji <b>Żniwny Cios</b>. Zwiększa obszar działania."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "Wyrzutnia Odłamkowa"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "82d95089",
+   "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Ignoruje osłony i garnizony</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Wyrzutnia Odłamkowa</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "78a0ea89",
+   "• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n• <indent=3%>Dobra skuteczność przeciwko pojazdom</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążenie Niszczyciela Plazmowego</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "6161764d",
+   "Zwiększa ilość zdobywanej krwawej dziesięciny."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "f5fcba3e",
+   "Macierz Komunikacyjna Jakhali"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "36f0398e",
+   "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Czempion: Przeciążona Plazma</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "Wyrzutnia Odłamkowa"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "Posterunek Nasłuchowy I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "Posterunek Nasłuchowy II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "Posterunek Nasłuchowy III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "6e37e5a2",
+   "Zwiększa ilość zdobywanej krwawej dziesięciny i wszystkie obrażenia zadawane przez wszystkie jednostki."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "ae4620df",
+   "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Daleki zasięg</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Zabójczy Strzał</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "d941d583",
+   "• <indent=3%>Dobra skuteczność przeciwko pojazdom</indent>\n• <indent=3%>Zwiększa prędkość ruchu</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Pistolet Ognia Osnowy: Przeciążenie</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "Generator Plazmy"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "Generator Plazmy"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "Generator Plazmy"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "c9865ead",
+   "Odblokowuje Spustoszycieli z Działami Automatycznymi, Krwawych Rzeźników i dodatkowe badania."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "f5b8f203",
+   "Odblokowuje Predatory Chaosu, Land Raidery Chaosu i dodatkowe badania."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "6743810a",
+   "Odblokowuje Czerwonych Oprawców, Drednoty Khorne'a i dodatkowe badania."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "Wyrzutnia Odłamkowa"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "196c0adc",
+   "• <indent=3%>Dobra skuteczność przeciwko opancerzonym celom</indent>\n• <indent=3%>Zadaje obrażenia obszarowe</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążenie Niszczyciela Plazmowego</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "125491cd",
+   "Przeciążenie Niszczyciela Plazmowego"
+  ],
+  "upg_spm_termcptuniq_weapon_default_name": [
+   "cd92bd63",
+   "Kombibolter/Miecz Wspomagany"
+  ]
+ }
+}

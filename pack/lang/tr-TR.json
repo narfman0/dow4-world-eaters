@@ -1,0 +1,803 @@
+{
+ "_comment": "Translation into tr-TR, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "World Eaters": "Dünya Yiyenler",
+  "Angron": "Angron",
+  "The Red Angel, Daemon Primarch of Khorne.": "Kızıl Melek, Khorne'un İblis Primarkı.",
+  "Lord of Khorne": "Khorne Lordu",
+  "Axe and fury at the head of the warband.": "Savaş çetesinin başında balta ve öfke.",
+  "Daemon Prince of Khorne": "Khorne İblis Prensi",
+  "Raised by slaughter.": "Katliamla yüceltildi.",
+  "Blood Apostle": "Kan Havarisi",
+  "Preaches the red creed.": "Kızıl amentüyü vazeder.",
+  "Skull Hunter": "Kafatası Avcısı",
+  "Takes the heads that matter.": "Önemli olan kelleleri alır.",
+  "Blood Tithe": "Kan Haracı",
+  "Khorne cares not from whence the blood flows: every death counts, their own as well.": "Khorne kanın nereden aktığına aldırmaz: Her ölüm sayılır, kendi ölüleri de.",
+  "Chaos Rhino": "Kaos Gergedanı",
+  "Transport": "Nakliye Aracı",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>İki manga taşır</indent>\n• <indent=3%>Hareket becerisi yüksektir</indent>\n• <indent=3%>Hafif silahlıdır</indent>",
+  "Combi-Bolter": "Kombi Bulonatar",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Yüksek atış hızına sahiptir</indent>\n• <indent=3%>Zırhlara karşı kullanışsızdır</indent>",
+  "Flamer Infantry": "Alevsaçanlı Piyade",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Kısa mesafede kullanışlıdır</indent>\n• <indent=3%>Mangaları topyekûn yakar</indent>\n• <indent=3%>Piyadelere karşı etkilidir</indent>",
+  "The Unquenched": "Dinmeyen",
+  "Avatar": "Avatar",
+  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>Grupları topluca vurur</indent>\n• <indent=3%>Binaları yıkar</indent>\n• <indent=3%>Yavaştır, geri çekilemez</indent>",
+  "Furnace Arena": "Ocak Arenası",
+  "Sacrifice": "Kurban",
+  "Right-click sends infantry in, for good. When full, The Unquenched comes after 30 s. If it falls before that, all is lost.": "Sağ tıklamak piyadeleri geri dönmemek üzere içeri yollar. Dolduğunda Dinmeyen 30 sn sonra gelir. Sunak bundan önce yıkılırsa her şey kaybedilir.",
+  "Furnace Roar": "Ocak Kükreyişi",
+  "Enemies within 40 m are 30 % slower and deal 20 % less damage for 10 seconds.": "40 m içindeki düşmanlar 10 saniyeliğine %30 daha yavaş hareket eder ve %20 daha az hasar verir.",
+  "Furnace Heat": "Ocak Harı",
+  "Enemies close to him lose armour and take damage.": "Yakınındaki düşmanlar zırh kaybeder ve hasar alır.",
+  "Frag Grenades": "Parça Tesirli El Bombaları",
+  "Mark for Death": "Ölüm Damgası",
+  "Redeployment Time": "Yeniden Konuşlandırma Süresi",
+  "Howling Rush": "Uluyan Hücum",
+  "Moves much faster and deals more damage for a duration.": "Bir süreliğine çok daha hızlı hareket eder ve daha fazla hasar verir.",
+  "Blood Price": "Kan Bedeli",
+  "Deals more damage and pierces armour better for a duration. Takes more damage meanwhile.": "Bir süreliğine daha fazla hasar verir ve zırhı daha iyi deler. Bu sırada daha fazla hasar alır.",
+  "Blood Rage": "Kan Öfkesi",
+  "Deals more damage and moves faster for a duration.": "Bir süreliğine daha fazla hasar verir ve daha hızlı hareket eder.",
+  "Warp-Knit Flesh": "Warp Dokulu Et",
+  "Automatically restores HP for a duration when badly hurt.": "Ağır yaralandığında bir süreliğine otomatik olarak can yeniler.",
+  "Suppressing Fire": "Baskı Ateşi",
+  "Enemies in range move slower and deal less damage for a duration.": "Menzildeki düşmanlar bir süreliğine daha yavaş hareket eder ve daha az hasar verir.",
+  "Braced Fire": "Destekli Ateş",
+  "Fires faster and pierces armour better for a duration. Moves much slower meanwhile.": "Bir süreliğine daha hızlı ateş eder ve zırhı daha iyi deler. Bu sırada çok daha yavaş hareket eder.",
+  "Blind Rage": "Kör Öfke",
+  "Switches to melee and deals far more damage for a duration. At first the unit fights on its own and takes no orders. It stays in melee until switched back.": "Yakın dövüşe geçer ve bir süreliğine çok daha fazla hasar verir. Birim başlangıçta kendi başına savaşır ve emir almaz. Geri değiştirilene kadar yakın dövüşte kalır.",
+  "Run Them Down": "Peşlerini Bırakma",
+  "Deals more damage to retreating enemies.": "Geri çekilen düşmanlara daha fazla hasar verir.",
+  "Fire Frenzy": "Ateş Çılgınlığı",
+  "Greatly increases attack speed for a duration. Takes more damage meanwhile.": "Bir süreliğine saldırı hızını büyük ölçüde artırır. Bu sırada daha fazla hasar alır.",
+  "Smoke Launchers": "Sis Bombası Atarlar",
+  "Takes less damage for a duration.": "Bir süreliğine daha az hasar alır.",
+  "Red Angel's Rage": "Kızıl Melek'in Öfkesi",
+  "World Eaters nearby deal more damage.": "Yakındaki Dünya Yiyenler daha fazla hasar verir.",
+  "Claw Rush": "Pençe Hücumu",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Hedef konuma hücum eder, çarptığı düşmanlara hasar verir ve onları yere serer.",
+  "Headlong Charge": "Gözü Kara Hücum",
+  "Charge towards target location, damaging and knocking down enemies hit. Detaches unit first.": "Hedef konuma hücum eder, çarptığı düşmanlara hasar verir ve onları yere serer. Önce birimden ayrılır.",
+  "Claim the Skull": "Kafatasını Al",
+  "Kill a member of target enemy unit and restore HP. Deals damage to Commanders and machines instead.": "Hedef düşman biriminin bir üyesini öldürür ve can yeniler. Komutanlara ve makinelere ise hasar verir.",
+  "Reaping Blow": "Hasat Darbesi",
+  "Strike the ground around the Commander, dealing area damage and knocking down enemies.": "Komutan'ın çevresindeki zemine vurur, alan hasarı verir ve düşmanları yere serer.",
+  "Swaps the <b>Claim the Skull</b> ability for <b>Reaping Blow</b>. Deals area damage and knocks down enemies.": "<b>Kafatasını Al</b> kabiliyetini <b>Hasat Darbesi</b> ile değiştirir. Alan hasarı verir ve düşmanları yere serer.",
+  "Descent of Wrath": "Gazap İnişi",
+  "Dive onto target location, ignoring obstacles and dealing area damage on landing. Detaches unit first.": "Hedef konuma dalar, engelleri görmezden gelir ve indiğinde alan hasarı verir. Önce birimden ayrılır.",
+  "Boiling Blood": "Kaynayan Kan",
+  "Enemies in range take more damage for a duration.": "Menzildeki düşmanlar bir süreliğine daha fazla hasar alır.",
+  "Increases damage dealt by units in range for a duration.": "Menzildeki birimlerin verdiği hasarı bir süreliğine artırır.",
+  "Increases attack speed and reduces ability cooldowns for the Commander.": "Komutan'ın saldırı hızını artırır ve kabiliyet bekleme sürelerini azaltır.",
+  "Bound Daemon": "Bağlanmış İblis",
+  "Praise the Blood God": "Kan Tanrısı'na Övgü",
+  "Increases damage dealt by the Commander.": "Komutan'ın verdiği hasarı artırır.",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Plasma Cannon: Overcharge</b></indent>": "• <indent=3%>Ağır zırha karşı etkilidir</indent>\n• <indent=3%>Araçlara karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Plazma Topu: Aşırı Yükleme</b></indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Rushes into battle</indent>": "• <indent=3%>Uzak mesafede kullanışlıdır</indent>\n• <indent=3%>Hareket becerisi yüksektir</indent>\n• <indent=3%>Muharebeye atılır</indent>",
+  "Fire Support Infantry": "Ateş Destek Piyadesi",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Çok uzak mesafede kullanışlıdır</indent>\n• <indent=3%>Düşmanları yavaşlatır ve zayıflatır</indent>\n• <indent=3%>Hareket ederken ateşlenemez</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>Yakın dövüşte son derece etkilidir</indent>\n• <indent=3%>Tüm hedeflere karşı etkilidir</indent>\n• <indent=3%>Ağır yaralandığında iyileşir</indent>",
+  "Daemon Cavalry": "İblis Süvari",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Hareket becerisi çok yüksektir</indent>\n• <indent=3%>Kaçan düşmanlar için ölümcüldür</indent>",
+  "Anti-Infantry Daemon Engine": "Anti Piyade İblis Makinesi",
+  "All-Purpose Daemon Engine": "Çok Amaçlı İblis Makinesi",
+  "• <indent=3%>Winged slaughterer</indent>\n• <indent=3%>Excels in melee</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>Kanatlı kıyıcıdır</indent>\n• <indent=3%>Yakın dövüşte son derece etkilidir</indent>\n• <indent=3%>Düşmanın üzerine dalar</indent>",
+  "Frag Launcher": "Parça Tesirli Bomba Atar",
+  "Butcher Muster": "Kasap İçtiması",
+  "Plasma Cannon: Overcharge": "Plazma Topu: Aşırı Yükleme",
+  "Skull Tally": "Kafatası Çetelesi",
+  "Skull Champion: Overcharged Plasma": "Kelle Şampiyonu: Aşırı Yüklü Plazma",
+  "Champion's Warband": "Şampiyonun Savaş Çetesi",
+  "Champion: Overcharged Plasma": "Şampiyon: Aşırı Yüklü Plazma",
+  "Plasma Destroyer Overcharge": "Plazma Yok Edici Aşırı Yüklemesi",
+  "Havoc Launcher": "Tahrip Füzeatarı",
+  "Coven: Warp Wards": "Meclis: Warp Tılsımları",
+  "Warband: Shrouded": "Savaş Çetesi: Örtülü",
+  "Retinue: Hardened": "Maiyet: Sertleşmiş",
+  "Lord's Retinue": "Lordun Maiyeti",
+  "Killing Shot": "Öldürücü Atış",
+  "Skull Mine": "Kafatası Mayını",
+  "Rapid-Fire Bolt Pistol": "Seri Atışlı Bulon Tabancası",
+  "Skull Champion: Chainsword and Plasma Pistol": "Kelle Şampiyonu: Testere Kılıç ve Plazma Tabancası",
+  "Champion: Rapid-Fire Autocannon": "Şampiyon: Seri Atışlı Otomatik Top",
+  "Killing Shot: Honed": "Öldürücü Atış: Bilenmiş",
+  "Warpfire Pistol: Overcharge": "Warp Ateşi Tabancası: Aşırı Yükleme",
+  "Daemon Axe": "İblis Baltası",
+  "Blood-Mad Escort": "Kana Susamış Refakatçiler",
+  "Litany of Defiance": "Meydan Okuma İlahisi",
+  "Aura of Dread": "Dehşet Aurası",
+  "Apostle's Congregation": "Havarinin Cemaati",
+  "Marksman Bolters": "Nişancı Bulonatarları",
+  "Champion's Bolt Pistol": "Şampiyonun Bulon Tabancası",
+  "Hatred of Sorcery": "Büyü Nefreti",
+  "Blood Stimms": "Kan Uyarıcıları",
+  "Cursed Chainsword": "Lanetli Testere Kılıç",
+  "Warpfire Pistol": "Warp Ateşi Tabancası",
+  "Warp-Forged Plate": "Warp'ta Dövülmüş Zırh",
+  "Headhunter Bolt Pistol": "Kelle Avcısı Bulon Tabancası",
+  "Litany of Endurance": "Metanet İlahisi",
+  "Dark Sermon": "Karanlık Vaaz",
+  "Mark of Chaos": "Kaos Damgası",
+  "Skull Champion: Power Maul and Plasma Pistol": "Kelle Şampiyonu: Güç Topuzu ve Plazma Tabancası",
+  "Skull Champion: Power Sword and Plasma Pistol": "Kelle Şampiyonu: Güç Kılıcı ve Plazma Tabancası",
+  "Call to Slaughter": "Katliam Çağrısı",
+  "Brass Axe": "Tunç Balta",
+  "Warpflame": "Warp Alevi",
+  "Stench of Slaughter": "Katliam Kokusu",
+  "Skull Champion: Power Sword and Hand Flamer": "Kelle Şampiyonu: Güç Kılıcı ve El Alevsaçanı",
+  "Rapid-Fire Bolters": "Seri Atışlı Bulonatarlar",
+  "Reaper Autocannon": "Biçen Otomatik Topu",
+  "Plasma Cannon": "Plazma Topu",
+  "Twin Lascannon": "İkiz Laztop",
+  "Litany of Wrath": "Gazap İlahisi",
+  "Executioner's Axe": "Cellat Baltası",
+  "Blade Mastery": "Kılıç Ustalığı",
+  "Collar of Brass": "Tunç Tasma",
+  "Berserk Fury": "Berzerker Öfkesi",
+  "Skin of Brass": "Tunç Ten",
+  "Litany of Slaughter": "Katliam İlahisi",
+  "Champion: Power Maul and Plasma Pistol": "Şampiyon: Güç Topuzu ve Plazma Tabancası",
+  "Skull Champion: Power Maul and Bolt Pistol": "Kelle Şampiyonu: Güç Topuzu ve Bulon Tabancası",
+  "Skull Champion: Power Sword and Bolt Pistol": "Kelle Şampiyonu: Güç Kılıcı ve Bulon Tabancası",
+  "Missile Launcher": "Füzeatar",
+  "Warp-Hardened Armour": "Warp'la Sertleştirilmiş Zırh",
+  "Jump Pack Assault": "Zıplama Çantası Taarruzu",
+  "Champion: Power Sword and Hand Flamer": "Şampiyon: Güç Kılıcı ve El Alevsaçanı",
+  "Flamers": "Alevsaçanlar",
+  "Hellfire Lance": "Cehennem Ateşi Mızrağı",
+  "Plasma Destroyer": "Plazma Yok Edici",
+  "Hellfire Flamers": "Cehennem Ateşi Alevsaçanları",
+  "Bloodied Fervour": "Kanlı Coşku",
+  "Reinforced Turrets I": "Güçlendirilmiş Taretler I",
+  "Reinforced Turrets II": "Güçlendirilmiş Taretler II",
+  "Listening Post Plating I": "Dinleme Karakolu Kaplaması I",
+  "Listening Post Plating II": "Dinleme Karakolu Kaplaması II",
+  "Listening Post Plating III": "Dinleme Karakolu Kaplaması III",
+  "Blooded Engines": "Kanla Sınanmış Makineler",
+  "Autocannon Havocs Reinforcements": "Otomatik Toplu Tahripçi Takviyeleri",
+  "Butchers Unleashed": "Serbest Kalan Kasaplar",
+  "Grenade Launchers": "Bomba Atarlar",
+  "Jump Packs": "Zıplama Çantaları",
+  "Hexfire Guns": "Büyü Ateşi Silahları",
+  "Fortify Listening Post": "Dinleme Karakolunu Tahkim Et",
+  "Fortify Listening Post II": "Dinleme Karakolunu Tahkim Et II",
+  "Doombolt: Daze": "Kıyamet Oku: Sersemletme",
+  "Hardened Structures": "Sağlamlaştırılmış Yapılar",
+  "Unholy Vigour I": "Lanetli Dinçlik I",
+  "Unholy Vigour II": "Lanetli Dinçlik II",
+  "Unholy Vigour III": "Lanetli Dinçlik III",
+  "Brazen Hooves": "Tunç Toynaklar",
+  "Curse of Chaos": "Kaos Laneti",
+  "Shroud of Shadow": "Gölge Örtüsü",
+  "Daemonforged Weapons I": "İblis Dövmesi Silahlar I",
+  "Daemonforged Weapons II": "İblis Dövmesi Silahlar II",
+  "Daemonforged Weapons III": "İblis Dövmesi Silahlar III",
+  "Long War Veterans": "Uzun Savaş Kıdemlileri",
+  "Temple Muster": "Tapınak İçtiması",
+  "Scavenged Armour": "Yağmalanmış Zırh",
+  "The Red Creed": "Kızıl Amentü",
+  "Warp Storm": "Warp Fırtınası",
+  "Warp Rift": "Warp Yarığı",
+  "Scent of Blood": "Kan Kokusu",
+  "Bloodcrushers Reinforcements": "Kanezen Takviyeleri",
+  "Heavy Flamer": "Ağır Alevsaçan",
+  "Expand Chaos Temple": "Kaos Tapınağını Genişlet",
+  "Expand Machine Pit": "Makine Çukurunu Genişlet",
+  "Expand Daemon Pit": "İblis Çukurunu Genişlet",
+  "Warp Gate Capacity": "Warp Geçidi Kapasitesi",
+  "Dreadclaw": "Dehşetpençe",
+  "Heldrake Strike": "Cehennem Ejderi Saldırısı",
+  "Warp Sight": "Warp Görüsü",
+  "Dark Zeal": "Karanlık Gayret",
+  "Armour-Piercing Shells": "Zırh Delici Mermiler",
+  "Chaos Vindicator": "Kaos Vindikatörü",
+  "Infernal Breath": "Cehennemî Nefes",
+  "Dreadclaw Plating": "Dehşetpençe Kaplaması",
+  "Shrouding Rites": "Örtme Ritüelleri",
+  "Blooded Warband": "Kanla Sınanmış Savaş Çetesi",
+  "Dreadnought Hide": "Dretnot Derisi",
+  "Chaos Predator": "Kaos Predatörü",
+  "Endless Slaughter": "Bitmeyen Katliam",
+  "Demolisher Cannon": "Yıkım Topu",
+  "Dreadclaw Weapons": "Dehşetpençe Silahları",
+  "Tank Armour I": "Tank Zırhı I",
+  "Tank Armour II": "Tank Zırhı II",
+  "Dark Favour": "Karanlık Lütuf",
+  "Autocannon Turret": "Otomatik Top Tareti",
+  "Relentless Advance": "Amansız İlerleyiş",
+  "Daemonic Wards": "İblis Tılsımları",
+  "Dreadnought Frame I": "Dretnot İskeleti I",
+  "Dreadnought Frame II": "Dretnot İskeleti II",
+  "Scarred Hides": "Yara İzli Deriler",
+  "Khorne Dreadnought": "Khorne Dretnotu",
+  "Reserve Capacity": "İhtiyat Kuvvetleri Kapasitesi",
+  "Khorne Berzerkers": "Khorne Berzerkerleri",
+  "Khorne Berzerkers (Jump Packs)": "Khorne Berzerkerleri (Zıplama Çantalı)",
+  "Sacrificial Circle": "Kurban Çemberi",
+  "Plasma Generator": "Plazma Jeneratörü",
+  "Daemonic Roar": "İblis Kükreyişi",
+  "Dark Chirurgery": "Karanlık Cerrahi",
+  "Swift Conquest I": "Süratli Fetih I",
+  "Swift Conquest II": "Süratli Fetih II",
+  "Plasma Siphon I": "Plazma Sifonu I",
+  "Plasma Siphon II": "Plazma Sifonu II",
+  "Plasma Siphon III": "Plazma Sifonu III",
+  "Swift Reserves": "Süratli İhtiyat Kuvvetleri",
+  "Chaos Land Raider": "Kaos Kara Akıncısı",
+  "Listening Post": "Dinleme Karakolu",
+  "World Eaters Legionaries": "Dünya Yiyenler Lejyonerleri",
+  "Warp Gate": "Warp Geçidi",
+  "Possessed": "Ele Geçirilmiş",
+  "Autocannon Havocs": "Otomatik Toplu Tahripçiler",
+  "Red Butchers": "Kızıl Kasaplar",
+  "Chaos Temple": "Kaos Tapınağı",
+  "Machine Pit": "Makine Çukuru",
+  "Daemon Pit": "İblis Çukuru",
+  "Heavy Bolter Turret": "Ağır Bulonatar Tareti",
+  "Hellfire Tower": "Cehennem Ateşi Kulesi",
+  "Daemonic Charge": "İblis Hücumu",
+  "Jakhals": "Jakhallar",
+  "Burners": "Yakıcılar",
+  "Bloodcrushers": "Kanezenler",
+  "Blood Slaughterer": "Kan Kıyıcısı",
+  "Power Node": "Güç Nodu",
+  "Aspiring Champions": "Namzet Şampiyonlar",
+  "Havocs": "Tahripçiler",
+  "Desecrated Stronghold": "Lekelenmiş Kale",
+  "Alpha Legion": "Alfa Lejyonu",
+  "Black Legion": "Kara Lejyon",
+  "Death Guard": "Ölüm Muhafızları",
+  "Emperor's Children": "İmparator'un Çocukları",
+  "Iron Warriors": "Demir Savaşçılar",
+  "Night Lords": "Gece Lordları",
+  "Thousand Sons": "Bin Oğul",
+  "Word Bearers": "Kelam Taşıyanlar",
+  "Belfry": "Çan Kulesi",
+  "Jakhal": "Jakhal",
+  "Legionary": "Lejyoner",
+  "Burner": "Yakıcı",
+  "Berzerker": "Berzerker",
+  "Berzerker Champion": "Berzerker Şampiyonu",
+  "Berzerker Jump": "Zıplama Çantalı Berzerker",
+  "Berzerker Champion Jump": "Zıplama Çantalı Berzerker Şampiyonu",
+  "Havoc": "Tahripçi",
+  "Autocannon": "Otomatik Top",
+  "Juggernaut": "Juggernaut",
+  "Slaughterer": "Kıyıcı",
+  "Terminator Autocannon": "Otomatik Toplu Terminatör",
+  "Terminator Flamer": "Alevsaçanlı Terminatör",
+  "Terminator": "Terminatör",
+  "Lord": "Lort",
+  "Prince": "Prens",
+  "Apostle": "Havari",
+  "Executioner": "Cellat",
+  "Dreadnought Plasma": "Plazmalı Dretnot",
+  "Dreadnought": "Dretnot",
+  "Predator": "Predatör",
+  "Vindicator": "Vindikatör",
+  "Rhino": "Gergedan",
+  "Land Raider": "Kara Akıncısı",
+  "Headquarters": "Karargâh",
+  "Temple": "Tapınak",
+  "Circle": "Çember",
+  "Warpgate": "Warp Geçidi",
+  "Listening Post 2": "Dinleme Karakolu 2",
+  "Listening Post 3": "Dinleme Karakolu 3",
+  "Generator": "Jeneratör",
+  "Turret": "Taret",
+  "Turret Missile": "Füze Tareti",
+  "Tower": "Kule"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_description": [
+   "5d7ea720",
+   "• <indent=3%>Kombi Bulonatar kullanır</indent>\n• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>"
+  ],
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "edaedb61",
+   "Dehşetpençe"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "bcd91635",
+   "Lekelenmiş Kale"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "Dinleme Karakolu I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "66ac0613",
+   "• <indent=3%>İkmal sağlar</indent>\n• <indent=3%>Düşmanın ele geçirmesini önler</indent>\n• <indent=3%>Ağır Bulonatar kullanır</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "Dinleme Karakolu II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "cd20a7a0",
+   "• <indent=3%>İkmal sağlar</indent>\n• <indent=3%>Düşmanın ele geçirmesini önler</indent>\n• <indent=3%>Biçen Otomatik Topu kullanır</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "Dinleme Karakolu III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "c2a73766",
+   "Kaos Tapınağı"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "c2a73766",
+   "Kaos Tapınağı"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "a5d94bb8",
+   "Makine Çukuru"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "a5d94bb8",
+   "Makine Çukuru"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "46a22587",
+   "İblis Çukuru"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "46a22587",
+   "İblis Çukuru"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "3db7f269",
+   "Warp Geçidi"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "4a801b45",
+   "Kurban Çemberi"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "8fb88875",
+   "Cehennem Ateşi Kulesi"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "8fb88875",
+   "Cehennem Ateşi Kulesi"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "71216204",
+   "Ağır Bulonatar Tareti"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "71216204",
+   "Ağır Bulonatar Tareti"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "6b121a8c",
+   "Geliştirilmiş yapı gerektirir: İblis Çukuru"
+  ],
+  "rec_spm_build_production1": [
+   "34eb9d87",
+   "Kaos Tapınağı İnşa Et"
+  ],
+  "rec_spm_build_production2": [
+   "4ebaaf44",
+   "Makine Çukuru İnşa Et"
+  ],
+  "rec_spm_build_production3": [
+   "c3231a40",
+   "İblis Çukuru İnşa Et"
+  ],
+  "rec_spm_build_production3_plain": [
+   "181c500c",
+   "Savaş Çetesi seçkinlerini üretmek için inşa et"
+  ],
+  "rec_spm_build_redeployment": [
+   "a54afed4",
+   "Warp Geçidi İnşa Et"
+  ],
+  "rec_spm_build_researchcenter": [
+   "6f6ad358",
+   "Kurban Çemberi İnşa Et"
+  ],
+  "rec_spm_research_production1_s1": [
+   "70b5d118",
+   "Araştırma Mevcut: Kaos Tapınağı"
+  ],
+  "rec_spm_research_production1_s2": [
+   "70b5d118",
+   "Araştırma Mevcut: Kaos Tapınağı"
+  ],
+  "rec_spm_research_production2_s1": [
+   "f5b72bee",
+   "Araştırma Mevcut: Makine Çukuru"
+  ],
+  "rec_spm_research_production2_s2": [
+   "f5b72bee",
+   "Araştırma Mevcut: Makine Çukuru"
+  ],
+  "rec_spm_research_production3_s1": [
+   "9c013bfc",
+   "Araştırma Mevcut: İblis Çukuru"
+  ],
+  "rec_spm_research_production3_s2": [
+   "9c013bfc",
+   "Araştırma Mevcut: İblis Çukuru"
+  ],
+  "rec_spm_research_researchcenter": [
+   "df731498",
+   "Araştırma Mevcut: Kurban Çemberi"
+  ],
+  "rec_spm_upgrade_production1": [
+   "d8b681c4",
+   "Geliştirme Mevcut: Kaos Tapınağı"
+  ],
+  "rec_spm_upgrade_production2": [
+   "515e1932",
+   "Geliştirme Mevcut: Makine Çukuru"
+  ],
+  "rec_spm_upgrade_production3": [
+   "98ae25f9",
+   "Geliştirme Mevcut: İblis Çukuru"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "c9962853",
+   "İblis Çukurlarında üretilen birimlerin verdiği hasarı artırır."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "2888ff7c",
+   "Kanezenlerin verdiği yakın dövüş hasarını artırır."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "d6bcd1f7",
+   "Kızıl Kasapların üretim süresini ve İhtiyat Kuvvetleri üretim süresini önemli ölçüde kısaltır."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "5d594d36",
+   "İblis Çukurlarında üretilen birimlerin tecrübe kazancını artırır."
+  ],
+  "res_spm_production3_xp_buff_1_name": [
+   "2adf8e70",
+   "Savaş Çetesi Kahramanları"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "422e7687",
+   "Kaos Tapınağında üretilen birimlerin üretim süresini kısaltır."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "b41fc097",
+   "Warp Geçitlerinin maksimum kapasitesini artırır."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "5dd5c0c7",
+   "İhtiyat Kuvvetleri'nden ve Warp Geçidinden gelen birimlerin konuşlandırma süresini kısaltır.\n\nLekelenmiş Kale menzili dışındaki yapıların ek konuşlandırma süresini kaldırır."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "78a5f235",
+   "Şu birimlerin zırhını artırır:\n• <indent=3%>Jakhallar</indent>\n• <indent=3%>Dünya Yiyenler Lejyonerleri</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "623d1fd9",
+   "Şu birimlerin Korunmasız Kurtarışını artırır:\n• <indent=3%>Khorne Dretnotu</indent>\n• <indent=3%>Kaos Predatörü ve Kaos Vindikatörü</indent>\n• <indent=3%>Kaos Kara Akıncısı</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "9d1d2f85",
+   "Şu birimlerin maksimum canını artırır:\n• <indent=3%>Jakhallar</indent>\n• <indent=3%>Otomatik Toplu Tahripçiler</indent>\n• <indent=3%>Kan Kıyıcısı</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "Dinleme Karakollarının ve araçların maksimum canını artırır."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "099427d0",
+   "Kaos Tapınağında ve İblis Çukurlarında üretilen tüm birimler 1. seviye Kıdemle başlar.\n\nAşağıdakiler için geçersizdir:\n• <indent=3%>Khorne Dretnotu</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "322f4a5c",
+   "Makine Çukurlarında üretilen tüm birimler 1. seviye Kıdemle başlar."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "2ba49e3e",
+   "Şu birimlerin maksimum canını artırır:\n• <indent=3%>Kan Kıyıcısı</indent>\n• <indent=3%>Khorne Dretnotu</indent>"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "d6b3172d",
+   "Şampiyon: Aşırı Yüklü Plazma"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "d6b3172d",
+   "Şampiyon: Aşırı Yüklü Plazma"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "62970d06",
+   "Kafatasını Al"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "a8101391",
+   "Parça Tesirli Bomba Atar"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "125491cd",
+   "Plazma Yok Edici Aşırı Yüklemesi"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "6161764d",
+   "Kan Haracı kazancını artırır."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "f5fcba3e",
+   "Jakhal İletişim Ağı"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "d6b3172d",
+   "Şampiyon: Aşırı Yüklü Plazma"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "a8101391",
+   "Parça Tesirli Bomba Atar"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "ea416185",
+   "Tüm Dünya Yiyenler birimlerinin verdiği hasarı artırır ve aldığı hasarı azaltır."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "6e37e5a2",
+   "Kan Haracı kazancını ve tüm birimlerin verdiği tüm hasarı artırır."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "c05d86a4",
+   "Warp Ateşi Tabancası: Aşırı Yükleme"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "c05d86a4",
+   "Warp Ateşi Tabancası: Aşırı Yükleme"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "cb6716d5",
+   "Öldürücü Atış"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "a8101391",
+   "Parça Tesirli Bomba Atar"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "125491cd",
+   "Plazma Yok Edici Aşırı Yüklemesi"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "89d4189a",
+   "Bir Cehennem Ejderi, hedef konumu bombalar ve menzildeki her şeye hasar verir."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "47761bc7",
+   "Hedef konuma Kızıl Kasaplar konuşlandır."
+  ],
+  "tooltip_vet_spm_content": [
+   "f27a6271",
+   "Birimler çatışmadan tecrübe kazanır. Belirli tecrübe eşiklerinde Kıdem elde edilir.\n\nHer Kıdem seviyesi, birimin maksimum canını artırır.\n\nDünya Yiyenler birimlerinin verdiği hasar da her Kıdem seviyesiyle artar."
+  ],
+  "tooltip_vet_spm_title": [
+   "e31b05eb",
+   "Dünya Yiyen Kıdemi"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "e2b0d0db",
+   "Khorne Berzerkerleri"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "e2b0d0db",
+   "Khorne Berzerkerleri"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "4f142e2a",
+   "Ele Geçirilmiş"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "1c2e766d",
+   "Kan Havarisi"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "dbb49735",
+   "Khorne İblis Prensi"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "0090ae27",
+   "Khorne Dretnotu"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "0090ae27",
+   "Khorne Dretnotu"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "5d7ea720",
+   "• <indent=3%>Kombi Bulonatar kullanır</indent>\n• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "edaedb61",
+   "Dehşetpençe"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "743cd186",
+   "Otomatik Toplu Tahripçiler"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "743cd186",
+   "Otomatik Toplu Tahripçiler"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "632a0879",
+   "Tahripçiler"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "819e1bad",
+   "Kaos Predatörü"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "77eca417",
+   "Kaos Vindikatörü"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "d5095a46",
+   "Jakhallar"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "dd8e5add",
+   "Dünya Yiyenler Lejyonerleri"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "dd8e5add",
+   "Dünya Yiyenler Lejyonerleri"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "e1e9dd6a",
+   "Kan Kıyıcısı"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "e1e9dd6a",
+   "Kan Kıyıcısı"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "a1812200",
+   "Kanezenler"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "b18ec98b",
+   "Kafatası Avcısı"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "3f5a8a84",
+   "Kaos Kara Akıncısı"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "3f5a8a84",
+   "Kaos Kara Akıncısı"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "1abb898c",
+   "Khorne Lordu"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "1abb898c",
+   "Khorne Lordu"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "1abb898c",
+   "Khorne Lordu"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "9515b95a",
+   "Kızıl Kasaplar"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "36f0398e",
+   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Şampiyon: Aşırı Yüklü Plazma</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "36f0398e",
+   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Şampiyon: Aşırı Yüklü Plazma</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "62970d06",
+   "Kafatasını Al"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "49429ede",
+   "<b>Kafatasını Al</b> kabiliyetini <b>Hasat Darbesi</b> olarak geliştirir. Etki alanını genişletir."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "Parça Tesirli Bomba Atar"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "82d95089",
+   "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Siperleri ve garnizonları yadsır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Parça Tesirli Bomba Atar</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "78a0ea89",
+   "• <indent=3%>Ağır zırha karşı etkilidir</indent>\n• <indent=3%>Araçlara karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Plazma Yok Edici Aşırı Yüklemesi</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "6161764d",
+   "Kan Haracı kazancını artırır."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "f5fcba3e",
+   "Jakhal İletişim Ağı"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "36f0398e",
+   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Şampiyon: Aşırı Yüklü Plazma</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "Parça Tesirli Bomba Atar"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "Dinleme Karakolu I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "Dinleme Karakolu II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "Dinleme Karakolu III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "6e37e5a2",
+   "Kan Haracı kazancını ve tüm birimlerin verdiği tüm hasarı artırır."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "ae4620df",
+   "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Uzun mesafelidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Öldürücü Atış</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "d941d583",
+   "• <indent=3%>Araçlara karşı etkilidir</indent>\n• <indent=3%>Hareket hızını artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Warp Ateşi Tabancası: Aşırı Yükleme</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "c9865ead",
+   "Otomatik Toplu Tahripçileri, Kan Kıyıcılarını ve daha fazla araştırmayı açar."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "f5b8f203",
+   "Kaos Predatörlerini, Kaos Kara Akıncılarını ve daha fazla araştırmayı açar."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "6743810a",
+   "Kızıl Kasapları, Khorne Dretnotlarını ve daha fazla araştırmayı açar."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "Parça Tesirli Bomba Atar"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "196c0adc",
+   "• <indent=3%>Zırhlara karşı etkilidir</indent>\n• <indent=3%>Alan hasarı verir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Plazma Yok Edici Aşırı Yüklemesi</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "125491cd",
+   "Plazma Yok Edici Aşırı Yüklemesi"
+  ],
+  "upg_spm_termcptuniq_weapon_default_name": [
+   "cd92bd63",
+   "Kombi Bulonatar/Güç Kılıcı"
+  ]
+ }
+}

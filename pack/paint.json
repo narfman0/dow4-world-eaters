@@ -16,5 +16,7 @@
   "bld_warpgate": {
    "stone": null
   }
- }
+ },
+  "fire": [[255, 30, 8], [255, 120, 62]],
+  "work": {"fire": "#ff3414"}
 }

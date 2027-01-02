@@ -77,13 +77,19 @@
   "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Plasma Cannon: Overcharge</b></indent>": "• <indent=3%>중장갑을 상대로 좋음</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>플라스마 캐논: 과충전</b></indent>",
   "• <indent=3%>Effective at range</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Rushes into battle</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>높은 기동성</indent>\n• <indent=3%>전투로 쇄도함</indent>",
   "Fire Support Infantry": "화력 지원 보병",
-  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>장거리에서 효과적임</indent>\n• <indent=3%>적을 느리고 약하게 함</indent>\n• <indent=3%>이동 중 사격 불가</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>근접전에 매우 뛰어남</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>큰 부상을 입으면 회복함</indent>",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and saps foes</indent>\n• <indent=3%>Must stop to fire</indent>": "• <indent=3%>장거리에서 효과적임</indent>\n• <indent=3%>적을 느리고 약하게 함</indent>\n• <indent=3%>이동 중 사격 불가</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>근접전에 매우 뛰어남</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>큰 부상을 입으면 회복함</indent>",
   "Daemon Cavalry": "데몬 기병",
   "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>매우 높은 기동성</indent>\n• <indent=3%>도주하는 적에 치명적</indent>",
   "Anti-Infantry Daemon Engine": "대보병 데몬 엔진",
   "All-Purpose Daemon Engine": "만능형 데몬 엔진",
   "• <indent=3%>Winged slaughterer</indent>\n• <indent=3%>Excels in melee</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>날개 달린 학살자</indent>\n• <indent=3%>근접전에 매우 뛰어남</indent>\n• <indent=3%>적에게 급강하함</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Jumps over obstacles</indent>": "• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>장애물 도약 가능</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can supercharge gun</indent>": "• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n• <indent=3%>무기 과충전 가능</indent>",
+  "Anti-Tank Infantry": "대장갑 보병",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>근접전에 출중함</indent>\n• <indent=3%>모든 대상에 매우 강함</indent>\n• <indent=3%>내구도 매우 높음</indent>",
+  "• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Can launch grenades</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>모든 대상에 매우 강함</indent>\n• <indent=3%>유탄 발사 가능</indent>\n• <indent=3%>내구도 매우 높음</indent>",
+  "• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Very high durability</indent>\n• <indent=3%>Low mobility</indent>": "• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>내구도 매우 높음</indent>\n• <indent=3%>낮은 기동성</indent>",
   "Frag Launcher": "파편 발사기",
   "Butcher Muster": "레드 부처 소집",
   "Plasma Cannon: Overcharge": "플라스마 캐논: 과충전",
@@ -587,10 +593,6 @@
    "e2b0d0db",
    "코온 버저커"
   ],
-  "unit_spm_asintjumppack_jump_description": [
-   "497dbcdd",
-   "• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>장애물 도약 가능</indent>"
-  ],
   "unit_spm_asintjumppack_jump_name": [
    "e2b0d0db",
    "코온 버저커"
@@ -614,10 +616,6 @@
   "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
    "0090ae27",
    "코온 드레드노트"
-  ],
-  "unit_spm_dreadnoughtrdm_plasmainci_description": [
-   "622f3fb5",
-   "• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n• <indent=3%>무기 과충전 가능</indent>"
   ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "0090ae27",
@@ -703,17 +701,9 @@
    "22bb0c54",
    "• <indent=3%>근접전에 출중함</indent>\n• <indent=3%>모든 대상에 매우 강함</indent>\n• <indent=3%>내구도 매우 높음</indent>"
   ],
-  "unit_spm_repulsorexec_lasdestroyer_description": [
-   "ceaf2784",
-   "• <indent=3%>모든 대상에 매우 강함</indent>\n• <indent=3%>유탄 발사 가능</indent>\n• <indent=3%>내구도 매우 높음</indent>"
-  ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "3f5a8a84",
    "카오스 랜드 레이더"
-  ],
-  "unit_spm_repulsorexec_plasmainci_default_description": [
-   "ceaf2784",
-   "• <indent=3%>모든 대상에 매우 강함</indent>\n• <indent=3%>유탄 발사 가능</indent>\n• <indent=3%>내구도 매우 높음</indent>"
   ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "3f5a8a84",
@@ -742,10 +732,6 @@
   "unit_spm_termcptuniq_hammer_name": [
    "1abb898c",
    "코온 로드"
-  ],
-  "unit_spm_terminator_stormbolter_default_description": [
-   "8f5c7abb",
-   "• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>내구도 매우 높음</indent>\n• <indent=3%>낮은 기동성</indent>"
   ],
   "unit_spm_terminator_stormbolter_default_name": [
    "9515b95a",

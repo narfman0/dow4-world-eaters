@@ -18,12 +18,12 @@
   "Transport": "Transporte",
   "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>Transporta dos escuadras</indent>\n• <indent=3%>Movilidad alta</indent>\n• <indent=3%>Armamento ligero</indent>",
   "Combi-Bolter": "Combibólter",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Alta cadencia de disparo</indent>\n• <indent=3%>Ineficaz contra blindaje</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Alta cadencia de disparo</indent>\n• <indent=3%>Ineficaz contra blindaje</indent>",
   "Flamer Infantry": "Infantería lanzallamas",
-  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Eficaz a corta distancia</indent>\n• <indent=3%>Abrasa escuadras enteras</indent>\n• <indent=3%>Competente contra infantería</indent>",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Eficaz a corta distancia</indent>\n• <indent=3%>Abrasa escuadras enteras</indent>\n• <indent=3%>Bueno: infantería</indent>",
   "The Unquenched": "El Inextinguible",
   "Avatar": "Avatar",
-  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>Golpea a grupos enteros</indent>\n• <indent=3%>Destroza edificios</indent>\n• <indent=3%>Lento, no puede retirarse</indent>",
+  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>Golpea a grupos</indent>\n• <indent=3%>Destroza edificios</indent>\n• <indent=3%>Lento, sin retirada</indent>",
   "Furnace Arena": "Arena del Horno",
   "Sacrifice": "Sacrificio",
   "Right-click sends infantry in, for good. When full, The Unquenched comes after 30 s. If it falls before that, all is lost.": "El clic derecho envía infantería al interior para siempre. Una vez llena, El Inextinguible llega a los 30 s. Si la arena cae antes, todo se pierde.",
@@ -74,16 +74,16 @@
   "Bound Daemon": "Demonio vinculado",
   "Praise the Blood God": "Alabanza al Dios de la Sangre",
   "Increases damage dealt by the Commander.": "Aumenta el daño que inflige el comandante.",
-  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Plasma Cannon: Overcharge</b></indent>": "• <indent=3%>Competente contra blindaje pesado</indent>\n• <indent=3%>Competente contra vehículos</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Cañón de plasma: Sobrecarga</b></indent>",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Plasma Cannon: Overcharge</b></indent>": "• <indent=3%>Bueno contra blindaje</indent>\n• <indent=3%>Bueno: vehículos</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Cañón de plasma: Sobrecarga</b></indent>",
   "• <indent=3%>Effective at range</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Rushes into battle</indent>": "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Movilidad alta</indent>\n• <indent=3%>Se lanza a la batalla</indent>",
-  "Fire Support Infantry": "Infantería de apoyo de fuego",
-  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Eficaz a larga distancia</indent>\n• <indent=3%>Ralentiza y debilita enemigos</indent>\n• <indent=3%>No dispara en movimiento</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>Demoledor en cuerpo a cuerpo</indent>\n• <indent=3%>Competente contra cualquier objetivo</indent>\n• <indent=3%>Se cura al estar malherida</indent>",
+  "Fire Support Infantry": "Apoyo de fuego",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Eficaz a larga distancia</indent>\n• <indent=3%>Ralentiza y debilita</indent>\n• <indent=3%>Solo dispara quieto</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>Demoledor de cerca</indent>\n• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Se cura malherida</indent>",
   "Daemon Cavalry": "Caballería demoníaca",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Movilidad muy alta</indent>\n• <indent=3%>Letal contra enemigos que huyen</indent>",
-  "Anti-Infantry Daemon Engine": "Ingenio demoníaco antiinfantería",
-  "All-Purpose Daemon Engine": "Ingenio demoníaco polivalente",
-  "• <indent=3%>Winged slaughterer</indent>\n• <indent=3%>Excels in melee</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>Carnicero alado</indent>\n• <indent=3%>Demoledor en cuerpo a cuerpo</indent>\n• <indent=3%>Se lanza en picado al enemigo</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Movilidad muy alta</indent>\n• <indent=3%>Letal contra fugitivos</indent>",
+  "Anti-Infantry Daemon Engine": "Ingenio antiinfantería",
+  "All-Purpose Daemon Engine": "Ingenio polivalente",
+  "• <indent=3%>Winged slaughterer</indent>\n• <indent=3%>Excels in melee</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>Carnicero alado</indent>\n• <indent=3%>Demoledor de cerca</indent>\n• <indent=3%>Se lanza en picado</indent>",
   "Frag Launcher": "Lanzador de fragmentación",
   "Butcher Muster": "Movilización de Carniceros",
   "Plasma Cannon: Overcharge": "Cañón de plasma: Sobrecarga",
@@ -293,7 +293,7 @@
  "borrowed": {
   "bdg_spm_droppod_stormbolter_s1_description": [
    "5d7ea720",
-   "• <indent=3%>Tiene montado un combibólter</indent>\n• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Resistencia baja</indent>"
+   "• <indent=3%>Tiene montado un combibólter</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Resistencia baja</indent>"
   ],
   "bdg_spm_droppod_stormbolter_s1_name": [
    "edaedb61",
@@ -583,9 +583,21 @@
    "e31b05eb",
    "Veteranía de los Devoradores de Mundos"
   ],
+  "unit_spm_asintercessor_chainswd_default_description": [
+   "fe55ce9e",
+   "• <indent=3%>Eficaz de cerca</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Propulsores de salto</indent>"
+  ],
   "unit_spm_asintercessor_chainswd_default_name": [
    "e2b0d0db",
    "Berserkers de Khorne"
+  ],
+  "unit_spm_asintercessor_chainswd_default_role": [
+   "f7486c99",
+   "Tropa de choque"
+  ],
+  "unit_spm_asintjumppack_jump_description": [
+   "497dbcdd",
+   "• <indent=3%>Eficaz de cerca</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Salta obstáculos</indent>"
   ],
   "unit_spm_asintjumppack_jump_name": [
    "e2b0d0db",
@@ -595,6 +607,14 @@
    "4f142e2a",
    "Poseído"
   ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "Tropa de choque"
+  ],
+  "unit_spm_chaplainuniq_default_description": [
+   "5c853be3",
+   "• <indent=3%>Líder de movilidad alta</indent>\n• <indent=3%>Eficaz de cerca</indent>\n• <indent=3%>Potencia a los aliados</indent>"
+  ],
   "unit_spm_chaplainuniq_default_name": [
    "1c2e766d",
    "Apóstol de la Sangre"
@@ -603,9 +623,17 @@
    "dbb49735",
    "Príncipe Demonio de Khorne"
   ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_description": [
+   "6b22a0c2",
+   "• <indent=3%>Eficaz a todo alcance</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Lanza granadas</indent>"
+  ],
   "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
    "0090ae27",
    "Dreadnought de Khorne"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>Eficaz a todo alcance</indent>\n• <indent=3%>Bueno: vehículos</indent>\n• <indent=3%>Sobrecarga su arma</indent>"
   ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "0090ae27",
@@ -613,7 +641,7 @@
   ],
   "unit_spm_droppod_stormbolter_description": [
    "5d7ea720",
-   "• <indent=3%>Tiene montado un combibólter</indent>\n• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Resistencia baja</indent>"
+   "• <indent=3%>Tiene montado un combibólter</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Resistencia baja</indent>"
   ],
   "unit_spm_droppod_stormbolter_name": [
    "edaedb61",
@@ -627,13 +655,29 @@
    "743cd186",
    "Aniquiladores con cañón automático"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Demoledor: blindaje</indent>\n• <indent=3%>Bueno: vehículos</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "632a0879",
    "Aniquiladores"
   ],
+  "unit_spm_eradic_meltarifle_default_role": [
+   "f7c288c1",
+   "Tropa antitanque"
+  ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Demoledor: infantería</indent>\n• <indent=3%>Resistencia alta</indent>"
+  ],
   "unit_spm_gladiator_reaper_default_name": [
    "819e1bad",
    "Predator del Caos"
+  ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Demoledor: vehículos</indent>\n• <indent=3%>Resistencia alta</indent>"
   ],
   "unit_spm_gladiator_valiant_name": [
    "77eca417",
@@ -643,17 +687,41 @@
    "d5095a46",
    "Jakhals"
   ],
+  "unit_spm_intercessor_auxgrenade_description": [
+   "a10b8689",
+   "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Puede lanzar granadas</indent>"
+  ],
   "unit_spm_intercessor_auxgrenade_name": [
    "dd8e5add",
    "Legionarios de los Devoradores de Mundos"
+  ],
+  "unit_spm_intercessor_auxgrenade_role": [
+   "19e0a977",
+   "Infantería versátil"
+  ],
+  "unit_spm_intercessor_boltrifle_default_description": [
+   "a10b8689",
+   "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Puede lanzar granadas</indent>"
   ],
   "unit_spm_intercessor_boltrifle_default_name": [
    "dd8e5add",
    "Legionarios de los Devoradores de Mundos"
   ],
+  "unit_spm_intercessor_boltrifle_default_role": [
+   "19e0a977",
+   "Infantería versátil"
+  ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>Demoledor: infantería</indent>\n• <indent=3%>Inflige daño en área</indent>\n• <indent=3%>Movilidad alta</indent>"
+  ],
   "unit_spm_invictor_incendium_default_name": [
    "e1e9dd6a",
    "Matarife Sangriento"
+  ],
+  "unit_spm_invictor_twinautocannon_description": [
+   "f68976bf",
+   "• <indent=3%>Bueno contra blindaje</indent>\n• <indent=3%>Bueno: vehículos</indent>\n• <indent=3%>Movilidad alta</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "e1e9dd6a",
@@ -667,9 +735,21 @@
    "b18ec98b",
    "Cazador de Cráneos"
   ],
+  "unit_spm_primarch_lion_description": [
+   "22bb0c54",
+   "• <indent=3%>Imparable de cerca</indent>\n• <indent=3%>Demoledor con todo</indent>\n• <indent=3%>Resistencia muy alta</indent>"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_description": [
+   "ceaf2784",
+   "• <indent=3%>Demoledor con todo</indent>\n• <indent=3%>Lanza granadas</indent>\n• <indent=3%>Resistencia muy alta</indent>"
+  ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "3f5a8a84",
    "Land Raider del Caos"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_description": [
+   "ceaf2784",
+   "• <indent=3%>Demoledor con todo</indent>\n• <indent=3%>Lanza granadas</indent>\n• <indent=3%>Resistencia muy alta</indent>"
   ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "3f5a8a84",
@@ -687,17 +767,21 @@
    "1abb898c",
    "Señor de Khorne"
   ],
+  "unit_spm_terminator_stormbolter_default_description": [
+   "8f5c7abb",
+   "• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Resistencia muy alta</indent>\n• <indent=3%>Movilidad baja</indent>"
+  ],
   "unit_spm_terminator_stormbolter_default_name": [
    "9515b95a",
    "Carniceros Rojos"
   ],
   "upg_spm_asintercessorsgt_hmrplasma_description": [
    "36f0398e",
-   "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Competente contra blindaje pesado</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Campeón: Plasma sobrecargado</b></indent>"
+   "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Bueno contra blindaje</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Campeón: Plasma sobrecargado</b></indent>"
   ],
   "upg_spm_asintjumppacksgt_hmrplasma_description": [
    "36f0398e",
-   "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Competente contra blindaje pesado</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Campeón: Plasma sobrecargado</b></indent>"
+   "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Bueno contra blindaje</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Campeón: Plasma sobrecargado</b></indent>"
   ],
   "upg_spm_chflibruniq_smite_ability_name": [
    "62970d06",
@@ -713,11 +797,11 @@
   ],
   "upg_spm_dreadnoughtrdm_onsgatling_description": [
    "82d95089",
-   "• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Anula cobertura y guarniciones</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Lanzador de fragmentación</b></indent>"
+   "• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Anula cobertura y guarniciones</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Lanzador de fragmentación</b></indent>"
   ],
   "upg_spm_dreadnoughtrdm_plasmainci_description": [
    "78a0ea89",
-   "• <indent=3%>Competente contra blindaje pesado</indent>\n• <indent=3%>Competente contra vehículos</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Sobrecarga del destructor de plasma</b></indent>"
+   "• <indent=3%>Bueno contra blindaje</indent>\n• <indent=3%>Bueno: vehículos</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Sobrecarga del destructor de plasma</b></indent>"
   ],
   "upg_spm_infiltrat_cp_description": [
    "6161764d",
@@ -729,7 +813,7 @@
   ],
   "upg_spm_intercessorsgt_hmrplasma_description": [
    "36f0398e",
-   "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Competente contra blindaje pesado</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Campeón: Plasma sobrecargado</b></indent>"
+   "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Bueno contra blindaje</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Campeón: Plasma sobrecargado</b></indent>"
   ],
   "upg_spm_invictor_fragstormgrenadelauncher_name": [
    "a8101391",
@@ -753,11 +837,11 @@
   ],
   "upg_spm_phoboscptuniq_weapon_default_description": [
    "ae4620df",
-   "• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Largo alcance</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Disparo letal</b></indent>"
+   "• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Largo alcance</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Disparo letal</b></indent>"
   ],
   "upg_spm_phoboscptuniq_weapon_plasma_description": [
    "d941d583",
-   "• <indent=3%>Competente contra vehículos</indent>\n• <indent=3%>Aumenta la velocidad de movimiento</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Pistola de fuego de disformidad: Sobrecarga</b></indent>"
+   "• <indent=3%>Bueno: vehículos</indent>\n• <indent=3%>Aumenta la velocidad de movimiento</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Pistola de fuego de disformidad: Sobrecarga</b></indent>"
   ],
   "upg_spm_powergenerator1_name": [
    "817f4f12",

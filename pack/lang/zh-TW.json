@@ -583,6 +583,10 @@
    "e31b05eb",
    "吞世者老兵等級"
   ],
+  "unit_spm_asintercessor_chainswd_default_description": [
+   "fe55ce9e",
+   "• <indent=3%>近戰效果佳</indent>\n• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>可裝備跳躍背包</indent>"
+  ],
   "unit_spm_asintercessor_chainswd_default_name": [
    "e2b0d0db",
    "恐虐狂戰士"
@@ -594,6 +598,10 @@
   "unit_spm_bladeguard_default_name": [
    "4f142e2a",
    "附魔戰士"
+  ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "近戰步兵"
   ],
   "unit_spm_chaplainuniq_default_name": [
    "1c2e766d",

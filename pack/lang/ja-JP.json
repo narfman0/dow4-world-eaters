@@ -23,7 +23,7 @@
   "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>近距離を得意とする</indent>\n• <indent=3%>分隊をまとめて焼き払う</indent>\n• <indent=3%>歩兵に有効</indent>",
   "The Unquenched": "渇き癒えぬもの",
   "Avatar": "アヴァター",
-  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>敵集団をまとめて攻撃する</indent>\n• <indent=3%>建造物を打ち壊す</indent>\n• <indent=3%>動きが遅く、退却できない</indent>",
+  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>敵集団をまとめて攻撃</indent>\n• <indent=3%>建造物を打ち壊す</indent>\n• <indent=3%>動きが遅く退却不可</indent>",
   "Furnace Arena": "溶鉱炉の闘技場",
   "Sacrifice": "生贄",
   "Right-click sends infantry in, for good. When full, The Unquenched comes after 30 s. If it falls before that, all is lost.": "右クリックで歩兵を送り込む。歩兵は二度と戻らない。満員になると30秒後に渇き癒えぬものが現れる。その前に破壊されると、すべてが失われる",
@@ -77,13 +77,13 @@
   "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Plasma Cannon: Overcharge</b></indent>": "• <indent=3%>ヘヴィアーマーに有効</indent>\n• <indent=3%>ビークルに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>プラズマキャノン：オーバーチャージ</b></indent>",
   "• <indent=3%>Effective at range</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Rushes into battle</indent>": "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>機動力が高い</indent>\n• <indent=3%>戦場へ突進する</indent>",
   "Fire Support Infantry": "火力支援歩兵",
-  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>遠距離を得意とする</indent>\n• <indent=3%>敵の動きを鈍らせ、弱体化させる</indent>\n• <indent=3%>移動中は射撃できない</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>近接攻撃をきわめて得意とする</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>深手を負うと回復する</indent>",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>遠距離を得意とする</indent>\n• <indent=3%>敵を鈍らせ、弱体化</indent>\n• <indent=3%>移動中は射撃できない</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>近接攻撃が大の得意</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>深手を負うと回復する</indent>",
   "Daemon Cavalry": "ディーモン騎兵",
   "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>機動力が非常に高い</indent>\n• <indent=3%>逃げる敵に強い</indent>",
   "Anti-Infantry Daemon Engine": "対歩兵ディーモンエンジン",
   "All-Purpose Daemon Engine": "万能ディーモンエンジン",
-  "• <indent=3%>Winged slaughterer</indent>\n• <indent=3%>Excels in melee</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>翼ある殺戮者</indent>\n• <indent=3%>近接攻撃をきわめて得意とする</indent>\n• <indent=3%>敵めがけて急降下する</indent>",
+  "• <indent=3%>Winged slaughterer</indent>\n• <indent=3%>Excels in melee</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>翼ある殺戮者</indent>\n• <indent=3%>近接攻撃が大の得意</indent>\n• <indent=3%>敵めがけて急降下する</indent>",
   "Frag Launcher": "フラグランチャー",
   "Butcher Muster": "ブッチャー召集",
   "Plasma Cannon: Overcharge": "プラズマキャノン：オーバーチャージ",
@@ -583,6 +583,10 @@
    "e31b05eb",
    "ワールドイーターのベテラン度"
   ],
+  "unit_spm_asintercessor_chainswd_default_description": [
+   "fe55ce9e",
+   "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>ジャンプパック装備可</indent>"
+  ],
   "unit_spm_asintercessor_chainswd_default_name": [
    "e2b0d0db",
    "コーン・バーザーカー"
@@ -595,6 +599,14 @@
    "4f142e2a",
    "ポゼッスド"
   ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "近接歩兵"
+  ],
+  "unit_spm_chaplainuniq_default_description": [
+   "5c853be3",
+   "• <indent=3%>機動力に優れたリーダー</indent>\n• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>味方を強化する</indent>"
+  ],
   "unit_spm_chaplainuniq_default_name": [
    "1c2e766d",
    "ブラッドアポストル"
@@ -603,9 +615,17 @@
    "dbb49735",
    "コーンのディーモンプリンス"
   ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_description": [
+   "6b22a0c2",
+   "• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>グレネードを投擲可能</indent>"
+  ],
   "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
    "0090ae27",
    "コーン・ドレッドノート"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>ビークルに有効</indent>\n• <indent=3%>武器の過充填が可能</indent>"
   ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "0090ae27",
@@ -627,6 +647,10 @@
    "743cd186",
    "オートキャノン・ハヴォック"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>重装甲にきわめて有効</indent>\n• <indent=3%>ビークルに有効</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "632a0879",
    "ハヴォック"
@@ -634,6 +658,10 @@
   "unit_spm_gladiator_reaper_default_name": [
    "819e1bad",
    "ケイオス・プレデター"
+  ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>車両にきわめて有効</indent>\n• <indent=3%>耐久力が高い</indent>"
   ],
   "unit_spm_gladiator_valiant_name": [
    "77eca417",
@@ -667,21 +695,45 @@
    "b18ec98b",
    "スカルハンター"
   ],
+  "unit_spm_primarch_lion_description": [
+   "22bb0c54",
+   "• <indent=3%>近接攻撃で無類の強さ</indent>\n• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_description": [
+   "ceaf2784",
+   "• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>グレネードを投擲可能</indent>\n• <indent=3%>耐久力が非常に高い</indent>"
+  ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "3f5a8a84",
    "ケイオス・ランドレイダー"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_description": [
+   "ceaf2784",
+   "• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>グレネードを投擲可能</indent>\n• <indent=3%>耐久力が非常に高い</indent>"
   ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "3f5a8a84",
    "ケイオス・ランドレイダー"
   ],
+  "unit_spm_termcptuniq_assaultcannon_description": [
+   "d0fa7c6a",
+   "• <indent=3%>何でもこなす万能型</indent>\n• <indent=3%>耐久力が高い</indent>\n• <indent=3%>機動力が低い</indent>"
+  ],
   "unit_spm_termcptuniq_assaultcannon_name": [
    "1abb898c",
    "ロード・オヴ・コーン"
   ],
+  "unit_spm_termcptuniq_default_description": [
+   "d0fa7c6a",
+   "• <indent=3%>何でもこなす万能型</indent>\n• <indent=3%>耐久力が高い</indent>\n• <indent=3%>機動力が低い</indent>"
+  ],
   "unit_spm_termcptuniq_default_name": [
    "1abb898c",
    "ロード・オヴ・コーン"
+  ],
+  "unit_spm_termcptuniq_hammer_description": [
+   "d0fa7c6a",
+   "• <indent=3%>何でもこなす万能型</indent>\n• <indent=3%>耐久力が高い</indent>\n• <indent=3%>機動力が低い</indent>"
   ],
   "unit_spm_termcptuniq_hammer_name": [
    "1abb898c",

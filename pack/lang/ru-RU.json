@@ -16,14 +16,14 @@
   "Khorne cares not from whence the blood flows: every death counts, their own as well.": "Кхорну все равно, откуда льется кровь: в счет идет каждая смерть, даже своя.",
   "Chaos Rhino": "«Носорог» Хаоса",
   "Transport": "Транспорт",
-  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>Перевозит два отделения.</indent>\n• <indent=3%>Высокая мобильность.</indent>\n• <indent=3%>Слабое вооружение.</indent>",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>Везет два отряда.</indent>\n• <indent=3%>Высокая мобильность.</indent>\n• <indent=3%>Слабое вооружение.</indent>",
   "Combi-Bolter": "Комбиболтер",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Высокая скорострельность.</indent>\n• <indent=3%>Малоэффективна против брони.</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Высокая скорострельность.</indent>\n• <indent=3%>Малоэффективна против брони.</indent>",
   "Flamer Infantry": "Огнемётная пехота",
-  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Хорошо показывают себя на близкой дистанции.</indent>\n• <indent=3%>Сжигает целые отделения.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Бой накоротке.</indent>\n• <indent=3%>Сжигает целые отделения.</indent>\n• <indent=3%>Против пехоты.</indent>",
   "The Unquenched": "Неутолимый",
   "Avatar": "Аватар",
-  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>Поражает целые группы.</indent>\n• <indent=3%>Разрушает строения.</indent>\n• <indent=3%>Медлителен, не может отступать.</indent>",
+  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>Поражает группы.</indent>\n• <indent=3%>Разрушает строения.</indent>\n• <indent=3%>Медлен, но стоек.</indent>",
   "Furnace Arena": "Арена-горнило",
   "Sacrifice": "Жертвоприношение",
   "Right-click sends infantry in, for good. When full, The Unquenched comes after 30 s. If it falls before that, all is lost.": "Щелчок правой кнопкой навсегда отправляет пехоту внутрь. После заполнения через 30 сек. появится Неутолимый. Если арена падет раньше, все будет потеряно.",
@@ -74,16 +74,16 @@
   "Bound Daemon": "Плененный демон",
   "Praise the Blood God": "Хвала Кровавому Богу",
   "Increases damage dealt by the Commander.": "Увеличивает наносимый командиром урон.",
-  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Plasma Cannon: Overcharge</b></indent>": "• <indent=3%>Эффективен против тяжелой брони.</indent>\n• <indent=3%>Эффективен против техники.</indent>\n\nДает способность:\n• <indent=3%><b>Плазменная пушка: Перегрузка</b></indent>",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Rushes into battle</indent>": "• <indent=3%>Хорошо показывает себя в дальнем бою.</indent>\n• <indent=3%>Высокая мобильность.</indent>\n• <indent=3%>Рвется в бой.</indent>",
-  "Fire Support Infantry": "Пехота огневой поддержки",
-  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Хорошо показывают себя на большой дальности.</indent>\n• <indent=3%>Замедляет и ослабляет врагов.</indent>\n• <indent=3%>Не могут вести огонь во время движения.</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>Очень эффективны в ближнем бою.</indent>\n• <indent=3%>Эффективен против всех целей.</indent>\n• <indent=3%>Исцеляется при тяжелых ранениях.</indent>",
-  "Daemon Cavalry": "Демоническая кавалерия",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Очень высокая мобильность.</indent>\n• <indent=3%>Смертельно опасен для бегущих врагов.</indent>",
-  "Anti-Infantry Daemon Engine": "Противопехотная демон-машина",
-  "All-Purpose Daemon Engine": "Универсальная демон-машина",
-  "• <indent=3%>Winged slaughterer</indent>\n• <indent=3%>Excels in melee</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>Крылатый губитель.</indent>\n• <indent=3%>Очень эффективны в ближнем бою.</indent>\n• <indent=3%>Пикирует на врага.</indent>",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Plasma Cannon: Overcharge</b></indent>": "• <indent=3%>Бьет тяжелую броню.</indent>\n• <indent=3%>Против техники.</indent>\n\nДает способность:\n• <indent=3%><b>Плазменная пушка: Перегрузка</b></indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Rushes into battle</indent>": "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Высокая мобильность.</indent>\n• <indent=3%>Рвется в бой.</indent>",
+  "Fire Support Infantry": "Огневая поддержка",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Большая дальность.</indent>\n• <indent=3%>Замедляет, ослабляет.</indent>\n• <indent=3%>Огонь только с места.</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>Мастер ближнего боя.</indent>\n• <indent=3%>Против любых целей.</indent>\n• <indent=3%>Лечит тяжелые раны.</indent>",
+  "Daemon Cavalry": "Демон-кавалерия",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Огромная скорость.</indent>\n• <indent=3%>Смерть беглецам.</indent>",
+  "Anti-Infantry Daemon Engine": "Машина против пехоты",
+  "All-Purpose Daemon Engine": "Демон-машина",
+  "• <indent=3%>Winged slaughterer</indent>\n• <indent=3%>Excels in melee</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>Крылатый губитель.</indent>\n• <indent=3%>Мастер ближнего боя.</indent>\n• <indent=3%>Пикирует на врага.</indent>",
   "Frag Launcher": "Осколочный гранатомет",
   "Butcher Muster": "Сбор мясников",
   "Plasma Cannon: Overcharge": "Плазменная пушка: Перегрузка",
@@ -293,7 +293,7 @@
  "borrowed": {
   "bdg_spm_droppod_stormbolter_s1_description": [
    "5d7ea720",
-   "• <indent=3%>Имеет комбиболтер.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Низкая прочность.</indent>"
+   "• <indent=3%>Имеет комбиболтер.</indent>\n• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Низкая прочность.</indent>"
   ],
   "bdg_spm_droppod_stormbolter_s1_name": [
    "edaedb61",
@@ -583,9 +583,21 @@
    "e31b05eb",
    "Ветеранство Пожирателей Миров"
   ],
+  "unit_spm_asintercessor_chainswd_default_description": [
+   "fe55ce9e",
+   "• <indent=3%>Ближний бой.</indent>\n• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Прыжковые ранцы.</indent>"
+  ],
   "unit_spm_asintercessor_chainswd_default_name": [
    "e2b0d0db",
    "Берсерки Кхорна"
+  ],
+  "unit_spm_asintercessor_chainswd_default_role": [
+   "f7486c99",
+   "Штурмовая пехота"
+  ],
+  "unit_spm_asintjumppack_jump_description": [
+   "497dbcdd",
+   "• <indent=3%>Ближний бой.</indent>\n• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Прыжки через стены.</indent>"
   ],
   "unit_spm_asintjumppack_jump_name": [
    "e2b0d0db",
@@ -595,6 +607,14 @@
    "4f142e2a",
    "Одержимый"
   ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "Штурмовая пехота"
+  ],
+  "unit_spm_chaplainuniq_default_description": [
+   "5c853be3",
+   "• <indent=3%>Мобильный лидер.</indent>\n• <indent=3%>Ближний бой.</indent>\n• <indent=3%>Усиливает союзников.</indent>"
+  ],
   "unit_spm_chaplainuniq_default_name": [
    "1c2e766d",
    "Кровавый апостол"
@@ -603,17 +623,33 @@
    "dbb49735",
    "Демон-принц Кхорна"
   ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_description": [
+   "6b22a0c2",
+   "• <indent=3%>Любая дистанция.</indent>\n• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Использует гранаты.</indent>"
+  ],
   "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
    "0090ae27",
    "Дредноут Кхорна"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_role": [
+   "838bc293",
+   "Боевой шагоход"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>Любая дистанция.</indent>\n• <indent=3%>Против техники.</indent>\n• <indent=3%>Перегрузка оружия.</indent>"
   ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "0090ae27",
    "Дредноут Кхорна"
   ],
+  "unit_spm_dreadnoughtrdm_plasmainci_role": [
+   "838bc293",
+   "Боевой шагоход"
+  ],
   "unit_spm_droppod_stormbolter_description": [
    "5d7ea720",
-   "• <indent=3%>Имеет комбиболтер.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Низкая прочность.</indent>"
+   "• <indent=3%>Имеет комбиболтер.</indent>\n• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Низкая прочность.</indent>"
   ],
   "unit_spm_droppod_stormbolter_name": [
    "edaedb61",
@@ -627,13 +663,29 @@
    "743cd186",
    "Хавоки с автопушками"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Гроза тяжелой брони.</indent>\n• <indent=3%>Против техники.</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "632a0879",
    "Хавоки"
   ],
+  "unit_spm_eradic_meltarifle_default_role": [
+   "f7c288c1",
+   "Против техники"
+  ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Гроза пехоты.</indent>\n• <indent=3%>Высокая прочность.</indent>"
+  ],
   "unit_spm_gladiator_reaper_default_name": [
    "819e1bad",
    "«Хищник» Хаоса"
+  ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Гроза техники.</indent>\n• <indent=3%>Высокая прочность.</indent>"
   ],
   "unit_spm_gladiator_valiant_name": [
    "77eca417",
@@ -643,17 +695,41 @@
    "d5095a46",
    "Джакхалы"
   ],
+  "unit_spm_intercessor_auxgrenade_description": [
+   "a10b8689",
+   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Могут бросать гранаты.</indent>"
+  ],
   "unit_spm_intercessor_auxgrenade_name": [
    "dd8e5add",
    "Легионеры Пожирателей Миров"
+  ],
+  "unit_spm_intercessor_auxgrenade_role": [
+   "19e0a977",
+   "Линейная пехота"
+  ],
+  "unit_spm_intercessor_boltrifle_default_description": [
+   "a10b8689",
+   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Могут бросать гранаты.</indent>"
   ],
   "unit_spm_intercessor_boltrifle_default_name": [
    "dd8e5add",
    "Легионеры Пожирателей Миров"
   ],
+  "unit_spm_intercessor_boltrifle_default_role": [
+   "19e0a977",
+   "Линейная пехота"
+  ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>Гроза пехоты.</indent>\n• <indent=3%>Урон по области.</indent>\n• <indent=3%>Высокая мобильность.</indent>"
+  ],
   "unit_spm_invictor_incendium_default_name": [
    "e1e9dd6a",
    "Кровавый резник"
+  ],
+  "unit_spm_invictor_twinautocannon_description": [
+   "f68976bf",
+   "• <indent=3%>Бьет тяжелую броню.</indent>\n• <indent=3%>Против техники.</indent>\n• <indent=3%>Высокая мобильность.</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "e1e9dd6a",
@@ -663,29 +739,61 @@
    "a1812200",
    "Кровавые сокрушители"
   ],
+  "unit_spm_phoboscptuniq_default_description": [
+   "222beb93",
+   "• <indent=3%>Меткий стрелок.</indent>\n• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Издали не видно.</indent>"
+  ],
   "unit_spm_phoboscptuniq_default_name": [
    "b18ec98b",
    "Охотник за черепами"
+  ],
+  "unit_spm_primarch_lion_description": [
+   "22bb0c54",
+   "• <indent=3%>Не остановить вблизи.</indent>\n• <indent=3%>Гроза любых целей.</indent>\n• <indent=3%>Огромная прочность.</indent>"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_description": [
+   "ceaf2784",
+   "• <indent=3%>Гроза любых целей.</indent>\n• <indent=3%>Использует гранаты.</indent>\n• <indent=3%>Огромная прочность.</indent>"
   ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "3f5a8a84",
    "«Лэнд рейдер» Хаоса"
   ],
+  "unit_spm_repulsorexec_plasmainci_default_description": [
+   "ceaf2784",
+   "• <indent=3%>Гроза любых целей.</indent>\n• <indent=3%>Использует гранаты.</indent>\n• <indent=3%>Огромная прочность.</indent>"
+  ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "3f5a8a84",
    "«Лэнд рейдер» Хаоса"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Гибкий универсал.</indent>\n• <indent=3%>Высокая прочность.</indent>\n• <indent=3%>Низкая мобильность.</indent>"
   ],
   "unit_spm_termcptuniq_assaultcannon_name": [
    "1abb898c",
    "Лорд Кхорна"
   ],
+  "unit_spm_termcptuniq_default_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Гибкий универсал.</indent>\n• <indent=3%>Высокая прочность.</indent>\n• <indent=3%>Низкая мобильность.</indent>"
+  ],
   "unit_spm_termcptuniq_default_name": [
    "1abb898c",
    "Лорд Кхорна"
   ],
+  "unit_spm_termcptuniq_hammer_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Гибкий универсал.</indent>\n• <indent=3%>Высокая прочность.</indent>\n• <indent=3%>Низкая мобильность.</indent>"
+  ],
   "unit_spm_termcptuniq_hammer_name": [
    "1abb898c",
    "Лорд Кхорна"
+  ],
+  "unit_spm_terminator_stormbolter_default_description": [
+   "8f5c7abb",
+   "• <indent=3%>Против любых целей.</indent>\n• <indent=3%>Огромная прочность.</indent>\n• <indent=3%>Низкая мобильность.</indent>"
   ],
   "unit_spm_terminator_stormbolter_default_name": [
    "9515b95a",
@@ -693,11 +801,11 @@
   ],
   "upg_spm_asintercessorsgt_hmrplasma_description": [
    "36f0398e",
-   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Эффективен против тяжелой брони.</indent>\n\nДает способность:\n• <indent=3%><b>Чемпион: Перегрузка плазмы</b></indent>"
+   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Бьет тяжелую броню.</indent>\n\nДает способность:\n• <indent=3%><b>Чемпион: Перегрузка плазмы</b></indent>"
   ],
   "upg_spm_asintjumppacksgt_hmrplasma_description": [
    "36f0398e",
-   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Эффективен против тяжелой брони.</indent>\n\nДает способность:\n• <indent=3%><b>Чемпион: Перегрузка плазмы</b></indent>"
+   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Бьет тяжелую броню.</indent>\n\nДает способность:\n• <indent=3%><b>Чемпион: Перегрузка плазмы</b></indent>"
   ],
   "upg_spm_chflibruniq_smite_ability_name": [
    "62970d06",
@@ -713,11 +821,11 @@
   ],
   "upg_spm_dreadnoughtrdm_onsgatling_description": [
    "82d95089",
-   "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Игнорирует укрытия и гарнизоны.</indent>\n\nДает способность:\n• <indent=3%><b>Осколочный гранатомет</b></indent>"
+   "• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Игнорирует укрытия и гарнизоны.</indent>\n\nДает способность:\n• <indent=3%><b>Осколочный гранатомет</b></indent>"
   ],
   "upg_spm_dreadnoughtrdm_plasmainci_description": [
    "78a0ea89",
-   "• <indent=3%>Эффективен против тяжелой брони.</indent>\n• <indent=3%>Эффективен против техники.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка плазменного уничтожителя</b></indent>"
+   "• <indent=3%>Бьет тяжелую броню.</indent>\n• <indent=3%>Против техники.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка плазменного уничтожителя</b></indent>"
   ],
   "upg_spm_infiltrat_cp_description": [
    "6161764d",
@@ -729,7 +837,7 @@
   ],
   "upg_spm_intercessorsgt_hmrplasma_description": [
    "36f0398e",
-   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Эффективен против тяжелой брони.</indent>\n\nДает способность:\n• <indent=3%><b>Чемпион: Перегрузка плазмы</b></indent>"
+   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Бьет тяжелую броню.</indent>\n\nДает способность:\n• <indent=3%><b>Чемпион: Перегрузка плазмы</b></indent>"
   ],
   "upg_spm_invictor_fragstormgrenadelauncher_name": [
    "a8101391",
@@ -753,11 +861,11 @@
   ],
   "upg_spm_phoboscptuniq_weapon_default_description": [
    "ae4620df",
-   "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Высокая дальность.</indent>\n\nДает способность:\n• <indent=3%><b>Смертельный выстрел</b></indent>"
+   "• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Высокая дальность.</indent>\n\nДает способность:\n• <indent=3%><b>Смертельный выстрел</b></indent>"
   ],
   "upg_spm_phoboscptuniq_weapon_plasma_description": [
    "d941d583",
-   "• <indent=3%>Эффективен против техники.</indent>\n• <indent=3%>Увеличивает скорость передвижения.</indent>\n\nДает способность:\n• <indent=3%><b>Пистолет варп-огня: Перегрузка</b></indent>"
+   "• <indent=3%>Против техники.</indent>\n• <indent=3%>Увеличивает скорость передвижения.</indent>\n\nДает способность:\n• <indent=3%><b>Пистолет варп-огня: Перегрузка</b></indent>"
   ],
   "upg_spm_powergenerator1_name": [
    "817f4f12",
@@ -789,7 +897,7 @@
   ],
   "upg_spm_repulsorexec_plasmainci_description": [
    "196c0adc",
-   "• <indent=3%>Эффективен против брони.</indent>\n• <indent=3%>Наносит урон по области.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка плазменного уничтожителя</b></indent>"
+   "• <indent=3%>Эффективен против брони.</indent>\n• <indent=3%>Урон по области.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка плазменного уничтожителя</b></indent>"
   ],
   "upg_spm_repulsorexec_plasmainci_overcharge_name": [
    "125491cd",

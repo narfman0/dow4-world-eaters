@@ -936,6 +936,7 @@
       "idle": [],
       "height": 8,
       "stages": {"build": "build", "study": "study"},
+      "drop": {"clip": "build", "at": [[0.17, 0.158], [0.25, 0.2], [0.6, 0.44], [0.95, 0.65], [2.6, 0.67], [3.9, 1]]},
       "_note": "exhaust meshes left out; static: the model's idle clips move no bone and the built file came out without one; built box 7.14"
     }
   },
@@ -1044,6 +1045,7 @@
     "bdg_wea_turretsmall*": "bld_turret",
     "bdg_wea_turretsmall_twinlastalon*": "bld_turret_missile",
     "bdg_wea_turretlarge*": "bld_tower",
-    "bdg_wea_droppod*": "bld_dreadclaw"
+    "bdg_wea_droppod*": "bld_dreadclaw",
+    "deploy_spm_droppod*": "bld_dreadclaw"
   }
 }
